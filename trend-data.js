@@ -9,6 +9,25 @@
 
 const TRENDING = [
     {
+    slug: "nsa-to-increase-national-service-allowance-to-gh-1-200-from-january-2027",
+    title: "NSA to Increase National Service Allowance to GH₵1,200 from January 2027",
+    category: "National",
+    author: "Info Desk",
+    date: "November 26, 2026",
+    readTime: "1 min read",
+    image: "/Assets/nsadd.webp",
+    imageCaption: "Lt. Col. Moses Dok Nach Kpeungu, Deputy Director-General (National Service Authority (NSA))",
+    excerpt: "The National Service Authority has announced an increase in the monthly allowance for National Service Personnel from GH₵715 to GH₵1,200, effective January 2027, according to Deputy Director-General Lt. Col. Moses Dok Nach Kpeungu.",
+    tags: ["National Service Authority", "Lt. Col. Moses Dok Nach Kpeungu", "GH₵715 to GH₵1200 increment"],
+    body: [
+      "<b>The National Service Authority (NSA) has announced plans to increase the monthly allowance paid to National Service Personnel from GH₵715 to GH₵1,200, effective January 2027.</b>",
+      "The announcement was made by the Deputy Director-General of the NSA, Lt. Col. Moses Dok Nach Kpeungu, who indicated that the adjustment would raise the financial support provided to personnel serving across various institutions in the country.",
+      "According to the announcement, the increase will take effect in January 2027, meaning personnel should continue receiving the existing allowance for October, November and December 2026. Those already undertaking their national service will also benefit from the revised amount when it comes into effect.",
+      "The proposed adjustment represents an increase of GH₵485, approximately 68 per cent above the current allowance. It is expected to provide additional financial support to thousands of graduates serving in public and private institutions across Ghana.",
+      "The announcement will be of interest to both current National Service Personnel and prospective graduates preparing for their mandatory national service."
+    ]
+  },
+    {
     slug: "brace-for-heat-dust-and-flash-floods-ghana-prepares-for-a-strong-el-ni-o-in-2026",
     title: "Brace for Heat, Dust, and Flash Floods: Ghana Prepares for a Strong El Niño  in 2026–2027",
     category: "National",

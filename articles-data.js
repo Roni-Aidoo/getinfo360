@@ -9,6 +9,30 @@
 
 const ARTICLES = [
   {
+    slug: "the-cycle-of-society",
+    title: "THE CYCLE OF SOCIETY",
+    category: "Social",
+    author: "Jesse Mabery",
+    date: "November 21, 2026",
+    readTime: "3 min read",
+    image: "/Assets/IMG_38f318e1-88b7-4fea-9a55-b46c7ac3ce32 copy.webp",
+    imageCaption: "Credit: GardenOfEdson",
+    excerpt: "The Few in the Society, if learnt from, can make the Society we've been dreaming of.",
+    tags: ["Society", "Truants", "Teachers", "Schools"],
+    body: [
+      "Most people in the society stem from a place called school; 4 walls, open land, restricted area; made up of teachers, students...Corrupted teachers - adults; who have had bad childhoods repeat the cycle of creating their replicas; they consciously and some unconsciously teach the children to be exactly like them. \nStrict teachers under the perception that Strictness “always\" works, create the very thing society abhors - chaos.",
+      "Some teachers who favor intelligent students, some of these intelligent students look down on the not-so-intelligent students and mock and insult them as seen by their teachers - the adults do. These same intelligent students are the ones who will become elites in the society...But then again, where is their morality? These are the same intelligent students who will make decisions for the members of the society one day, and you wonder why the decisions always benefits them the most - they lost their morality. They do not know what morality is, only the “perception” of those same adults on the how to be a leader has been integrated in them, because these intelligent students have lived it and seen it, and experienced that the results of this fallacy... on how to act or how to be when you're on top, benefits them wholy and solely.",
+      "Some not-so-intelligent students hate the idea that they are mocked so they fight back “in their own way\" - a way they have also seen, been apart of or witnessed their neighborhood adults' reaction to situations like these - (being looked down upon). Their inevitable response of being looked down upon is read by these same teachers - adults; as mallice, and they are punished. This is how and when another figure of society is created; the thugs, the thieves, the gangs, the good-for-nothings, the burden of society - they call them, the direct opposite of how society wants its citizens to be; the figure of society the society wishes it did not exist.",
+      "Some not-so-intelligent students step aside from the chaos of - “I'm better than you” and just become the audience. These grow up to become the ones in society whom whichever side of a situation they might be, as along as they are comfortable, they will not move or act. They become sitting ducks and whoever takes ownership or controls their world does so.",
+      "Few not-so-intelligent students understand the situation and move through the chaos understanding their enemies aim, and move gradually to the Top.",
+      "Few Teachers - adults, understand the situation of how inhumane the school can get, and so, these few teachers spot these few not-so-intelligent students (who are determined to up their grades and leave the school and the chaos) and help them out.",
+      "Few Intelligent students understand the situation of the school and move quietly, passing requirements, and “moving to be blameless\" - is their target.",
+      "These few Intelligent students, the few teachers - adults, the few determined not-so-intelligent students, are the few mentors, few good leaders, few determined people to make things right in the society.",
+      "All these people stem from this place called School. \n   Not many Mechanisms are put in place to identify the Few but many mechanisms are put in place to identify the Many; the many intelligent people who look down on people, the many degenerate persons in society, the many bad advisors.",
+      "The Few in the Society, if learnt from, can make the Society we've been dreaming of."
+    ]
+  },
+  {
     slug: "the-strategic-implication-of-the-new-economy-on-indigenous-businesses-in-ghana-m",
     title: "The Strategic Implication Of The New Economy On Indigenous Businesses In Ghana; Hon. Ato Forson's Visit To Knust School Of Business",
     category: "National",

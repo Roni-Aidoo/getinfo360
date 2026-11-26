@@ -67,6 +67,23 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
+        <img src="https://getinfoonline.com/Assets/nsadd.webp" alt="NSA to Increase National Service Allowance to GH₵1,200 from January 2027" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+      </td>
+    </tr>
+    <tr>
+      <td style="padding:16px 18px;">
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NSA to Increase National Service Allowance to GH₵1,200 from January 2027</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The National Service Authority has announced an increase in the monthly allowance for National Service Personnel from GH₵715 to GH₵1,200, effective January 202…</p>
+        <a href="https://getinfoonline.com/news/nsa-to-increase-national-service-allowance-to-gh-1-200-from-january-2027.html"
+           style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
+          Continue Reading &#8594;
+        </a>
+      </td>
+    </tr>
+  </table>
+  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
+    <tr>
+      <td>
         <img src="https://getinfoonline.com/Assets/IMG-20261118-WA0046.jpg" alt="Brace for Heat, Dust, and Flash Floods: Ghana Prepares for a Strong El Niño  in 2026–2027" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
@@ -79,23 +96,6 @@ async function main() {
 
 carrying an 83% probability of reaching strong to very st…</p>
         <a href="https://getinfoonline.com/news/brace-for-heat-dust-and-flash-floods-ghana-prepares-for-a-strong-el-ni-o-in-2026.html"
-           style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
-          Continue Reading &#8594;
-        </a>
-      </td>
-    </tr>
-  </table>
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
-    <tr>
-      <td>
-        <img src="https://getinfoonline.com/Assets/download (1).webp" alt="Aduman SHS Chaplain, ICT Teacher Remanded Over Alleged Sexual Abuse of Two Minors" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
-      </td>
-    </tr>
-    <tr>
-      <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Aduman SHS Chaplain, ICT Teacher Remanded Over Alleged Sexual Abuse of Two Minors</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Two teachers of Aduman Senior High School in the Ashanti Region have been remanded into police custody by the Nsuta Circuit Court over allegations of sodomy in…</p>
-        <a href="https://getinfoonline.com/news/aduman-shs-chaplain-ict-teacher-remanded-over-alleged-sexual-abuse-of-two-minors.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -130,14 +130,14 @@ carrying an 83% probability of reaching strong to very st…</p>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/download (2).webp" alt="The Strategic Implication Of The New Economy On Indigenous Businesses In Ghana; Hon. Ato Forson&apos;s Visit To Knust School Of Business" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/IMG_38f318e1-88b7-4fea-9a55-b46c7ac3ce32 copy.webp" alt="THE CYCLE OF SOCIETY" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">The Strategic Implication Of The New Economy On Indigenous Businesses In Ghana; Hon. Ato Forson&apos;s Visit To Knust School Of Business</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The complain of Ghana&apos;s indigenous businesses products of food produce not being purchased by the Ghanaian citizens led to this decision; a strategic implicati…</p>
-        <a href="https://getinfoonline.com/articles/the-strategic-implication-of-the-new-economy-on-indigenous-businesses-in-ghana-m.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">THE CYCLE OF SOCIETY</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Few in the Society, if learnt from, can make the Society we&apos;ve been dreaming of.</p>
+        <a href="https://getinfoonline.com/articles/the-cycle-of-society.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -147,14 +147,14 @@ carrying an 83% probability of reaching strong to very st…</p>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/IMG_da1ef2b8-f455-4fc8-92d2-43a14d44b4e2.jpg" alt="Roni&apos;s Folder: Why We Must Uphold Personal Responsibility and Digital Security In the Use of the Internet." width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/download (2).webp" alt="The Strategic Implication Of The New Economy On Indigenous Businesses In Ghana; Hon. Ato Forson&apos;s Visit To Knust School Of Business" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Roni&apos;s Folder: Why We Must Uphold Personal Responsibility and Digital Security In the Use of the Internet.</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">My concern today is how freely we feed the internet with personal information, including details that are extremely private</p>
-        <a href="https://getinfoonline.com/articles/ronis-folder-why-we-must-uphold-personal-responsibility-and-digital-security-in-.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">The Strategic Implication Of The New Economy On Indigenous Businesses In Ghana; Hon. Ato Forson&apos;s Visit To Knust School Of Business</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The complain of Ghana&apos;s indigenous businesses products of food produce not being purchased by the Ghanaian citizens led to this decision; a strategic implicati…</p>
+        <a href="https://getinfoonline.com/articles/the-strategic-implication-of-the-new-economy-on-indigenous-businesses-in-ghana-m.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

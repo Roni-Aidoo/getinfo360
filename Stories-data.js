@@ -8,6 +8,51 @@
    ============================================================ */
 
 const STORIES = [
+    {
+    slug: "the-other-side-of-happiness-episode-three-being-a-mum",
+    title: "The Other side Of Happiness | EPISODE THREE: BEING A MUM",
+    category: "Story",
+    author: "JenniferAgyei",
+    date: "November 26, 2026",
+    readTime: "2 min read",
+    image: "/Assets/IMG_38f318e1-88b7-4fea-9a55-b46c7ac3ce31.webp",
+    imageCaption: "Credit: Rankofsoft Designs",
+    excerpt: "Mr. Quarshie ensured that his lovely wife took all her prescriptions and also drove her to the hospital at times for antenatal before going to the office. Mrs. Jane was five months pregnant",
+    tags: ["Jennifer Agyei", "The Other Side of Happiness", "Being a Mum"],
+    body: [
+      "The joy of being a mother filled Mrs. Jane's heart so much. She broke the news to her family as well as her in- laws and they all danced with joy. The doctor advised her to be always wary of doing things that will tire her out. She was now cautious with the kind of shoes she wears and the food she takes. She ensured that she takes her supplements prescribed by her doctor too. She made sure she attended the antenatal care and never skipped since she wanted to have a healthy baby.",
+      "Mr. Quarshie ensured that his lovely wife took all her prescriptions and also drove her to the hospital at times for antenatal before going to the office. Mrs. Jane was five months pregnant and they needed to know the sex of  the baby.",
+      "Dr. Johnson performed an ultrasound scan on Mrs. Jane and lo and behold, the results showed a boy just as her husband wanted. From the hospital, they went to buy a lot of stuff for the baby boy. He made one of the rooms available to be prepared solely for the baby. Since Mr. Quarshie was an instrumentalist, he bought a lot of instruments and planned to teach the baby boy as soon as he starts to walk.",
+      "The nine months period of the pregnancy was due and Mrs. Jane was scheduled to give birth in the afternoon. Mr. Quarshie took a day off from work to attend to his wife. He drove her to Mercyme hospital and just when they had arrived, her water broke. She was then rushed to the maternity room. Just with one push she gave birth to a bouncing baby boy.",
+      "The cry of the baby brought tears to her eyes. She delivered safely without any complications by the grace of God. The baby boy was given to her mother. She kissed him on his forehead and laid him on her chest. The midwife took the baby boy and wrapped him in a linen cloth she had brought. Both mother and baby boy were taken to one of the female wards to rest.",
+      "Mr. Quarshie was allowed to see his wife. When he entered, Mrs. Jane was asleep but the baby boy was still awake and playing. He went to him and took him.",
+      "“He looks so lovely just like his mum.” Mr. Quarshie said.\nJust Then, the baby boy smiled as if he heard what his father said."
+    ]
+  },
+  {
+    slug: "the-creatures-with-man-and-the-creature-politics",
+    title: "THE CREATURES WITH MAN AND THE CREATURE POLITICS",
+    category: "Poetry",
+    author: "Jesse Mabery",
+    date: "November 25, 2026",
+    readTime: "2 min read",
+    image: "/Assets/IMG_38f318e1-88b7-4fea-9a55-b46c7ac3ce34.webp",
+    imageCaption: "Credit:Daniel Shi",
+    excerpt: "the creature Unity among the people is dying, wounded, by the very attacks of this creature called Politics and we are left to see the creature Unity lay there breathing slowly.",
+    tags: ["Politics", "Creatures", "Unity", "Trust", "Action", "Ghana", "Ghanaian Citizens"],
+    body: [
+      "Politics, the creature with a calm gaze but a chaotic backaround",
+      "Politics, the cunning creature who tells the people is its savior but leaves them full of regrets after showing its true face",
+      "Politics, the creature who soothes under\nour skin until it bites",
+      "Politics, the very creature bringing us\ndown. What say you?",
+      "The creature called Politics, is now ruling over the places of the people, worst... their very lives. The creature Politics is separating the very thing we call unity, the creature Unity among the people is dying, wounded, by the very attacks of this creature called Politics and we are left to see the creature Unity lay there breathing slowly.",
+      "The creature Politics told the people a lot of things, but now, the people themselves\nhave attacked the Creature of Trust. The\npeople now, do not even gaze upon the\nglorious brother of Action; because you\nwould have to trust before you act, these\ntwo creatures have been left, distanced by\nthe people, as they also watch us from far\naway, awaiting for our reunion.",
+      "The creature Politics cannot be seen making a face, puzzled by the people; if its making a laugh, or making a different expression not knowing what kind of face it's making.",
+      "The creature Politics has somewhat and somehow destroyed the creatures which once lived with the people right after the creature Politics itself joined them.",
+      "The creature of Trust can no longer be found. The creature of Action has been enslaved into personal deeds leaving the creature of Unity alone, wounded and bleeding all because... of the creature Politics.",
+      "The creature Politics is now ruling over the\nhomes of the people, the workplaces of\nthe people even... the creature Politics is\nessentially making itself the only creature\nwhich the people will have. Every place the\npeople can be found, there is the scent of\nthe creature Politics. The creature Politics is merciless and has no empathy for the\ncreatures it came to meet with the people. The people are lost since the creatures given to stay with people have been separated from the people. The creature, Politics..."
+    ]
+  },
   {
     slug: "if-a-house-could-speak-what-would-it-say",
     title: "IF A HOUSE COULD SPEAK, WHAT WOULD IT SAY...",

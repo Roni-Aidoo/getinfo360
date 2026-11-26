@@ -40,7 +40,7 @@ const TEAM = [
     role: "Team Writer",
     category: "Writer",
     image: "",
-    bio: "Jesse is an experienced writer with highly rated works. contact: mabery510@gmail.com"
+    bio: "Jesse is an experienced writer with highly rated works. contact:jessemabery@getinfoonline.com"
   },
   {
     name: "Nyamekye Yaw Opoku",
