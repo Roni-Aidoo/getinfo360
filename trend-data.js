@@ -8,6 +8,7 @@
    ============================================================ */
 
 const TRENDING = [
+  
     {
     slug: "nsa-to-increase-national-service-allowance-to-gh-1-200-from-january-2027",
     title: "NSA to Increase National Service Allowance to GH₵1,200 from January 2027",
