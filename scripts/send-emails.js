@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/nsadd.webp" alt="NSA to Increase National Service Allowance to GH₵1,200 from January 2027" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/IMG_b60be2e7-5ba2-4d8c-bab2-dc0891d797ba.jpg" alt="&apos;Slopaganda&apos; Named Oxford Word Of The Year 2026 As Ai-Generated Propaganda Gains Attention" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NSA to Increase National Service Allowance to GH₵1,200 from January 2027</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The National Service Authority has announced an increase in the monthly allowance for National Service Personnel from GH₵715 to GH₵1,200, effective January 202…</p>
-        <a href="https://getinfoonline.com/news/nsa-to-increase-national-service-allowance-to-gh-1-200-from-january-2027.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">&apos;Slopaganda&apos; Named Oxford Word Of The Year 2026 As Ai-Generated Propaganda Gains Attention</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Oxford University Press has named &apos;Slopaganda&apos; its Word of the Year 2026, drawing attention to the growing use of artificial intelligence to produce low-qualit…</p>
+        <a href="https://getinfoonline.com/news/slopaganda-named-oxford-word-of-the-year-2026.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,18 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/IMG-20261118-WA0046.jpg" alt="Brace for Heat, Dust, and Flash Floods: Ghana Prepares for a Strong El Niño  in 2026–2027" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/nsadd.webp" alt="NSA to Increase National Service Allowance to GH₵1,200 from January 2027" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Brace for Heat, Dust, and Flash Floods: Ghana Prepares for a Strong El Niño  in 2026–2027</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Forecasts indicate that the phenomenon
-
- will continue strengthening through January to March 2027, 
-
-carrying an 83% probability of reaching strong to very st…</p>
-        <a href="https://getinfoonline.com/news/brace-for-heat-dust-and-flash-floods-ghana-prepares-for-a-strong-el-ni-o-in-2026.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NSA to Increase National Service Allowance to GH₵1,200 from January 2027</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The National Service Authority has announced an increase in the monthly allowance for National Service Personnel from GH₵715 to GH₵1,200, effective January 202…</p>
+        <a href="https://getinfoonline.com/news/nsa-to-increase-national-service-allowance-to-gh-1-200-from-january-2027.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
