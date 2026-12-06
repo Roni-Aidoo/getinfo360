@@ -8,6 +8,36 @@
    ============================================================ */
 
 const TRENDING = [
+    {
+    slug: "ghana-in-the-spotlight-banking-shocks-school-controversies-music-triumphs-and-fa",
+    title: "Ghana in the Spotlight: Banking Shocks, School Controversies, Music Triumphs and Farmers' Day Celebrations",
+    category: "News",
+    author: "Info Desk",
+    date: "December 5, 2026",
+    readTime: "2 min read",
+    image: "/Assets/Screenshot_20260803-174115.jpg",
+    imageCaption: "Headquarters, Bank of Ghana",
+    excerpt: "This week in Ghana was marked by major developments in banking, education, entertainment, agriculture and international news.",
+    tags: ["Bank of Ghana", "Adu Gyamfi SHS", "Cyber Attacks", "Ghana News"],
+    body: [
+      "## Cyberattacks on Ghanaian Banks",
+      "Several Ghanaian banks experienced cyberattacks that disrupted mobile banking and digital payment services. The Bank of Ghana introduced temporary transaction limits to protect customers. Six persons of interest have been arrested, while investigations continue. The Bank assured the public that customers' deposits remain safe",
+      "## Errors in New Cedi Notes",
+      "Ghana's newly introduced Heritage Series banknotes attracted criticism over errors. The GH¢5 note misspelled Dr Kwegyir Aggrey's name, while concerns were raised about the portrait on the GH¢50 note. The Bank of Ghana has promised corrections in subsequent printings.",
+      "## Death of Warren Buffett",
+      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.24 (1).jpeg\" alt=\"letter1\" ></div><br>",
+      "The world lost legendary American investor and philanthropist Warren Buffett, who died at age 96. He was famously known as the \"Oracle of Omaha\" and built Berkshire Hathaway into one of the world's largest investment companies.",
+      "## Arrest of Nine Students at Adu Gyamfi SHS",
+      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.24.jpeg\" alt=\"letter1\" ></div><br>",
+      "Nine students of Adu Gyamfi Senior High School in the Ashanti Region were arrested and suspended over the alleged assault of a teacher, Daniel Sefa. The Ghana Education Service has condemned the incident and investigations are ongoing",
+      "## Spotify Ghana Wrapped 2026",
+      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.24 (2).jpeg\" alt=\"letter1\" ></div><br>",
+      "Spotify released its 2026 Wrapped results, with Black Sherif emerging as Ghana's most-streamed artiste. His songs also dominated the top three positions on Ghana's most-streamed songs chart. Ghanaian music consumption reportedly increased by 79%.",
+      "## 42nd National Farmers' Day",
+      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.25.jpeg\" alt=\"letter1\" ></div>",
+      "Ghana celebrated its 42nd National Farmers' Day in Sunyani under the theme \"Our Farmers, Our Food, Our Future.\" President Mahama announced measures to support farmers, while Dr David Kwabena Mensah from Bole was crowned National Best Farmer, receiving GH¢1.2 million and other prizes."
+    ]
+  },
   {
   slug: "slopaganda-named-oxford-word-of-the-year-2026",
   title: "'Slopaganda' Named Oxford Word Of The Year 2026 As Ai-Generated Propaganda Gains Attention",
