@@ -8,6 +8,27 @@
    ============================================================ */
 
 const TRENDING = [
+  {
+    slug: "catholic-bishops-urge-mahama-to-publicly-reject-third-term-calls",
+    title: "Catholic Bishops Urge Mahama To Publicly Reject Third-Term Calls",
+    category: "Politics",
+    author: "Info Desk",
+    date: "December 7, 2026",
+    readTime: "2 min read",
+    image: "/Assets/onuaonline-75f1786f5a9dd4910b46e25deedbbb5f-800x446.webp",
+    imageCaption: "",
+    excerpt: "The Catholic Bishops of Ghana have urged President John Dramani Mahama to publicly reject calls for a third term, stressing the importance of respecting Ghana's constitutional term limits and protecting democratic governance.",
+    tags: ["Catholic Bishops", "John Mahama", "Third Term", "Politics", "Ghana", "Constitution", "Democracy"],
+    body: [
+      "The Catholic Bishops of Ghana have called on President John Dramani Mahama to publicly reject calls suggesting that he should seek a third term in office.",
+      "The Bishops' position highlights the importance of respecting Ghana's constitutional provisions on presidential term limits and protecting the country's democratic principles. Under the 1992 Constitution, a person cannot be elected President more than twice.",
+      "In a statement issued on December 7, 2026, and signed by their President, Most Rev. Matthew Kwasi Gyamfi, the Bishops argued that unfinished government projects should not be used as justification for extending a President's stay in office.",
+      "They also drew lessons from Ghana's political history, referencing the 1977–1978 Union Government (UNIGOV) experiment under General I.K. Acheampong, where religious endorsement was sought for a political arrangement.",
+      "The Conference further urged religious leaders to refrain from using prophecies to advance political ambitions, insisting that religious platforms should not become instruments for political campaigns.",
+      "Although President Mahama has previously rejected calls for a third term, the Bishops want him to publicly reaffirm that position and discourage those campaigning for an extension of his presidency.",
+      "They also appealed to the NDC, Parliament, civil society organisations and Ghanaians, particularly the youth, to help protect the country's constitutional democracy."
+    ]
+},
     {
     slug: "ghana-in-the-spotlight-banking-shocks-school-controversies-music-triumphs-and-fa",
     title: "Ghana in the Spotlight: Banking Shocks, School Controversies, Music Triumphs and Farmers' Day Celebrations",

@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-05 at 11.23.25.jpeg" alt="Ghana in the Spotlight: Banking Shocks, School Controversies, Music Triumphs and Farmers&apos; Day Celebrations" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/onuaonline-75f1786f5a9dd4910b46e25deedbbb5f-800x446.webp" alt="Catholic Bishops Urge Mahama To Publicly Reject Third-Term Calls" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Ghana in the Spotlight: Banking Shocks, School Controversies, Music Triumphs and Farmers&apos; Day Celebrations</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">This week in Ghana was marked by major developments in banking, education, entertainment, agriculture and international news.</p>
-        <a href="https://getinfoonline.com/news/ghana-in-the-spotlight-banking-shocks-school-controversies-music-triumphs-and-fa.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Catholic Bishops Urge Mahama To Publicly Reject Third-Term Calls</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Catholic Bishops of Ghana have urged President John Dramani Mahama to publicly reject calls for a third term, stressing the importance of respecting Ghana&apos;…</p>
+        <a href="https://getinfoonline.com/news/catholic-bishops-urge-mahama-to-publicly-reject-third-term-calls.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/IMG_b60be2e7-5ba2-4d8c-bab2-dc0891d797ba.jpg" alt="&apos;Slopaganda&apos; Named Oxford Word Of The Year 2026 As Ai-Generated Propaganda Gains Attention" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/Screenshot_20260803-174115.jpg" alt="Ghana in the Spotlight: Banking Shocks, School Controversies, Music Triumphs and Farmers&apos; Day Celebrations" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">&apos;Slopaganda&apos; Named Oxford Word Of The Year 2026 As Ai-Generated Propaganda Gains Attention</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Oxford University Press has named &apos;Slopaganda&apos; its Word of the Year 2026, drawing attention to the growing use of artificial intelligence to produce low-qualit…</p>
-        <a href="https://getinfoonline.com/news/slopaganda-named-oxford-word-of-the-year-2026.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Ghana in the Spotlight: Banking Shocks, School Controversies, Music Triumphs and Farmers&apos; Day Celebrations</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">This week in Ghana was marked by major developments in banking, education, entertainment, agriculture and international news.</p>
+        <a href="https://getinfoonline.com/news/ghana-in-the-spotlight-banking-shocks-school-controversies-music-triumphs-and-fa.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

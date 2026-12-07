@@ -2,25 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://getinfoonline.com/news/ghana-in-the-spotlight-banking-shocks-school-controversies-music-triumphs-and-fa.html</loc>
+    <loc>https://getinfoonline.com/news/catholic-bishops-urge-mahama-to-publicly-reject-third-term-calls.html</loc>
     <news:news>
       <news:publication>
         <news:name>Getinfo Online</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-05T08:00:00.000Z</news:publication_date>
-      <news:title>Ghana in the Spotlight: Banking Shocks, School Controversies, Music Triumphs and Farmers&apos; Day Celebrations</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/articles/love-and-forgiveness.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-05T08:00:00.000Z</news:publication_date>
-      <news:title>LOVE AND FORGIVENESS</news:title>
+      <news:publication_date>2026-12-07T08:00:00.000Z</news:publication_date>
+      <news:title>Catholic Bishops Urge Mahama To Publicly Reject Third-Term Calls</news:title>
     </news:news>
   </url>
 </urlset>
