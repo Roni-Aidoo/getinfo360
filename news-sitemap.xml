@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/obuasi-shts-headmaster-dismissed-over-sexual-misconduct-allegations.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-08T08:00:00.000Z</news:publication_date>
+      <news:title>Obuasi Shts Headmaster Dismissed Over Sexual Misconduct Allegations</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/catholic-bishops-urge-mahama-to-publicly-reject-third-term-calls.html</loc>
     <news:news>
       <news:publication>

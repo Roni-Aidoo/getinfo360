@@ -9,6 +9,28 @@
 
 const TRENDING = [
   {
+    slug: "obuasi-shts-headmaster-dismissed-over-sexual-misconduct-allegations",
+    title: "Obuasi Shts Headmaster Dismissed Over Sexual Misconduct Allegations",
+    category: "Education",
+    author: "Info Desk",
+    date: "December 8, 2026",
+    readTime: "2 min read",
+    image: "/Assets/onuaonline-560689b81d46d37ec302e051430545cb-640x457.webp",
+    imageCaption: "Headmaster,Zakaria Abdulai",
+    excerpt: "Education Minister Haruna Iddrisu has announced the dismissal of Obuasi Senior High Technical School headmaster, Zakaria Abdulai, following investigations into allegations of sexual misconduct involving female students.",
+    tags: ["Obuasi SHTS", "Zakaria Abdulai", "Haruna Iddrisu", "GES", "Sexual Misconduct", "Education", "Ghana"],
+    body: [
+      "The headmaster of Obuasi Senior High Technical School (SHTS), Zakaria Abdulai, has been dismissed from the Ghana Education Service (GES) following investigations into allegations of sexual misconduct involving female students.",
+      "The Minister of Education, Haruna Iddrisu, announced the decision in Parliament on Tuesday, December 8, 2026, explaining that an investigative committee had recommended the dismissal based on the evidence gathered.",
+      "The Minister further disclosed that the committee's findings and recommendations concerning the former headmaster had been forwarded to the Attorney-General and the Minister for the Interior for consideration of criminal prosecution.",
+      "The case gained national attention following an investigative report by JoyNews journalist Manasseh Azure Awuni, titled 'Inside the Dreaded Headmaster's Bungalow', which highlighted allegations of sexual abuse involving students at the school.",
+      "The headmaster had earlier been suspended pending investigations into the allegations, which reportedly involved several female students.",
+      "In addition to the dismissal, the Ghana Education Service sanctioned other officials connected to the case. Reports indicate that 17 officials faced various disciplinary measures, including demotions, removal from administrative positions, reprimands and cautions.",
+      "The Education Minister assured the public that students in secondary schools across the country remain safe and that academic activities are continuing normally.",
+      "The referral of the findings to the relevant authorities means the criminal aspects of the allegations may proceed separately from the administrative disciplinary action."
+    ]
+},
+  {
     slug: "catholic-bishops-urge-mahama-to-publicly-reject-third-term-calls",
     title: "Catholic Bishops Urge Mahama To Publicly Reject Third-Term Calls",
     category: "Politics",

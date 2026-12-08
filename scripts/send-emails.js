@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/onuaonline-75f1786f5a9dd4910b46e25deedbbb5f-800x446.webp" alt="Catholic Bishops Urge Mahama To Publicly Reject Third-Term Calls" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/onuaonline-560689b81d46d37ec302e051430545cb-640x457.webp" alt="Obuasi Shts Headmaster Dismissed Over Sexual Misconduct Allegations" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Catholic Bishops Urge Mahama To Publicly Reject Third-Term Calls</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Catholic Bishops of Ghana have urged President John Dramani Mahama to publicly reject calls for a third term, stressing the importance of respecting Ghana&apos;…</p>
-        <a href="https://getinfoonline.com/news/catholic-bishops-urge-mahama-to-publicly-reject-third-term-calls.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Obuasi Shts Headmaster Dismissed Over Sexual Misconduct Allegations</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Education Minister Haruna Iddrisu has announced the dismissal of Obuasi Senior High Technical School headmaster, Zakaria Abdulai, following investigations into…</p>
+        <a href="https://getinfoonline.com/news/obuasi-shts-headmaster-dismissed-over-sexual-misconduct-allegations.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/Screenshot_20260803-174115.jpg" alt="Ghana in the Spotlight: Banking Shocks, School Controversies, Music Triumphs and Farmers&apos; Day Celebrations" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/onuaonline-75f1786f5a9dd4910b46e25deedbbb5f-800x446.webp" alt="Catholic Bishops Urge Mahama To Publicly Reject Third-Term Calls" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Ghana in the Spotlight: Banking Shocks, School Controversies, Music Triumphs and Farmers&apos; Day Celebrations</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">This week in Ghana was marked by major developments in banking, education, entertainment, agriculture and international news.</p>
-        <a href="https://getinfoonline.com/news/ghana-in-the-spotlight-banking-shocks-school-controversies-music-triumphs-and-fa.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Catholic Bishops Urge Mahama To Publicly Reject Third-Term Calls</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Catholic Bishops of Ghana have urged President John Dramani Mahama to publicly reject calls for a third term, stressing the importance of respecting Ghana&apos;…</p>
+        <a href="https://getinfoonline.com/news/catholic-bishops-urge-mahama-to-publicly-reject-third-term-calls.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
