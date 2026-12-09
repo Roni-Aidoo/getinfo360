@@ -9,6 +9,28 @@
 
 const TRENDING = [
   {
+    slug: "bekwai-district-court-remands-zakaria-abdulai-over-rape-case",
+    title: "Bekwai District Court Remands Zakaria Abdulai Over Rape Case Involving Obuasi Shts Student",
+    category: "Crime",
+    author: "Info Desk",
+    date: "December 9, 2026",
+    readTime: "2 min read",
+    image: "/Assets/WhatsApp Image 2026-12-09 at 07.21.10.jpeg",
+    imageCaption: "Former Obuasi SHTS headmaster Zakaria Abdulai",
+    excerpt: "Former Obuasi SHTS headmaster Zakaria Abdulai has been charged with rape and remanded into police custody by the Bekwai District Court over a case involving a female student. He is expected to reappear in court on December 23, 2026.",
+    tags: ["Zakaria Abdulai", "Obuasi SHTS", "Bekwai District Court", "Rape Case", "Ghana Police Service", "Education", "Crime", "Ghana"],
+    body: [
+      "The Bekwai District Court has remanded former headmaster of Obuasi Senior High Technical School (SHTS), Zakaria Abdulai, into police custody over a rape case involving a female student of the school.",
+      "According to a press release issued by the Ashanti South Regional Police Headquarters on Wednesday, December 9, 2026, the development follows legal advice received from the Office of the Attorney-General in Kumasi on December 8, directing the Police to charge him with the offence of rape.",
+      "The statement, signed by ASP Lloyd Baidoo Esq. of the Public Affairs Unit, indicated that Mr Abdulai reported to the Police on December 9, was formally arrested and charged with rape.",
+      "The Police further disclosed that he voluntarily provided a statement in the presence of his legal counsel before being put before the Bekwai District Court.",
+      "The court subsequently ordered that he be remanded into police custody to reappear on December 23, 2026.",
+      "The latest development follows the dismissal of Mr Abdulai from the Ghana Education Service (GES), announced by Education Minister Haruna Iddrisu on December 8, following administrative investigations into allegations of sexual misconduct involving female students at the school.",
+      "The case attracted national attention following an investigative documentary by JoyNews journalist Manasseh Azure Awuni, titled 'Inside the Dreaded Headmaster's Bungalow', which highlighted allegations of sexual abuse involving students.",
+      "The criminal proceedings will allow the allegations against the former headmaster to be determined through the court process. He remains presumed innocent unless proven guilty by a court of competent jurisdiction."
+    ]
+},
+  {
     slug: "obuasi-shts-headmaster-dismissed-over-sexual-misconduct-allegations",
     title: "Obuasi Shts Headmaster Dismissed Over Sexual Misconduct Allegations",
     category: "Education",
