@@ -59,9 +59,9 @@
   --header-h: 64px;
  --brando:#1f0c70;
   --tabbar-h: 66px;
-  --font-display:'Montserrat', sans-serif;
-  --font-body:'Public Sans', sans-serif;
-  --font-mono:'Public Sans', sans-serif;
+  --font-display:'Montserrat', poppins;
+  --font-body:'Public Sans', poppins;
+  --font-mono:'Public Sans', poppins;
 }
 
 [data-theme="dark"]{
@@ -134,7 +134,7 @@ header.appbar.scrolled{ box-shadow:0 4px 20px rgba(0,0,0,0.06); }
 .brand-mark .word{ font-family:var(--font-display); font-weight:700; font-size:1.25rem; letter-spacing:-0.02em; }
 .brand-mark .word span{ color:var(--gold); font-weight:500; }
 
-nav.desktop-nav{ display:flex; }
+nav.desktop-nav{ display:none; }
 nav.desktop-nav ul{ display:flex; align-items:center; gap:4px; }
 nav.desktop-nav > ul > li{ position:relative; }
 nav.desktop-nav a.top-link{
@@ -202,7 +202,7 @@ nav.desktop-nav a.top-link:hover, nav.desktop-nav a.top-link.active{
 /* ================= CATEGORY CHIP RAIL ================= */
 .chip-rail-wrap{
   position:sticky; top:calc(var(--header-h) + 38px); z-index:800;
-  background:var(--paper); border-bottom:1px solid var(--line);
+  background:var(--paper1); border-bottom:1px solid var(--line);
   padding:12px 0;
 }
 .chip-rail{
@@ -210,9 +210,9 @@ nav.desktop-nav a.top-link:hover, nav.desktop-nav a.top-link.active{
 }
 .chip-rail::-webkit-scrollbar{ display:none; }
 .chip{
-  flex-shrink:0; padding:8px 16px; border-radius:999px;
+  flex-shrink:0; padding:8px 16px; border-radius:30px;
   font-size:0.85rem; font-weight:600; color:var(--ink-soft);
-  background:var(--surface); border:1px solid var(--line);
+  background:var(--surface); ;
   transition:all .2s ease;
 }
 .chip:hover{ border-color:var(--brand); color:var(--brand); }
@@ -487,22 +487,17 @@ footer.footer{
   background:var(--surface); z-index:1200; transform:translateX(100%);
   transition:transform .35s cubic-bezier(.4,0,.2,1); padding:24px; overflow-y:auto;
   box-shadow:-10px 0 30px rgba(0,0,0,0.2);
+  margin-top: 0px;
 }
 .drawer.open{ transform:translateX(0); }
-.drawer-scrim{
-  position:fixed; inset:0; background:rgba(0,0,0,0.4); z-index:1100;
-  opacity:0; visibility:hidden; transition:opacity .3s ease;
-}
+.drawer-scrim{ position:fixed; inset:0; background:rgba(0,0,0,0.4); z-index:1100; opacity:0; visibility:hidden; transition:opacity .3s ease; }
 .drawer-scrim.show{ opacity:1; visibility:visible; }
 .drawer-close{ display:flex; justify-content:flex-end; margin-bottom:20px; }
-.drawer ul li a{
-  display:flex; align-items:center; justify-content:space-between; padding:14px 4px;
-  font-weight:600; border-bottom:1px solid var(--line);
-}
+.drawer ul li a{ display:flex; align-items:center; justify-content:space-between; padding:14px 4px; font-weight:600; border-bottom:1px solid var(--line); }
 .drawer .drawer-sub{ padding-left:14px; }
 .drawer .drawer-sub li a{ font-weight:500; font-size:0.92rem; color:var(--ink-soft); border-bottom:none; padding:10px 4px; }
 .drawer-social{ display:flex; gap:10px; margin-top:24px; }
-.drawer-social a{ width:38px; height:38px; border-radius:10px; background:var(--brand-light); color:var(--brando); display:flex; align-items:center; justify-content:center; }
+.drawer-social a{ width:38px; height:38px; border-radius:10px; background:var(--brand-light); color:var(--brand); display:flex; align-items:center; justify-content:center; }
 
 /* ================= SEARCH OVERLAY ================= */
 .search-overlay{
@@ -654,6 +649,7 @@ footer.footer{
   <div class="container">
     <div class="chip-rail">
       <a class="chip active" href="index.html">Home</a>
+      
       <a class="chip" href="Opinions.html">Opinions<a>
       
       <!--a class="chip" href="ano.html">Junior Insight</a-->
@@ -681,7 +677,7 @@ footer.footer{
   <section>
     <div class="section-head reveal">
       <div>
-        <span class="eyebrow">Fresh off the desk</span>
+        <span class="eyebrow">TOP STORIES</span>
         
       </div>
       
@@ -850,7 +846,7 @@ footer.footer{
   </div>
 </footer>
 
-<!-- ================= MOBILE BOTTOM TAB BAR ================= -->
+<!-- ================= MOBILE BOTTOM TAB BAR ================= 
 <nav class="tabbar" id="tabbar">
   <ul>
     <li><a href="Treanding.html" onclick="setTab(this)"><i class="fas fa-fire"></i> Trending</a></li>
@@ -861,7 +857,7 @@ footer.footer{
     <li><a href="Signin.html" onclick="setTab(this)"><i class="fa-solid fa-envelope"></i>Subscribe</a></li>
   </ul>
 </nav>
-
+-->
 <!-- ================= MOBILE DRAWER ================= -->
 <div class="drawer-scrim" id="drawer-scrim" onclick="toggleDrawer()"></div>
 <aside class="drawer" id="drawer">
@@ -1044,13 +1040,13 @@ function buildCard(href, image, alt, category, title, date){
   return `
 
   <a class="trend-row2" href="${href}">
-      
+      <div class="trend-thumb2"><img src="${image}" alt="${escapeHtml(title)}"></div>
       <div class="trend-info2">
          <span class="card-cat" style=" display: flex; justify-content: space-between; margin-bottom:10px; margin-top:3px;"><b>${escapeHtml(category)} </b> </span>
         <h4 class="name" style="font-family:var(--font-display);">${escapeHtml(title)}</h4>
       <span class="card-cat" style=""> <div class="card-date" style="gap:5px; display:flex; color:var(--ink2); margin-bottom:-10px;">${escapeHtml(date)}</div></span>
       </div>
-      <div class="trend-thumb2"><img src="${image}" alt="${escapeHtml(title)}"></div>
+      
     </a>
      `;
 }

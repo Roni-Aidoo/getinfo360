@@ -22,8 +22,8 @@ const TEAM = [
     name: "Info Desk",
     role: "Editorial Desk",
     category: "Editors",
-    image: "",
-    bio: "The Getinfo Online info desk — verifying, editing and publishing breaking national and international coverage handled by Aidoo Roni"
+    image: "/Assets/p1.png",
+    bio: "The Getinfo Online info desk — verifying, editing and publishing breaking national and international coverage"
   },
 
 
@@ -32,43 +32,43 @@ const TEAM = [
     name: "Curtis Nkansah bentum",
     role: "Team Writer",
     category: "Reporters",
-    image: "",
-    bio: ""
+    image: "/Assets/p1.png",
+    bio: "Curitis is a team writer with getinfoonline"
   },
   {
     name: "Jesse Mabery",
     role: "Team Writer",
     category: "Writer",
-    image: "",
+    image: "/Assets/p1.png",
     bio: "Jesse is an experienced writer with highly rated works. contact:jessemabery@getinfoonline.com"
   },
   {
     name: "Nyamekye Yaw Opoku",
     role: "Team Writer",
     category: "Writer",
-    image: "",
-    bio: ""
+    image: "/Assets/p1.png",
+    bio: "Nyamekye is a team writer with getinfoonline"
   },
   {
     name: "Wilavis",
     role: "Team Artist",
     category: "Reporters",
-    image: "",
+    image: "/Assets/p1.png",
     bio: "His works are Shown at the Arts Section. Kindly visit to view his artworks"
   },
  {
     name: "Jennifer Agyei",
     role: "Team Writer",
     category: "Storytellers and Poets",
-    image: "",
-    bio: " Miss Jennifer is an expert storyteller and poet with great works. contact:  agyeiakos22@gmail.com "
+    image: "/Assets/p1.png",
+    bio: " Miss Jennifer is an expert storyteller and poet with great works. contact: jenniferaggyei@getinfoonline.com "
   },
   {
     name: "Mensah Bismark Donkor",
     role: "Team Writer",
     category: "Reporters",
-    image: "",
-    bio: "  "
+    image: "/Assets/p1.png",
+    bio: " Bismark is a team writer with getinfoonline "
   },
  
 
@@ -77,21 +77,28 @@ const TEAM = [
     name: "Rev. Dr. Patrick Owusu",
     role: "Contributor",
     category: "Contributors",
-    image: "",
-    bio: ""
+    image: "/Assets/p1.png",
+    bio: "Lead pastor at WordSprings City Church, academic, leadership consultant, visiting lecturer, and researcher"
+  },
+  {
+    name: "Ronald Aidoo",
+    role: "Contributor",
+    category: "Contributors",
+    image: "/Assets/ronaldaidoo.webp",
+    bio: "He is a Health Geographer, Measurement and Evaluation Specialist and Public Health Research Analyst. He is a member of Ghana Public Health Association, and American Psychological Association"
   },
    {
     name: "Nathaniel Mensah",
     role: "Team Developer",
     category: "Technical Team",
-    image: "",
+    image: "/Assets/p1.png",
     bio: "Nathaniel Mensah is a Developer with brand TOPCUT"
   },
    {
     name: "Roni Aidoo",
     role: "Team Developer",
     category: "Technical Team",
-    image: "",
+    image: "/Assets/p1.png",
     bio: "Roni Aidoo is a Developer with brand Rankofsoft"
   },
   

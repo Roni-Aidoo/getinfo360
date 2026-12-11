@@ -8,7 +8,7 @@
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Public+Sans:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&family=Public+poppins:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
 
 <meta name="theme-color" content="#0F3D2E">
@@ -49,19 +49,19 @@
   --radius-sm: 12px;
   --header-h: 64px;
   --tabbar-h: 66px;
-  --font-display:'Montserrat', sans-serif;
-  --font-body:'Public Sans', sans-serif;
-  --font-mono:'Public Sans', sans-serif;
+  --font-display:'Montserrat', poppins;
+  --font-body:'Public poppins', poppins;
+  --font-mono:'Public poppins', poppins;
 }
 
 [data-theme="dark"]{
   --ink:#F1F2EC;
   --ink-soft:#A9B0BC;
-  --paper:#0B0D11;
-  --surface:#14171D;
+  --paper:#202020;
+  --surface:#202020;
   --brand:#fff;
   --brandi:#1f0c70;
-  --brand-light:#122019;
+  --brand-light:#202020;
   --gold:#E8BE5C;
   --ember:#f88b0f;
   --line:#23262E;
@@ -177,8 +177,8 @@ main{ padding-top:26px; padding-bottom:60px; }
 /* ---------- ARTICLE HEADER ---------- */
 .article-header{ margin-bottom:24px; }
 .article-header .category-badge{
-  display:inline-flex; align-items:center; gap:8px; background:var(--brand-light); color:var(--brand);
-  font-family:var(--font-mono); font-size:0.72rem; letter-spacing:0.08em; text-transform:uppercase; font-weight:700;
+  display:inline-flex; align-items:center; gap:8px; color:var(--brand);
+  font-family:var(--font-mono); font-size:0.80rem; letter-spacing:0.08em; text-transform:uppercase; font-weight:700;
   padding:6px 14px; border-radius:999px;
 }
 .article-header h1{ font-family:var(--font-display); font-size:clamp(1.6rem,4vw,2.3rem); font-weight:700; line-height:1.2; letter-spacing:-0.01em; margin:14px 0 16px; }
@@ -186,12 +186,14 @@ main{ padding-top:26px; padding-bottom:60px; }
 .metas{ display:flex; flex-wrap:wrap; gap:5px; }
 .article-meta span{ display:flex; align-items:center; gap:3px; }
 .article-meta i{ color:var(--ember); }
-.article-meta .author{ color:var(--ink); font-weight:700; font-family:var(--font-body); }
+.article-meta .author{ color:var(--ink);  font-family:var(--font-body); }
 #art-des{
   color:var(--ink-soft);
   font-size: 14px;
   
 }
+.EV img{ margin:24px 0 30px; }
+.EV img{ width:100%; aspect-ratio:16/9; object-fit:cover; }
 
 .article-featured-img{ margin:24px 0 30px; overflow:hidden;   }
 .article-featured-img img{ width:100%; aspect-ratio:16/9; object-fit:cover; }
@@ -213,7 +215,7 @@ main{ padding-top:26px; padding-bottom:60px; }
 .article-body h2{ font-family:var(--font-display); font-size:1.6rem; font-weight:700; margin:2rem 0 1rem; }
 .article-body blockquote{ border-left:4px solid var(--ember); padding:0.9rem 1.6rem; margin:1.8rem 0; background:var(--brand-light); border-radius:0 var(--radius-sm) var(--radius-sm) 0; font-family:var(--font-display); font-style:italic; color:var(--ink); }
 
-.article-tags{ display:flex; flex-wrap:wrap; gap:2px; margin-top:2rem; padding-top:1.6rem; border-top:1px solid var(--line); }
+.article-tags{ display:flex; flex-wrap:wrap; gap:2px; margin-top:1.5rem; padding-top:1.6rem; border-top:1px solid var(--line); }
 .article-tags .tag{ background:var(--surface); border:1px solid var(--line); padding:6px 10px; border-radius:none; font-size:10px; color:var(--ink-soft); font-weight:600; transition:all .2s ease; }
 .article-tags .tag:hover{ background:var(--brand); color:#fff; border-color:var(--brand); }
 
@@ -228,10 +230,6 @@ main{ padding-top:26px; padding-bottom:60px; }
 .article-share .google-pref-btn:hover{ box-shadow:var(--shadow); border-color:var(--brand); }
 .article-share .google-pref-btn svg{ width:10px; height:10px; flex-shrink:0; }
 
-.EV{
-  width: 300px;
-  height: 300px;
-}
 
 /* ---------- SIDEBAR ---------- */
 .side-panel{ background:var(--surface);  border-radius:var(--radius); padding:22px;  margin-bottom:24px; }
@@ -333,6 +331,83 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
 }
 .hidden{ display:none; }
 
+
+.pro{
+  width: 1.5rem;
+  height: 1.5rem;
+  border-radius: 50px;
+}
+.pro img{
+  border-radius: 50px;
+}
+
+/* ---------- AUTHOR PROFILE ---------- */
+.author-profile {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    border-top: 3px solid var(--ink);
+    padding: 25px 0;
+    margin: 25px 0 15px;
+}
+
+.author-profile.hidden {
+    display: none !important;
+}
+
+.author-profile-image {
+    width: 85px;
+    height: 85px;
+    flex-shrink: 0;
+    overflow: hidden;
+    border-radius: 50%;
+}
+
+.author-profile-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.author-profile-info {
+    flex: 1;
+}
+
+.author-profile-info h3 {
+    font-size: 19px;
+    font-weight: 800;
+    color: var(--brand);
+    margin-bottom: 6px;
+}
+
+.author-profile-info p {
+    font-size: 14px;
+    line-height: 1.7;
+    color: var(--ink-soft);
+    margin: 0;
+}
+
+@media(max-width: 550px) {
+    .author-profile {
+        gap: 13px;
+        align-items: flex-start;
+    }
+
+    .author-profile-image {
+        width: 65px;
+        height: 65px;
+    }
+
+    .author-profile-info h3 {
+        font-size: 14px;
+    }
+
+    .author-profile-info p {
+        font-size: 10px;
+    }
+}
+
 </style>
 </head>
 <body>
@@ -389,9 +464,9 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
         <span><span id="art-des">—</span></span>
         <br>
         <div class="article-meta">
-          <span class="author" style="margin-top: 13px;">By: <span id="art-author">—</span></span>
+          <span class="author" style="margin-top: 13px;">By: <div class="pro"><img id="" src="Assets/p1.png" alt=""></div><b><span id="art-author">—</span></b></span>
           <div class="metas">
-          <span><i class="far fa-clock"></i> <span id="art-date">—</span></span>
+          <span>Published: <span id="art-date">—</span></span>
           <span>|<span id="art-readtime">—</span></span>
            <span><i class="far fa-eye"></i> <span id="art-views">—</span> views</span>
            
@@ -420,6 +495,18 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
       <div class="article-body reveal" id="art-body">
         <!-- paragraphs injected by JS -->
       </div>
+
+      <div id="author-profile" class="author-profile hidden">
+    <div class="author-profile-image">
+        <img id="author-profile-img" src="" alt="">
+    </div>
+
+    <div class="author-profile-info">
+        <h3 id="author-profile-name"></h3>
+        <p id="author-profile-bio"></p>
+    </div>
+</div>
+
 
       <div class="article-tags" ><span style="font-size: 15px; "><b>Tags:</b></span>
       <div  id="art-tags"><span>Tags:</span></div>
@@ -490,7 +577,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
   </div>
 </footer>
 
-<!-- ================= MOBILE BOTTOM TAB BAR ================= -->
+<!-- ================= MOBILE BOTTOM TAB BAR ================= 
 <nav class="tabbar" id="tabbar">
   <ul>
     <li><a href="Treanding.html" class="active"><i class="fas fa-fire"></i> Trending</a></li>
@@ -500,7 +587,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
     <li><a href="Signin.html"><i class="fa-solid fa-envelope"></i>Subscribe</a></li>
   </ul>
 </nav>
-
+-->
 <!-- ================= MOBILE DRAWER ================= -->
 <div class="drawer-scrim" id="drawer-scrim" onclick="toggleDrawer()"></div>
 <aside class="drawer" id="drawer">
@@ -536,6 +623,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
 
 <!-- Article data (shared across pages) -->
 <script src="trend-data.js"></script>
+<script src="team-data.js"></script>
 <script>
   /* Worker URL for the view counter — declared up top so it's available
    before renderArticle() (called below) triggers initViewCounter(). */
@@ -600,6 +688,46 @@ const slug = getSlugFromURL();
 
   const maker = document.getElementById('art-author');
 maker.innerHTML = `<a href="../profile.html?name=${encodeURIComponent(article.author)}">${escapeHTML(article.author)}</a>`;
+
+// ---------- AUTHOR PROFILE ----------
+const authorProfile = document.getElementById('author-profile');
+const authorName = document.getElementById('author-profile-name');
+const authorBio = document.getElementById('author-profile-bio');
+const authorImg = document.getElementById('author-profile-img');
+
+// Make sure TEAM exists and find the matching author
+const authorData = typeof TEAM !== 'undefined'
+    ? TEAM.find(person =>
+        person.name?.trim().toLowerCase() ===
+        article.author?.trim().toLowerCase()
+      )
+    : null;
+
+if (authorData && (authorData.bio || authorData.image)) {
+
+    authorName.textContent = authorData.name || '';
+    authorBio.textContent = authorData.bio || '';
+
+    if (authorData.image) {
+        authorImg.src = authorData.image;
+        authorImg.alt = authorData.name || 'Author';
+
+        authorImg.style.display = 'block';
+
+        authorImg.onerror = function() {
+            this.style.display = 'none';
+            console.error('Author image could not load:', this.src);
+        };
+
+    } else {
+        authorImg.style.display = 'none';
+    }
+
+    authorProfile.classList.remove('hidden');
+
+} else {
+    authorProfile.classList.add('hidden');
+}
 
   const tagsWrap = document.getElementById('art-tags');
   tagsWrap.innerHTML = (article.tags || []).map(t => `<span class="tag">${escapeHTML(t)}</span>`).join('');

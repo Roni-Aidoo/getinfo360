@@ -67,12 +67,12 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-09 at 07.21.10.jpeg" alt="BEKWAI DISTRICT COURT REMANDS ZAKARIA ABDULAI OVER RAPE CASE INVOLVING OBUASI SHTS STUDENT" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-09 at 07.21.10.jpeg" alt="Bekwai District Court Remands Zakaria Abdulai Over Rape Case Involving Obuasi Shts Student" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">BEKWAI DISTRICT COURT REMANDS ZAKARIA ABDULAI OVER RAPE CASE INVOLVING OBUASI SHTS STUDENT</p>
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Bekwai District Court Remands Zakaria Abdulai Over Rape Case Involving Obuasi Shts Student</p>
         <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Former Obuasi SHTS headmaster Zakaria Abdulai has been charged with rape and remanded into police custody by the Bekwai District Court over a case involving a…</p>
         <a href="https://getinfoonline.com/news/bekwai-district-court-remands-zakaria-abdulai-over-rape-case.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
@@ -126,14 +126,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/Screenshot_20260729-123308.jpg" alt="LOVE AND FORGIVENESS" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/ronaldaidoo.webp" alt="Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">LOVE AND FORGIVENESS</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">I have come to understand that our ability to live peacefully with others is not determined by how much we know, how wealthy we are or how influential we have…</p>
-        <a href="https://getinfoonline.com/articles/love-and-forgiveness.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">From a health geography perspective, the physical environment directly dictates human well-being. When the air we breathe and the spaces we inhabit are comprom…</p>
+        <a href="https://getinfoonline.com/articles/healthy-space-healthy-place-healthy-people-navigating-ghana-s-harsh-weather-tran.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -143,14 +143,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/IMG_92fe3018-c847-42ba-b9ad-df069ca30dd9.jpg" alt="Who Is Agent Swarm? Understanding The Ai-Powered Cyberattack Behind Ghana&apos;s Banking Disruptions" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/Screenshot_20260729-123308.jpg" alt="LOVE AND FORGIVENESS" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Who Is Agent Swarm? Understanding The Ai-Powered Cyberattack Behind Ghana&apos;s Banking Disruptions</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Bank of Ghana has raised concerns about sophisticated cyberattacks involving coordinated artificial intelligence agents. But who or what is Agent Swarm, ho…</p>
-        <a href="https://getinfoonline.com/articles/agent-swarm-bog-reveals-sophisticated-cyberattack-behind-banking-disruptions.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">LOVE AND FORGIVENESS</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">I have come to understand that our ability to live peacefully with others is not determined by how much we know, how wealthy we are or how influential we have…</p>
+        <a href="https://getinfoonline.com/articles/love-and-forgiveness.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

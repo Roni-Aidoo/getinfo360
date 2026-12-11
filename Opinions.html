@@ -34,9 +34,9 @@
   --radius-sm: 12px;
   --header-h: 64px;
   --tabbar-h: 66px;
-  --font-display:'Montserrat', sans-serif;
-  --font-body:'Public Sans', sans-serif;
-  --font-mono:'Public Sans', sans-serif;
+  --font-display:'Montserrat', poppins;
+  --font-body:'Public Sans', poppins;
+  --font-mono:'Public Sans', poppins;
 }
 
 [data-theme="dark"]{
@@ -484,7 +484,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
     <div>Developed by: Rankofsoft &amp; TopCut</div>
   </div>
 </footer>
-
+<!--
 <nav class="tabbar" id="tabbar">
   <ul>
    <li><a href="Treanding.html" onclick="setTab(this)"><i class="fas fa-fire"></i> Trending</a></li>
@@ -494,7 +494,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
     <li><a href="Signin.html" onclick="setTab(this)"><i class="fa-solid fa-envelope"></i>Subscribe</a></li>
   </ul>
 </nav>
-
+-->
 <div class="drawer-scrim" id="drawer-scrim" onclick="toggleDrawer()"></div>
 <aside class="drawer" id="drawer">
   <div class="drawer-close"><button class="icon-btn" onclick="toggleDrawer()"><i class="fas fa-xmark"></i></button></div>
@@ -565,13 +565,13 @@ function renderListingFeed(){
   grid.innerHTML = items.map(article => `
  
      <a class="trend-row1" href="/articles/${encodeURIComponent(article.slug)}.html">
-      
+      <div class="trend-thumb1"><img src="${article.image}" alt="${escapeHtml(article.title)}"></div>
       <div class="trend-info1">
          <span class="card-cat" style=" display: flex; justify-content: space-between; margin-bottom:10px; margin-top:3px;"><b>${escapeHtml(article.category)} </b> </span>
         <h4 class="name" style="font-family:var(--font-display);">${escapeHtml(article.title)}</h4>
       <span class="card-cat" style=""> <div class="card-date" style="gap:5px; display:flex; color:var(--ink1); margin-bottom:-10px;">${escapeHtml(article.date)}</div></span>
       </div>
-      <div class="trend-thumb1"><img src="${article.image}" alt="${escapeHtml(article.title)}"></div>
+      
     </a>
   `).join('');
   

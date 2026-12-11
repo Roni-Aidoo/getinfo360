@@ -9,6 +9,37 @@
 
 const ARTICLES = [
     {
+    slug: "healthy-space-healthy-place-healthy-people-navigating-ghana-s-harsh-weather-tran",
+    title: "Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition",
+    category: "Environment & Health",
+    author: "Ronald Aidoo",
+    date: "December 11, 2026",
+    readTime: "4 min read",
+    image: "/Assets/ronaldaidoo.webp",
+    imageCaption: "Mr. Ronald Aidoo",
+    excerpt: "From a health geography perspective, the physical environment directly dictates human well-being. When the air we breathe and the spaces we inhabit are compromised by heat and dust, our bodies are placed under severe physiological stress",
+    tags: ["Public Health", "Environment", "geography", "Harmattan", "Ghana News", "Ronald Aidoo"],
+    body: [
+      "<b>As Ghana transitions into the peak of the dry season (Harmattan), communities across the country are experiencing a sharp and challenging shift in atmospheric conditions. </b>",
+      "The days are characterized by intense heat and extreme dryness that linger well into the evening, followed by an abrupt drop in temperature resulting in cold nights and early mornings. Compounding these temperature fluctuations is a heavy blanket of dust and particulate matter suspended in the air, significantly degrading overall air quality.",
+      "From a health geography perspective, the physical environment directly dictates human well-being. When the air we breathe and the spaces we inhabit are compromised by heat and dust, our bodies are placed under severe physiological stress, triggering a wide range of preventable health risks.",
+      "## The Health Risks of Poor Air Quality and Extreme Temperatures",
+      "The combination of scorching daytime heat, chilly nights, and dust-laden air creates a fertile ground for both immediate discomforts and severe medical emergencies:",
+      "•	<b>Respiratory Tract Infections:</b> Inhaling fine dust particles irritates the nasal passages, throat, and lungs, leading to frequent colds, persistent dry coughs, catarrh, and sinusitis.",
+      "•	<b>Heat Stress and Dehydration:</b> Prolonged exposure to high daytime temperatures accelerates fluid loss through sweat and respiration. This manifests as early fatigue, dizziness, severe headaches, nausea, and general body pains.",
+      "•	<b>Ocular Irritation:</b> Dust and dry winds strip the eyes of their natural moisture, causing redness, itching, tearing, and temporarily blurred or poor vision.",
+      "•	<b>Asthma and Allergies (Severe Complication): </b>Dust acts as a potent allergen and irritant, easily triggering acute, life-threatening asthma attacks and bronchitis.",
+      "•	<b>Kidney Stones (Severe Complication): </b>Chronic dehydration caused by hot, dry weather concentrates minerals and salts in the urine, significantly increasing the risk of painful kidney stone formation.",
+      "## Who Is Most at Risk?",
+      "While everyone is exposed to these environmental hazards, certain demographics face heightened vulnerability due to their physiological makeup or pre-existing health status:",
+      "<b>Children:</b>	Their immune systems and lungs are still developing, and they breathe faster than adults, inhaling more polluted air relative to their body weight. Active outdoor play also increases heat and dust exposure.<br>\n<b>Pregnant Women:</b>	Pregnancy places extra demands on the cardiovascular and respiratory systems. Severe dehydration and heat stress during this period can lead to complications for both mother and baby. <br>\n<b>Individuals with Underlying Conditions:</b>	Those living with asthma, hypertension, sickle cell disease, heart conditions, or chronic kidney issues are far more likely to experience acute flare-ups triggered by environmental stressors. <br>\n<b>The Elderly & Outdoor Workers:</b>	Older adults have a reduced ability to regulate body temperature, while street vendors, drivers, construction workers, and farmers endure prolonged, direct exposure to the elements.",
+      "## Actionable Preventive Measures: Protecting Yourself and Your Space",
+      "Mitigating the impact of this harsh weather requires deliberate, everyday habits that protect both your personal health and your immediate living environment:",
+      "<b>1. Practice Regular Hand Hygiene: </b>Wash your hands frequently with soap under running water, or use an alcohol-based hand sanitizer. Dust carries bacteria and viruses that easily transfer from surfaces to your eyes, nose, and mouth.\n<br>\n<b>2. Hydrate Constantly: </b>Do not wait until you feel thirsty to drink water. Sip clean water consistently throughout the day to replenish lost fluids, regulate body temperature, and flush out your kidneys.\n<br>\n\n<b>3. Wear a Nose Mask Outdoors: </b> Whenever you step out of your home—especially along dusty roads, in markets, or during windy periods—wear a well-fitted nose mask to filter out harmful dust particles before they reach your lungs.\n<br>\n\n<b>4. Maintain a Dust-Free Living Space: </b> Keep your indoor environment clean to minimize indoor air pollution. Mop floors regularly with water and mild detergent rather than dry-sweeping (which simply kicks dust back into the air). Pay close attention to wiping down louvre blades, window sills, fans, bathrooms, and restrooms, and wash beddings and curtains frequently.\n<br>\n\n<b>5. Eat Balanced Meals and Fresh Fruits: </b> Boost your immune system by eating nutrient-dense, balanced meals. Incorporate plenty of water-rich fruits (such as watermelon, oranges, and pineapples) and vegetables into your diet to support hydration and cellular repair.\n<br>\n\n<b>6. Engage in Moderate Exercise: </b> Stay physically active through gentle routines like brisk walking. However, time your workouts wisely—exercise during the cooler early morning or late evening hours, and avoid strenuous outdoor exertion when dust levels are visibly high.\n<br>\n\n<b>7. Dress Appropriately for Temperature Swings: </b> Wear light, breathable, loose-fitting cotton clothing during the hot afternoons, and keep warm layers handy to protect yourself against the sudden chill at night and early morning.",
+      "Human health cannot be separated from environmental health. When we take intentional steps to keep our immediate spaces clean and our surroundings safe, we build a buffer against harsh climatic shifts. Remember: when the space and place are healthy, no matter the change in atmospheric conditions, people will be healthy."
+    ]
+  },
+    {
     slug: "love-and-forgiveness",
     title: "LOVE AND FORGIVENESS",
     category: "Life",
@@ -181,7 +212,7 @@ const ARTICLES = [
     readTime: "2 min read",
     image: "/Assets/Bible Show Background.jpg",
     imageCaption: "Credit: Rankofsoft_designs",
-    excerpt: "Rev. 16:8-9\nEl Niño \nWorld Meteorological Organization (WMO) and NOAA’s Climate Prediction Center (CPC), confirm that ocean and atmospheric conditions remain a major warm phase expected to peak between late 2026 and early 2027. Central equatorial Pacific sea surface temperatures crossed a unprecedented threshold of 30°C, with regional weekly temperature anomalies running +3.0°C to +3.3°C above average. Scientists are measuring intensity levels approaching or EXCEEDING historic \"Super El Niño\" events recorded in 1997–98 and 2015–16. Forecast has been made that maximum intensity hits between November 2026 and January 2027. Forecasters expect El Niño conditions to persist through March–May 2027.",
+    excerpt: "Have you noticed how everything is happening verse by verse? All these events are events where its massiveness have not been recorded ",
     tags: ["Bible", "Revelation", "El Niño", "End times", "God"],
     body: [
       "<b>Rev. 16:8-9\nEl Niño \nWorld Meteorological Organization (WMO) and NOAA’s Climate Prediction Center (CPC), confirm that ocean and atmospheric conditions remain a major warm phase expected to peak between late 2026 and early 2027. Central equatorial Pacific sea surface temperatures crossed an unprecedented threshold of 30°C, with regional weekly temperature anomalies running +3.0°C to +3.3°C above average. Scientists are measuring intensity levels approaching or EXCEEDING historic \"Super El Niño\" events recorded in 1997–98 and 2015–16. Forecast has been made that maximum intensity hits between November 2026 and January 2027. Forecasters expect El Niño conditions to persist through \nMarch–May 2027.</b>",
@@ -197,7 +228,7 @@ const ARTICLES = [
     slug: "an-open-letter-to-the-ministry-of-education-ghana-education-service-and-all-stak",
     title: "An Open Letter To The Ministry Of Education, Ghana Education Service And All Stakeholders: Let Us Use Technology To End Sexual Abuse In Our Schools",
     category: "Education",
-    author: "Emmanuel Butler Arthur ( A Ghanaian Teacher)",
+    author: "Emmanuel Butler Arthur",
     date: "October 13, 2026",
     readTime: "4 min read",
     image: "/Assets/IMG-20261013-WA0033.jpg",
@@ -702,7 +733,7 @@ const ARTICLES = [
     readTime: "3 min read",
     image: "/Assets/61.webp",
     imageCaption: "Ali Issaka,beneficiary of the One Million Coders Programme",
-    excerpt: "The inspiration still lingers no matter an individual's age; so it seems when a 61 - year old man becomes the beneficiary of One million from a Coders Programme. This 61 - year old man had the inspiration to change his life by taking on a new skill aside he being a construction worker. It worked out and now pursuing his dream of acquiring digital skills. This new skill - Coding, his inspiration, changed his life.",
+    excerpt: "This perception among the Ghanaian youth is highly debated and so the majority cling to the order of the day without any inspiration to veiw that opportunity or veer it in a different way.",
     tags: ["Ghana", "Ghanaian Youth", "Innovation", "Digital skills", "Technology", "Alexander Kofi-Mensah Mould", "CEO of Millennium Development Authority (MiDA)", "Ghana Youth Spotlight Awards", "This Is Ghana Exhibitions", "Entrepreneurial skills", "Risk-taking"],
     body: [
       "The inspiration still lingers no matter an individual's age; so it seems when a 61 - year old man becomes the beneficiary of One million from a Coders Programme. This 61 - year old man had the inspiration to change his life by taking on a new skill aside he being a construction worker. It worked out and now pursuing his dream of acquiring digital skills. This new skill - Coding, his inspiration, changed his life.",
@@ -712,9 +743,7 @@ const ARTICLES = [
       "He emphasized that relying solely on natural resources without building human capability and problem-solving skills leaves a nation stagnant and that failing to innovate weakens the country. He cautioned against relying on past formulas or falling into \"entitlement and blame.\" He argued that if the young generation does not intentionally learn to create value and execute ideas, national prosperity simply will not happen.",
       "He also argued, that harnessing innovation saves the nation; that true development is \"a nation’s ability to solve its own problems\", through disciplined execution, adaptability, and value creation. He challenged youth to shift their mindset from “Where can I find a job?\"  to “What problem can I learn to solve?” The capability and local innovation are what ultimately build new industries and sustain economic growth.",
       "Similarly, figures in Ghana's tech and creative ecosystems like High-profile entrepreneurs, creative directors, and industry icons frequently featured at events of the Ghana Youth Spotlight Awards and This Is Ghana Exhibitions—have consistently emphasized that without a shift toward modern technology, digital skills, and entrepreneurial risk-taking, the youth will be left behind in the global economy.",
-       "## Follow the Social of the Writer for inspiring Stories:",
-      "YouTube:\n<a href=\"https://youtube.com/@jessemabery?si=anlMKW-Gn5phvJmA\"> https://youtube.com/@jessemabery?si=anlMKW-Gn5phvJmA</a>",
-      "Tiktok: <a href=\"tiktok.com/@mabery898\">tiktok.com/@mabery898</a>",
+       
       
     ]
   },
@@ -1043,7 +1072,7 @@ const ARTICLES = [
     slug: "a-decade-of-contagious-worship-about-omi-and-the-seraphim-music",
     title: "A Decade of Contagious Worship: About Omi And The Seraphim Music Ministry",
     category: "Entertainment",
-    author: "Rankof",
+    author: "Info Desk",
     date: "August 14, 2026",
     readTime: "1 min read",
     image: "/Assets/omi.jpeg",
@@ -1060,8 +1089,7 @@ const ARTICLES = [
       "As an inclusive, non-denominational ministry, the team comprises singers, instrumentalists, media personnel, auditorium decorators, and event organizers. Beyond hosting their own programs, the group regularly ministers at churches, schools, and community gatherings of any size.",
       "<div class=\"EV\"><img src=\"/Assets/omi3.jpg\" alt=\"letter1\" ></div>",
       "In addition to music and word ministry, the group incorporates health education and awareness into its outreach.",
-      "this year’s edition promises to be a memorable gathering filled with inspiring music, heartfelt worship and spiritual fellowship. The programme is scheduled for Sunday, August 16, 2026, at 4:00 p.m. at Joy Baptist Church, Santasi Fankyenebra.\nWorshippers, music enthusiasts and the general public are warmly invited to be part of this special occasion and experience an atmosphere where worship becomes truly contagious.",
-      "<b>Omi's Contact: (+233) 594 954 035 | Email: rasomi88@gmail.com</b>"
+      "this year’s edition promises to be a memorable gathering filled with inspiring music, heartfelt worship and spiritual fellowship. The programme is scheduled for Sunday, August 16, 2026, at 4:00 p.m. at Joy Baptist Church, Santasi Fankyenebra.\nWorshippers, music enthusiasts and the general public are warmly invited to be part of this special occasion and experience an atmosphere where worship becomes truly contagious."
     ]
   },
   {

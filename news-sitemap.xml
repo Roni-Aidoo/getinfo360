@@ -2,25 +2,14 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://getinfoonline.com/news/bekwai-district-court-remands-zakaria-abdulai-over-rape-case.html</loc>
+    <loc>https://getinfoonline.com/articles/healthy-space-healthy-place-healthy-people-navigating-ghana-s-harsh-weather-tran.html</loc>
     <news:news>
       <news:publication>
         <news:name>Getinfo Online</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2026-12-09T08:00:00.000Z</news:publication_date>
-      <news:title>BEKWAI DISTRICT COURT REMANDS ZAKARIA ABDULAI OVER RAPE CASE INVOLVING OBUASI SHTS STUDENT</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/obuasi-shts-headmaster-dismissed-over-sexual-misconduct-allegations.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-08T08:00:00.000Z</news:publication_date>
-      <news:title>Obuasi Shts Headmaster Dismissed Over Sexual Misconduct Allegations</news:title>
+      <news:publication_date>2026-12-11T08:00:00.000Z</news:publication_date>
+      <news:title>Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition</news:title>
     </news:news>
   </url>
 </urlset>
