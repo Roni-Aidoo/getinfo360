@@ -8,6 +8,24 @@
    ============================================================ */
 
 const TRENDING = [
+    {
+    slug: "cheddar-picked-up-by-national-security-personnel-later-released",
+    title: "Cheddar picked up by National Security personnel, later released",
+    category: "News",
+    author: "Info Desk",
+    date: "December 11, 2026",
+    readTime: "1 min read",
+    image: "/Assets/WhatsApp Image 2026-12-11 at 07.48.02.jpeg",
+    imageCaption: "Credit: Web",
+    excerpt: "A video circulating widely on social media shows the businessman alongside his bodyguard engaging in a heated exchange with men wearing police-branded vests.",
+    tags: ["Cheddar", "Ghana News"],
+    body: [
+      "Founder and leader of the New Force Movement, Nana Kwame Bediako, popularly known as Cheddar, has reportedly been arrested by men believed to be National Security operatives.",
+      "A video circulating widely on social media shows the businessman alongside his bodyguard engaging in a heated exchange with men wearing police-branded vests.",
+      "It remains unclear why the businessman was reportedly arrested or what prompted the encounter. No official explanation has so far been provided by the National Security apparatus.",
+      "However, sources say Cheddar was picked up and accompanied the operatives in the company of his lawyers. He has since been released."
+    ]
+  },
   {
     slug: "60-year-old-man-arrested-with-20-parcels-of-suspected-indian-hemp-in-juaboso",
     title: "60-Year-Old Man Arrested With 20 Parcels Of Suspected Indian Hemp In Juaboso",

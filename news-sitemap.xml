@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/cheddar-picked-up-by-national-security-personnel-later-released.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-11T08:00:00.000Z</news:publication_date>
+      <news:title>Cheddar picked up by National Security personnel, later released</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/60-year-old-man-arrested-with-20-parcels-of-suspected-indian-hemp-in-juaboso.html</loc>
     <news:news>
       <news:publication>
