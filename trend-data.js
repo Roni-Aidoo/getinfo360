@@ -9,6 +9,27 @@
 
 const TRENDING = [
   {
+    slug: "60-year-old-man-arrested-with-20-parcels-of-suspected-indian-hemp-in-juaboso",
+    title: "60-Year-Old Man Arrested With 20 Parcels Of Suspected Indian Hemp In Juaboso",
+    category: "Crime",
+    author: "Info Desk",
+    date: "December 11, 2026",
+    readTime: "2 min read",
+    image: "/Assets/WhatsApp Image 2026-12-11 at 04.45.47.jpeg",
+    imageCaption: "60-year-old man, identified as Kojo Issah",
+    excerpt: "A 60-year-old man identified as Kojo Issah has been arrested by the Juaboso District Police Command in the Western North Region for allegedly possessing 20 parcels of dried leaves suspected to be Indian hemp.",
+    tags: ["Kojo Issah", "Juaboso", "Indian Hemp", "Police Arrest", "Drug Possession", "Western North Region", "Crime", "Ghana"],
+    body: [
+      "<b>A 60-year-old man, identified as Kojo Issah, has been arrested by the Juaboso District Police Command in the Western North Region for allegedly possessing 20 parcels of dried leaves suspected to be Indian hemp.</b>",
+      "The arrest was made at Bonsu Nkwanta following police intelligence that a man was transporting suspected narcotic substances on a motorbike.",
+      "According to a report by 3News, a police team led by the Juaboso District Commander, Superintendent Isaac Otsin, with assistance from ASP Jacob Ngmen-Nyean, proceeded to the community and apprehended the suspect.",
+      "A search of his motorbike reportedly led to the retrieval of 20 yellow-labelled parcels containing dried leaves suspected to be Indian hemp, popularly known as wee.",
+      "Police investigations indicate that the suspect allegedly transported the substances from Nsuhunu in the Bono Region to Bonsu Nkwanta, with the intention of selling them within the community or in neighbouring Ivory Coast.",
+      "Kojo Issah was subsequently arraigned before the Juaboso District Court, presided over by His Honour Samuel Entee Jnr., and remanded pending further investigations.",
+      "The court also directed that the suspected narcotic substances be sent to a forensic laboratory for examination and analysis. Meanwhile, the exhibits remain in police custody as investigations continue."
+    ]
+},
+  {
     slug: "bekwai-district-court-remands-zakaria-abdulai-over-rape-case",
     title: "Bekwai District Court Remands Zakaria Abdulai Over Rape Case Involving Obuasi Shts Student",
     category: "Crime",
