@@ -5,7 +5,6 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6699341794407199"
      crossorigin="anonymous"></script>
-<meta name="google-adsense-account" content="ca-pub-6699341794407199">
 <link rel="Shortcut icon" type="x-icon" href="Assets\g.png">
 <title>Getinfo Online — Trending News, Articles & Analysis</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
@@ -52,12 +51,14 @@
   --gold:#D6A339;
   --ember:#f88b0f;
   --line:#E1E1D6;
+  --ash:#E9EAEC;
+  --ash-line:#C8CAD0;
   --shadow: 0 10px 30px -12px rgba(14,17,22,0.18);
   --shadow-lg: 0 24px 60px -20px rgba(14,17,22,0.28);
   --radius: 18px;
   --radius-sm: 12px;
   --header-h: 64px;
- --brando:#1f0c70;
+  --brando:#1f0c70;
   --tabbar-h: 66px;
   --font-display:'Montserrat', poppins;
   --font-body:'Public Sans', poppins;
@@ -74,9 +75,11 @@
   --brand:#1f0c70;
   --brand-light:#122019;
   --gold:#E8BE5C;
- --ember:#f88b0f;
- --brando:#fff;
+  --ember:#f88b0f;
+  --brando:#fff;
   --line:#23262E;
+  --ash:#1D2027;
+  --ash-line:#343945;
   --shadow: 0 10px 30px -12px rgba(0,0,0,0.5);
   --shadow-lg: 0 24px 60px -20px rgba(0,0,0,0.6);
 }
@@ -212,7 +215,7 @@ nav.desktop-nav a.top-link:hover, nav.desktop-nav a.top-link.active{
 .chip{
   flex-shrink:0; padding:8px 16px; border-radius:30px;
   font-size:0.85rem; font-weight:600; color:var(--ink-soft);
-  background:var(--surface); ;
+  background:var(--surface);
   transition:all .2s ease;
 }
 .chip:hover{ border-color:var(--brand); color:var(--brand); }
@@ -239,9 +242,9 @@ main{ padding-top:26px; padding-bottom:60px; }
 .see-all i{ font-size:0.75rem; transition:transform .2s ease; }
 .see-all:hover i{ transform:translateX(3px); }
 
-.listing-layout{ display:grid; grid-template-columns:2fr 1fr; gap:40px; padding-bottom:60px; }
-.listing-feed{ display:flex; flex-direction:column; gap:36px; }
-@media (max-width:992px){ .listing-layout{ grid-template-columns:1fr; } }
+.listing-layout{ display:grid; grid-template-columns:minmax(0,2fr) minmax(0,1fr); gap:40px; padding-bottom:60px; }
+.listing-feed{ display:flex; flex-direction:column; gap:36px; min-width:0; }
+@media (max-width:992px){ .listing-layout{ grid-template-columns:minmax(0,1fr); } }
 
 /* ---------- HERO SLIDESHOW ---------- */
 .hero-slideshow{
@@ -337,48 +340,57 @@ main{ padding-top:26px; padding-bottom:60px; }
   margin-top:auto; padding-top:10px; display:flex; align-items:center; gap:10px;
   font-size:0.78rem; color:var(--ink-soft); font-family:var(--font-mono);
 }
-.some{
-  display: grid; 
-  grid-template-columns:2fr 1fr; gap:40px; padding-bottom:60px;
-}
-@media (max-width:992px){ .some{ grid-template-columns:1fr; } }
 
+/* ---------- TRENDING (shared) ---------- */
+.trend-empty{ padding:20px 4px; color:var(--ink-soft); font-size:0.9rem; }
 
-/* ---------- TRENDING NUMBERED LIST (sidebar content, merged inline) ---------- */
-.trending-panel{
-  background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
-  padding:24px; box-shadow:var(--shadow); margin-bottom:44px;
-}
-#trend-rows{
-  display:grid; grid-template-columns:repeat(2,1fr); gap:16px;
-}
-
-.trend-row{
-  display:flex; flex-direction:column; gap:10px; 
-}
-.trend-thumb{ width:100%; aspect-ratio:4/3; border-radius:10px; overflow:hidden; flex-shrink:0; background:var(--brand-light); }
-.trend-thumb img{ width:100%; height:100%; object-fit:cover; }
-.trend-info h4{ font-size:0.92rem; font-weight:700; line-height:1.35; }
-.trend-info .trend-date{ font-size:0.72rem; color:var(--ink-soft); margin-top:4px; font-family:var(--font-mono); }
-.trend-empty{ grid-column:1/-1; padding:20px 4px; color:var(--ink-soft); font-size:0.9rem; }
-
-.trending-panel1{
-  background:none;;
-  padding:24px; ; margin-bottom:44px;
-}
 .trend-row1{
-  display:flex; align-items:center; gap:16px; padding:14px 0;
+  display:flex; align-items:center; gap:14px; padding:14px 0;
   border-bottom:1px solid var(--line);
 }
 .trend-row1:last-child{ border-bottom:none; padding-bottom:0; }
 .trend-row1:first-child{ padding-top:0; }
-.trend-thumb1{ width:64px; height:64px; border-radius:10px; overflow:hidden; flex-shrink:0; background:var(--brand-light); }
+.trend-thumb1{ width:70px; height:70px;  overflow:hidden; flex-shrink:0; background:var(--brand-light); }
 .trend-thumb1 img{ width:100%; height:100%; object-fit:cover; }
-.trend-info1 h4{ font-size:0.95rem; font-weight:600; line-height:1.35; }
+.trend-info1 h4{ font-size:1rem; font-weight:600; line-height:1.35; }
 .trend-info1 .trend1-date{ font-size:0.75rem; color:var(--ink-soft); margin-top:4px; font-family:var(--font-mono); }
 
+/* ---------- LATEST NEWS + OPINIONS, side by side in main ---------- */
+.news-columns{
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; align-items:start;
+}
+.news-columns .section-head{
+  align-items:center; padding:8px 0;
+  border-top:1px solid var(--ink-soft); border-bottom:1px solid var(--line);
+}
+.news-columns .section-head h2{ font-size:17px; text-transform:uppercase; }
+.news-columns .see-all{ margin-right:0; }
+@media (max-width:700px){ .news-columns{ grid-template-columns:minmax(0,1fr); } }
+
+/* first item in each column: big lead story */
+.lead-story{ display:block; padding-bottom:16px; border-bottom:1px solid var(--line); }
+.lead-img{ aspect-ratio:16/10;  overflow:hidden; background:var(--brand-light); margin-bottom:12px; }
+.lead-img img{ width:100%; height:100%; object-fit:cover; transition:transform .4s ease; }
+.lead-story:hover .lead-img img{ transform:scale(1.04); }
+.lead-story h3{
+  font-family:var(--font-display); font-size:1.2rem; font-weight:700; line-height:1.3;
+  overflow:hidden; display:-webkit-box; -webkit-box-orient:vertical; -webkit-line-clamp:3;
+}
+.lead-text{ min-height:132px; }
+@media (max-width:700px){ .lead-text{ min-height:0; } }
+.lead-meta{ margin-top:8px; font-size:0.78rem; color:var(--ink-soft); }
+.lead-meta span{ display:block; }
+.lead-story + .trend-row1{ padding-top:14px; }
+
+/* ---------- QUOTES + ART ---------- */
+.some{
+  display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:28px; align-items:start;
+}
+.some > section{ min-width:0; }
+@media (max-width:700px){ .some{ grid-template-columns:minmax(0,1fr); } }
+
 /* ---------- QUOTE RAIL ---------- */
-.rail-section{ margin-bottom:44px; }
+.rail-section{ margin-bottom:0; }
 .hscroll{
   display:flex; gap:16px; overflow-x:auto; padding:4px 4px 14px; scroll-snap-type:x mandatory;
   scrollbar-width:none; cursor:grab;
@@ -387,7 +399,7 @@ main{ padding-top:26px; padding-bottom:60px; }
 .hscroll.dragging{ cursor:grabbing; }
 
 .quote-card{
-  min-width:300px; max-width:320px; flex-shrink:0; scroll-snap-align:start;
+  min-width:min(300px,100%); max-width:320px; flex-shrink:0; scroll-snap-align:start;
   background:var(--surface); border:1px solid var(--line); border-radius:var(--radius);
   padding:24px; box-shadow:var(--shadow);
 }
@@ -400,12 +412,33 @@ main{ padding-top:26px; padding-bottom:60px; }
 
 /* ---------- ART / CARTOON RAIL ---------- */
 .art-card{
-  min-width:280px; max-width:280px; flex-shrink:; scroll-snap-align:start;
-  border-radius:none; overflow:; background:var(--surface);
+  min-width:min(280px,100%); max-width:280px; flex-shrink:0; scroll-snap-align:start;
+  background:var(--surface);
   border:1px solid var(--line); box-shadow:var(--shadow);
 }
 .art-img{ aspect-ratio:4/3; overflow:hidden; }
 .art-img img{ width:100%; height:100%; object-fit:cover; }
+
+/* ---------- SIDEBAR: text-only latest list ---------- */
+.sidebar{ min-width:0; }
+.side-panel{ background:var(--ash); border-radius:12px; overflow:hidden; }
+.side-heading{
+  background:var(--brand); color:#fff; padding:14px 18px;
+  border-bottom:4px solid var(--ember);
+  font-family:var(--font-display); font-size:1.05rem; font-weight:800; text-transform:uppercase;
+}
+.side-heading span{ color:var(--ember); }
+.side-list{ padding:0 18px; }
+.side-list li{ border-bottom:1px solid var(--ash-line); }
+.side-list li:last-child{ border-bottom:none; }
+.side-list a{ display:block; padding:14px 0; }
+.side-type{
+  display:block; font-size:0.66rem; font-weight:700; letter-spacing:0.08em;
+  text-transform:uppercase; color:var(--ember); margin-bottom:4px;
+}
+.side-list h4{ font-size:0.9rem; font-weight:600; line-height:1.4; }
+.side-list a:hover h4{ color:var(--brando); text-decoration:underline; }
+.side-date{ display:block; font-size:0.72rem; color:var(--ink-soft); margin-top:4px; }
 
 /* ---------- NEWSLETTER ---------- */
 .newsletter{
@@ -546,23 +579,7 @@ footer.footer{
   .footer-container{ grid-template-columns:1fr; }
   .footer-bottom{ flex-direction:column; align-items:flex-start; }
   .hero-slideshow{ aspect-ratio:4/5; height:auto; }
-  .ASP1{
-    display: block;
-  }
-  aside{
-  
-  margin-top:-110px;
-
 }
-}
-.scroll{
-  width: 350px;
-}
-.qu{
-  width: 330px;
-  margin-top: -18px;
-}
-
 
 .trend-row2{
   display:flex; align-items:center; gap:16px; padding:14px 0;
@@ -579,9 +596,6 @@ footer.footer{
   margin-top: 10px;
   font-size: 10px;
 }
-
-
-
 </style>
 </head>
 <body>
@@ -603,7 +617,6 @@ footer.footer{
           </ul>
         </li>
         <li><a href="Treanding.html" class="top-link">Trending News</a></li>
-        
       </ul>
     </nav>
 
@@ -618,7 +631,10 @@ footer.footer{
                 try {
                     const name = localStorage.getItem('getinfo-username');
                     if (name) {
-                        authBtn.innerHTML = `<span style="font-size:0.78rem;font-weight:700;color:var(--brand);max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;">${name}</span>`;
+                        const label = document.createElement('span');
+                        label.style.cssText = 'font-size:0.78rem;font-weight:700;color:var(--brand);max-width:120px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;';
+                        label.textContent = name;
+                        authBtn.replaceChildren(label);
                         authBtn.href = '#';
                         authBtn.onclick = function(e) {
                             e.preventDefault();
@@ -639,8 +655,7 @@ footer.footer{
 <div class="ticker">
   <div class="tag"><span class="dot"></span> Trending</div>
   <div class="ticker-track-wrap">
-    <div class="ticker-track" id="ticker-track">
-    </div>
+    <div class="ticker-track" id="ticker-track"></div>
   </div>
 </div>
 
@@ -649,9 +664,7 @@ footer.footer{
   <div class="container">
     <div class="chip-rail">
       <a class="chip active" href="index.html">Home</a>
-      
-      <a class="chip" href="Opinions.html">Opinions<a>
-      
+      <a class="chip" href="Opinions.html">Opinions</a>
       <!--a class="chip" href="ano.html">Junior Insight</a-->
       <a class="chip" href="Treanding.html">Trending News</a>
       <a class="chip" href="Stories.html">Stories</a>
@@ -661,132 +674,98 @@ footer.footer{
 </div>
 
 <main class="container">
-   <div class="listing-layout">
-     <div class="listing-feed">
+  <div class="listing-layout">
+    <div class="listing-feed">
 
-  <!-- ================= HERO SLIDESHOW ================= -->
-  <!-- Slides are injected by JS: slide 1 = first TRENDING item, slide 2 = first ARTICLES item, slide 3 = first STORIES item -->
-  <div class="hero-slideshow reveal" id="hero-slideshow">
-    <div id="hero-slides"></div>
-    <button class="hero-arrow prev" id="hero-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
-    <button class="hero-arrow next" id="hero-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
-    <div class="hero-dots" id="hero-dots"></div>
-  </div>
-
-  <!-- ================= LATEST FEED ================= -->
-  <section>
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">TOP STORIES</span>
-        
+      <!-- ================= HERO SLIDESHOW ================= -->
+      <!-- Slides are injected by JS: slide 1 = first TRENDING item, slide 2 = first ARTICLES item, slide 3 = first STORIES item -->
+      <div class="hero-slideshow reveal" id="hero-slideshow">
+        <div id="hero-slides"></div>
+        <button class="hero-arrow prev" id="hero-prev" aria-label="Previous slide"><i class="fas fa-chevron-left"></i></button>
+        <button class="hero-arrow next" id="hero-next" aria-label="Next slide"><i class="fas fa-chevron-right"></i></button>
+        <div class="hero-dots" id="hero-dots"></div>
       </div>
-      
-    </div>
 
-    <!-- Filled by JS: 2 from articles-data.js, 1 from trend-data.js, 1 from stories-data.js -->
-    <div class="feed-grid reveal" id="feed-grid"></div>
-  </section>
+      <!-- ================= TOP STORIES ================= -->
+      <section>
+        <div class="section-head reveal">
+          <div><span class="eyebrow">TOP STORIES</span></div>
+        </div>
+        <div class="feed-grid reveal" id="feed-grid"></div>
+      </section>
 
- 
-<div class="some">
-  <!-- ================= QUOTE RAIL ================= -->
-  <section class="rail-section">
-    <div class="section-head reveal">
-      <div>
-        <span class="eyebrow">QUOTE WORTH CARRYING</span>
-        
+      <!-- ================= LATEST NEWS + OPINIONS ================= -->
+      <div class="news-columns">
+        <section>
+          <div class="section-head reveal">
+            <h2>Latest News</h2>
+            <a href="Treanding.html" class="see-all">View All</a>
+          </div>
+          <div id="trend-rows"></div>
+        </section>
+
+        <section>
+          <div class="section-head reveal">
+            <h2>Opinions</h2>
+            <a href="Opinions.html" class="see-all">View All</a>
+          </div>
+          <div id="trend-rowso"></div>
+        </section>
       </div>
-    </div>
-    <div class="qu">
-    <!-- Filled by JS from QUOTES in quote-art-data.js -->
-    <div class="hscroll reveal" id="quote-rail"></div>
-    </div>
-  </section>
 
-  <!-- ================= ART SPEAKS RAIL ================= 
-   <div class="ASP">
-  <section class="rail-section">
-    <div class="scroll">
-    <div class="section-head reveal" style="gap: 5px; border-bottom: var(--brando) 1px solid; border-top: var(--ink-soft) 1px solid; padding: 5px 5px;">
-      <div>
-        <span class="eyebrow">Daily cartoon</span>
-        
+      <!-- ================= QUOTES + ART ================= -->
+      <div class="some">
+        <section class="rail-section">
+          <div class="section-head reveal">
+            
+          </div>
+          <div class="hscroll reveal" id="quote-rail"></div>
+        </section>
+
+        <section class="rail-section">
+          <div class="section-head reveal">
+            <div><span class="eyebrow">DAILY CARTOON</span></div>
+            <a href="arts.html" class="see-all">View All</a>
+          </div>
+          <div class="hscroll reveal" id="art-rail"></div>
+        </section>
       </div>
-      <a href="arts.html" class="see-all">View All</a>
-    </div>
-    <!-- Filled by JS from ARTS in quote-art-data.js 
-    <div class="hscroll reveal" id="art-rail"></div>
-    </div>
-  </section>
-  </div>-->
-  <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
-         style="margin:28px 0;background:#fafafa;border:1px dashed #dddddd;border-radius:8px;">
-    <tr>
-      <td style="padding:20px;text-align:center;">
-        <p style="margin:0 0 10px 0;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#aaaaaa;">Advertisement</p>
-        <a href="mailto:advertise@getinfoonline.com" style="text-decoration:none;">
-          <p style="margin:0;font-size:13px;color:#999999;">Your ad could be here.</p>
-          <p style="margin:4px 0 0 0;font-size:12px;color:#bbbbbb;">Learn about advertising with us →</p>
-        </a>
-      </td>
-    </tr>
-  </table>
-  
-  </div>
- 
-  </div>
-  
-  <!-- Sidebar -->
 
-  
-   
-    <aside>
-   <!-- ================= TRENDING NOW (ranked list) ================= -->
-   <br><br>
-  <section class="rail-section" >
-    <div class="section-head reveal" style="gap: 5px; border-bottom:1px solid var(--line); border-top: var(--ink-soft) 1px solid; padding: 5px 5px;">
-      <div >
-        
-        
-        <h2  style="margin-left: 20px; font-size: 17px;">Latest News</h2>
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="background:#fafafa;border:1px dashed #dddddd;border-radius:8px;">
+        <tr>
+          <td style="padding:20px;text-align:center;">
+            <p style="margin:0 0 10px 0;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#aaaaaa;">Advertisement</p>
+            <a href="mailto:advertise@getinfoonline.com" style="text-decoration:none;">
+              <p style="margin:0;font-size:13px;color:#999999;">Your ad could be here.</p>
+              <p style="margin:4px 0 0 0;font-size:12px;color:#bbbbbb;">Learn about advertising with us →</p>
+            </a>
+          </td>
+        </tr>
+      </table>
+    </div>
+
+    <!-- ================= SIDEBAR ================= -->
+    <aside class="sidebar">
+      <div class="side-panel">
+        <h2 class="side-heading">Latest <span>Updates</span></h2>
+        <ul class="side-list" id="side-list"></ul>
       </div>
-      <a href="Treanding.html" class="see-all" >View All</i></a>
-    </div>
 
-    <div class="trending-panel1">
-      <div id="trend-rows"></div>
-    </div>
-  </section>
-
-  
-   <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
-         style="margin:28px 0;background:#fafafa;border:1px dashed #dddddd;border-radius:8px;">
-    <tr>
-      <td style="padding:20px;text-align:center;">
-        <p style="margin:0 0 10px 0;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#aaaaaa;">Advertisement</p>
-        <a href="mailto:advertise@getinfoonline.com" style="text-decoration:none;">
-          <p style="margin:0;font-size:13px;color:#999999;">Your ad could be here.</p>
-          <p style="margin:4px 0 0 0;font-size:12px;color:#bbbbbb;">Learn about advertising with us →</p>
-        </a>
-      </td>
-    </tr>
-  </table>
-
-  
-   <div class="section-head reveal"  style="gap: 5px; border-bottom: 1px solid var(--line); border-top: var(--ink-soft) 1px solid; padding: 5px 5px;">
-      <div>
-       
-        
-        <h2 style="margin-left: 20px; font-size: 17px;">OPINIONS</h2>
-      </div>
-      <a href="Opinions.html" class="see-all">View All</a>
-    </div>
-   <div class="trending-panel1 reveal">
-      <div id="trend-rowso"></div>
-    </div>
-
+      <table role="presentation" width="100%" cellpadding="0" cellspacing="0"
+             style="margin:28px 0;background:#fafafa;border:1px dashed #dddddd;border-radius:8px;">
+        <tr>
+          <td style="padding:20px;text-align:center;">
+            <p style="margin:0 0 10px 0;font-size:10px;letter-spacing:1px;text-transform:uppercase;color:#aaaaaa;">Advertisement</p>
+            <a href="mailto:advertise@getinfoonline.com" style="text-decoration:none;">
+              <p style="margin:0;font-size:13px;color:#999999;">Your ad could be here.</p>
+              <p style="margin:4px 0 0 0;font-size:12px;color:#bbbbbb;">Learn about advertising with us →</p>
+            </a>
+          </td>
+        </tr>
+      </table>
     </aside>
-     
+  </div>
 
   <!-- ================= NEWSLETTER ================= -->
   <!--section class="newsletter reveal">
@@ -797,7 +776,6 @@ footer.footer{
       <button type="submit">Subscribe</button>
     </form>
   </section-->
-</div>
 </main>
 
 
@@ -846,12 +824,11 @@ footer.footer{
   </div>
 </footer>
 
-<!-- ================= MOBILE BOTTOM TAB BAR ================= 
+<!-- ================= MOBILE BOTTOM TAB BAR =================
 <nav class="tabbar" id="tabbar">
   <ul>
     <li><a href="Treanding.html" onclick="setTab(this)"><i class="fas fa-fire"></i> Trending</a></li>
     <li><a href="Stories.html"  onclick="setTab(this)"><i class="fas fa-book"></i> Stories</a></li>
-    
     <li><a href="index.html"><span class="fab-circle"><i class="fas fa-house"></i></span></a></li>
     <li><a href="Opinions.html" onclick="setTab(this)"><i class="fas fa-newspaper"></i>Opinions</a></li>
     <li><a href="Signin.html" onclick="setTab(this)"><i class="fa-solid fa-envelope"></i>Subscribe</a></li>
@@ -1032,25 +1009,20 @@ function wireHeroSlideshow(total){
 }
 
 /* ============================================================
-   RENDER: "Latest Articles" feed grid
-   2 from articles-data.js (ARTICLES), 1 from trend-data.js (TRENDING),
-   1 from stories-data.js (STORIES) — always the first entries in each file.
+   RENDER: "Top Stories" feed grid
    ============================================================ */
 function buildCard(href, image, alt, category, title, date){
   return `
-
-  <a class="trend-row2" href="${href}">
+    <a class="trend-row2" href="${href}">
       <div class="trend-thumb2"><img src="${image}" alt="${escapeHtml(title)}"></div>
       <div class="trend-info2">
-         <span class="card-cat" style=" display: flex; justify-content: space-between; margin-bottom:10px; margin-top:3px;"><b>${escapeHtml(category)} </b> </span>
+        <span class="card-cat" style="display:flex; justify-content:space-between; margin-bottom:10px; margin-top:3px;"><b>${escapeHtml(category)}</b></span>
         <h4 class="name" style="font-family:var(--font-display);">${escapeHtml(title)}</h4>
-      <span class="card-cat" style=""> <div class="card-date" style="gap:5px; display:flex; color:var(--ink2); margin-bottom:-10px;">${escapeHtml(date)}</div></span>
+        <span class="card-cat"><div class="card-date" style="gap:5px; display:flex; color:var(--ink2); margin-bottom:-10px;">${escapeHtml(date)}</div></span>
       </div>
-      
     </a>
-     `;
+  `;
 }
-
 
 function renderFeedGrid(){
   const grid = document.getElementById('feed-grid');
@@ -1058,6 +1030,15 @@ function renderFeedGrid(){
 
   const cards = [];
 
+  
+  if(typeof TRENDING !== 'undefined'){
+    TRENDING.slice(1, 4).forEach(t => {
+      cards.push(buildCard(
+        `/news/${encodeURIComponent(t.slug)}.html`,
+        t.image, t.title, t.category, t.title, t.date
+      ));
+    });
+  }
   if(typeof ARTICLES !== 'undefined'){
     ARTICLES.slice(1, 3).forEach(a => {
       cards.push(buildCard(
@@ -1067,14 +1048,6 @@ function renderFeedGrid(){
     });
   }
 
-  if(typeof TRENDING !== 'undefined'){
-    TRENDING.slice(1, 4).forEach(t => {
-      cards.push(buildCard(
-        `/news/${encodeURIComponent(t.slug)}.html`,
-        t.image, t.title, t.category, t.title, t.date
-      ));
-    });
-  }
 
   if(typeof STORIES !== 'undefined'){
     STORIES.slice(1, 2).forEach(s => {
@@ -1089,49 +1062,100 @@ function renderFeedGrid(){
 }
 
 /* ============================================================
-   RENDER: "Trending Now" sidebar panel — first four trending items
+   RENDER: Latest News + Opinions columns (main)
    ============================================================ */
+function buildRow(href, image, title, meta,category){
+  return `
+    <a class="trend-row1" href="${href}">
+      
+
+      <div class="trend-thumb1"><img src="${image}" alt="${escapeHtml(title)}"></div>
+      <div class="trend-info1">
+        <span class="card-cat" style="display:flex; justify-content:space-between; margin-bottom:10px; margin-top:3px;"><b>${escapeHtml(category)}</b></span>
+        <h4 class="name">${escapeHtml(title)}</h4>
+        <div class="trend1-date">${escapeHtml(meta || '')}</div>
+      </div>
+    </a>
+  `;
+}
+
+function buildLead(href, item){
+  return `
+    <a class="lead-story" href="${href}">
+      <div class="lead-img"><img src="${item.image}" alt="${escapeHtml(item.title)}"></div>
+      <div class="lead-text">
+      <h3>${escapeHtml(item.title)}</h3>
+      <div class="lead-meta">
+        
+      </div>
+      </div>
+    </a>
+  `;
+}
+
 function renderTrendingPanel(){
   const wrap = document.getElementById('trend-rows');
   if(!wrap || typeof TRENDING === 'undefined') return;
 
-  const items = TRENDING.slice(4, 12);
+  const items = TRENDING.slice(4, 10);   // 6 items, to line up with Opinions
 
-  if(items.length === 0){
-    wrap.innerHTML = `<div class="trend-empty">No trending stories yet.</div>`;
-    return;
-  }
-
-  wrap.innerHTML = items.map((item, i) => `
-    <a class="trend-row" href="/news/${encodeURIComponent(item.slug)}.html">
-      <div class="trend-thumb"><img src="${item.image}" alt="${escapeHtml(item.title)}"></div>
-      <div class="trend-info">
-        <h4 class="name">${escapeHtml(item.title)}</h4>
-        <div class="trend-date">${escapeHtml(item.date)}</div>
-      </div>
-    </a>
-  `).join('');
+  wrap.innerHTML = items.length
+    ? items.map((t, i) => {
+        const href = `/news/${encodeURIComponent(t.slug)}.html`;
+        return i === 0 ? buildLead(href, t) : buildRow(href, t.image, t.title, t.date,t.category);
+      }).join('')
+    : `<div class="trend-empty">No trending stories yet.</div>`;
 }
 
 function renderArticlePanel(){
-  const wrapo = document.getElementById('trend-rowso');
-  if(!wrapo || typeof ARTICLES === 'undefined') return;
+  const wrap = document.getElementById('trend-rowso');
+  if(!wrap || typeof ARTICLES === 'undefined') return;
 
   const items = ARTICLES.slice(3, 9);
 
-  if(items.length === 0){
-    wrapo.innerHTML = `<div class="trend-empty">No trending stories yet.</div>`;
-    return;
+  wrap.innerHTML = items.length
+    ? items.map((a, i) => {
+        const href = `/articles/${encodeURIComponent(a.slug)}.html`;
+        return i === 0 ? buildLead(href, a) : buildRow(href, a.image, a.title, a.author,a.category);
+      }).join('')
+    : `<div class="trend-empty">No opinions yet.</div>`;
+}
+
+/* ============================================================
+   RENDER: Sidebar — 10 latest news + opinions, text only
+   ============================================================ */
+function renderSideList(){
+  const wrap = document.getElementById('side-list');
+  if(!wrap) return;
+
+  const news = (typeof TRENDING !== 'undefined' ? TRENDING : []).map(t =>
+    ({ ...t, type: 'News', href: `/news/${encodeURIComponent(t.slug)}.html` }));
+  const opinions = (typeof ARTICLES !== 'undefined' ? ARTICLES : []).map(a =>
+    ({ ...a, type: 'Opinion', href: `/articles/${encodeURIComponent(a.slug)}.html` }));
+
+  // Reads dates like "12 December 2026" or "December 12th, 2026"
+  const time = item => Date.parse(String(item.date || '').replace(/(\d+)(st|nd|rd|th)\b/i, '$1'));
+
+  let items = [...news, ...opinions];
+  if(items.every(item => !isNaN(time(item)))){
+    items.sort((a, b) => time(b) - time(a));   // newest first
+  } else {
+    // Dates can't all be read: alternate news and opinions in file order
+    items = [];
+    for(let i = 0; i < Math.max(news.length, opinions.length); i++){
+      if(news[i]) items.push(news[i]);
+      if(opinions[i]) items.push(opinions[i]);
+    }
   }
 
-  wrapo.innerHTML = items.map((item, i) => `
-    <a class="trend-row1" href="/articles/${encodeURIComponent(item.slug)}.html">
-      <div class="trend-thumb1"><img src="${item.image}" alt="${escapeHtml(item.title)}"></div>
-      <div class="trend-info1">
-        <h4 class="name">${escapeHtml(item.title)}</h4>
-        <div class="trend1-date">${escapeHtml(item.author)}</div>
-      </div>
-    </a>
+  wrap.innerHTML = items.slice(0, 10).map(item => `
+    <li>
+      <a href="${item.href}">
+        <span class="side-type">${item.type}</span>
+        <h4>${escapeHtml(item.title)}</h4>
+        <span class="side-date">${escapeHtml(item.date || '')}</span>
+      </a>
+    </li>
   `).join('');
 }
 
@@ -1141,11 +1165,6 @@ function renderArticlePanel(){
 function renderQuoteRail(){
   const wrap = document.getElementById('quote-rail');
   if(!wrap || typeof QUOTES === 'undefined') return;
-
-  if(QUOTES.length === 0){
-    wrap.innerHTML = '';
-    return;
-  }
 
   wrap.innerHTML = QUOTES.map(q => `
     <div class="quote-card">
@@ -1166,11 +1185,6 @@ function renderArtRail(){
   const wrap = document.getElementById('art-rail');
   if(!wrap || typeof ARTS === 'undefined') return;
 
-  if(ARTS.length === 0){
-    wrap.innerHTML = '';
-    return;
-  }
-
   wrap.innerHTML = ARTS.map(art => `
     <div class="art-card">
       <div class="art-img"><img src="${art.image}" alt="${escapeHtml(art.alt || 'Daily cartoon')}"></div>
@@ -1184,9 +1198,9 @@ renderHeroSlideshow();
 renderFeedGrid();
 renderTrendingPanel();
 renderArticlePanel();
+renderSideList();
 renderQuoteRail();
 renderArtRail();
-
 
 
 /* ---------- theme toggle ---------- */

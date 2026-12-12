@@ -55,6 +55,7 @@ Security Agencies such as the Cyber Security Authority (CSA) frequently issue wa
   --font-display:'Montserrat', poppins;
   --font-body:'Public poppins', poppins;
   --font-mono:'Public poppins', poppins;
+}
 
 [data-theme="dark"]{
   --ink:#F1F2EC;
@@ -309,6 +310,9 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
   transition:transform .35s cubic-bezier(.4,0,.2,1); padding:24px; overflow-y:auto;
   box-shadow:-10px 0 30px rgba(0,0,0,0.2);
 }
+.EV img{ margin:24px 0 30px; }
+.EV img{ width:100%; aspect-ratio:16/9; object-fit:fill; }
+
 .drawer.open{ transform:translateX(0); }
 .drawer-scrim{ position:fixed; inset:0; background:rgba(0,0,0,0.4); z-index:1100; opacity:0; visibility:hidden; transition:opacity .3s ease; }
 .drawer-scrim.show{ opacity:1; visibility:visible; }

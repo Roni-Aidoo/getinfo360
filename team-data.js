@@ -54,7 +54,7 @@ const TEAM = [
     role: "Team Artist",
     category: "Reporters",
     image: "/Assets/p1.png",
-    bio: "His works are Shown at the Arts Section. Kindly visit to view his artworks"
+    bio: "Luc Adjei Yeboah, popularly known online as Wilavis Art, is a Ghanaian visual artist"
   },
  {
     name: "Jennifer Agyei",

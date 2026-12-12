@@ -52,24 +52,31 @@ const ARTS = [
     title: "Deputy AG on ORAL Investigation",
     category: "National",
     author: "Wilavis",
-    image: "Assets/Art4.jpg",
-    alt: "Deputy AG on ORAL Investigation"
+    image: "/Assets/Art4.jpg",
+    date:"August",
+    readTime: "1 min read",
+    excerpt: "Deputy AG on ORAL Investigation"
+
   },
   {
     slug: "president-pleads-ken-ofori-atta",
     title: "President pleads for Ken Ofori-Atta to come back",
     category: "National",
     author: "Wilavis",
-    image: "Assets/art2.jpg",
-    alt: "President pleads for Ken Ofori-Atta to come back"
+    image: "/Assets/art2.jpg",
+    date:"August",
+    readTime: "1 min read",
+    excerpt: "President pleads for Ken Ofori-Atta to come back"
   },
   {
     slug: "abutrica-arrest-comic",
     title: "Abutrica arrest comic",
     category: "National",
     author: "Wilavis",
-    image: "Assets/ABUI1.jpg",
-    alt: "Abutrica arrest comic"
+    image: "/Assets/ABUI1.jpg",
+    date:"August",
+    readTime: "1 min read",
+    excerpt: "Abutrica arrest comic"
   }
 ];
 
@@ -77,6 +84,18 @@ const ARTS = [
 function getAllArts(){
   return ARTS;
 }
-function getArtBySlug(slug){
+
+/* Look up a single article by slug */
+function getArticleBySlug(slug){
   return ARTS.find(a => a.slug === slug) || null;
 }
+
+/* Get other articles, excluding a given slug, up to `limit` */
+function getOtherArticles(excludeSlug, limit = 2){
+  return ARTS.filter(a => a.slug !== excludeSlug).slice(0, limit);
+}
+if (typeof module !== 'undefined' && module.exports) {
+  module.exports = ARTS;
+}
+typeof ARTS
+ARTS.map(a => a.slug)

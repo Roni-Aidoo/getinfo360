@@ -349,78 +349,180 @@ footer.footer{
             background: var(--primary);
         }
         
-        /* Gallery Grid */
-        .gallery-section {
-            padding: 40px 0 80px;
-            background: var(--light);
-        }
         
-        .gallery-grid {
-            display: grid;
-            grid-template-columns: repeat(4, 1fr);
-            gap: 25px;
-        }
-        
-        .gallery-item {
-            position: relative;
-            border-radius: 10px;
-            overflow: hidden;
-            cursor: pointer;
-            aspect-ratio: 1;
-        }
-        
-        .gallery-image {
-            width: 100%;
-            height: 100%;
-            overflow: hidden;
-        }
-        
-        .gallery-image img {
-            width: 100%;
-            height: 100%;
-            object-fit: cover;
-            transition: transform 0.5s;
-        }
-        
-        .gallery-overlay {
-            position: absolute;
-            top: 0;
-            left: 0;
-            width: 100%;
-            height: 100%;
-            background: rgba(44, 62, 80, 0.85);
-            display: flex;
-            flex-direction: column;
-            align-items: center;
-            justify-content: center;
-            color: white;
-            opacity: 0;
-            transition: opacity 0.3s;
-            padding: 20px;
-            text-align: center;
-        }
-        
-        .gallery-item:hover .gallery-overlay {
-            opacity: 1;
-        }
-        
-        .gallery-item:hover .gallery-image img {
-            transform: scale(1.1);
-        }
-        
-        .gallery-title {
-            font-size: 1.2rem;
-            margin-bottom: 10px;
-            color: var(--primary);
-        }
-        
-        .gallery-category {
-            font-size: 0.9rem;
-            background: var(--secondary);
-            padding: 5px 15px;
-            border-radius: 20px;
-        }
-        
+/* ================= PROFESSIONAL ART GALLERY ================= */
+
+.gallery-section {
+    padding: 55px 0 85px;
+    background: var(--paper);
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 24px;
+}
+
+/* Individual artwork card */
+.gallery-item {
+    position: relative;
+    display: block;
+    aspect-ratio: 4 / 4.5;
+    overflow: hidden;
+    isolation: isolate;
+    border-radius: 16px;
+    background: var(--surface);
+    border: 1px solid var(--line);
+    box-shadow: var(--shadow);
+    transition: transform .35s ease, box-shadow .35s ease;
+}
+
+.gallery-item:hover {
+    transform: translateY(-7px);
+    box-shadow: var(--shadow-lg);
+}
+
+/* Image container */
+.gallery-image {
+    position: absolute;
+    inset: 0;
+    overflow: hidden;
+    background: #e6e7e2;
+}
+
+.gallery-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+    transition: transform .65s cubic-bezier(.2,.7,.3,1);
+}
+
+.gallery-item:hover .gallery-image img {
+    transform: scale(1.08);
+}
+
+/* Image loading fallback */
+.image-fallback {
+    position: absolute;
+    inset: 0;
+    display: none;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    gap: 12px;
+    color: #68716d;
+    background: #e8ebe6;
+    font-size: .85rem;
+}
+
+.image-fallback i {
+    font-size: 2.5rem;
+}
+
+/* Gradient overlay */
+.gallery-overlay {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    align-items: flex-start;
+    padding: 25px 20px;
+    color: white;
+    opacity: 1;
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,.88) 0%,
+        rgba(0,0,0,.42) 35%,
+        transparent 75%
+    );
+    transition: background .3s ease;
+}
+
+.gallery-item:hover .gallery-overlay {
+    background: linear-gradient(
+        to top,
+        rgba(0,0,0,.95),
+        rgba(0,0,0,.45) 55%,
+        rgba(0,0,0,.05)
+    );
+}
+
+.gallery-title {
+    color: white;
+    font-family: var(--font-display);
+    font-size: 1.25rem;
+    line-height: 1.3;
+    font-weight: 700;
+    margin-bottom: 12px;
+    transform: translateY(5px);
+    transition: transform .3s ease;
+}
+
+.gallery-item:hover .gallery-title {
+    transform: translateY(0);
+}
+
+.gallery-category {
+    display: inline-flex;
+    align-items: center;
+    padding: 6px 13px;
+    border-radius: 30px;
+    background: var(--gold);
+    color: #171717;
+    font-size: .72rem;
+    font-weight: 800;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+/* Responsive gallery */
+@media(max-width: 1100px) {
+    .gallery-grid {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+@media(max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 16px;
+    }
+
+    .gallery-item {
+        border-radius: 12px;
+    }
+
+    .gallery-overlay {
+        padding: 16px 13px;
+    }
+
+    .gallery-title {
+        font-size: 1rem;
+    }
+}
+
+@media(max-width: 480px) {
+    .gallery-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 11px;
+    }
+
+    .gallery-item {
+        aspect-ratio: 3 / 4;
+    }
+
+    .gallery-title {
+        font-size: .9rem;
+    }
+
+    .gallery-category {
+        font-size: .62rem;
+        padding: 5px 9px;
+    }
+}
+
         /* Lightbox */
         .lightbox {
             display: none;
@@ -655,11 +757,7 @@ footer.footer{
           <p style="text-align: center;"> <strong>Disclaimer!</strong> These are cartoons and caricature published on Getinfo Online ment for satire and commentary only 
             and do not necessarily reflects views of Getinfo Online
           </p>
-            <div class="filter-buttons" id="filterButtons">
-                <button class="filter-btn active" data-filter="all">All Photos</button>
-                <!-- Additional category buttons are injected automatically if
-                     ARTS entries use more than one category -->
-            </div>
+            
         </div>
        </section>
 
@@ -784,11 +882,127 @@ footer.footer{
 <!-- Shared quote/art data -->
 <script src="quote-art-data.js"></script>
 <script>
-function escapeHTML(str){
-  const div = document.createElement('div');
-  div.textContent = str;
-  return div.innerHTML;
+
+
+
+/* ============================================================
+   ART GALLERY — rendered from ARTS (quote-art-data.js)
+   ============================================================ */
+
+// Escape HTML safely
+function escapeHTML(value) {
+    return String(value ?? '').replace(/[&<>"']/g, char => ({
+        '&': '&amp;',
+        '<': '&lt;',
+        '>': '&gt;',
+        '"': '&quot;',
+        "'": '&#39;'
+    })[char]);
 }
+
+function renderGallery() {
+
+    const grid = document.getElementById('galleryGrid');
+
+    if (!grid) {
+        console.error('Gallery grid was not found.');
+        return;
+    }
+
+    // Check whether the data file has loaded
+    if (typeof ARTS === 'undefined' || !Array.isArray(ARTS)) {
+        grid.innerHTML = '<p>Artwork data could not be loaded.</p>';
+        console.error('ARTS is undefined. Check quote-art-data.js');
+        return;
+    }
+
+    // Display all artworks
+    const items = ARTS;
+
+    if (items.length === 0) {
+        grid.innerHTML = '<p>No artworks available yet.</p>';
+        return;
+    }
+
+    grid.innerHTML = items.map((art, index) => {
+
+        const title = art.title || 'Untitled Artwork';
+        const image = art.image || '';
+        const slug = art.slug || '';
+
+        const category = art.category || 'Art Speaks';
+
+        return `
+            <a class="gallery-item"
+               href="/arts/${encodeURIComponent(slug)}.html"
+               aria-label="View ${escapeHTML(title)}">
+
+                <div class="gallery-image">
+
+                    <img
+                        src="${escapeHTML(image)}"
+                        alt="${escapeHTML(title)}"
+                        loading="${index < 4 ? 'eager' : 'lazy'}"
+                        decoding="async"
+                    >
+
+                    <div class="image-fallback">
+                        <i class="fas fa-image"></i>
+                        <span>Image unavailable</span>
+                    </div>
+
+                </div>
+
+                <div class="gallery-overlay">
+
+                    <h3 class="gallery-title">
+                        ${escapeHTML(title)}
+                    </h3>
+
+                    <span class="gallery-category">
+                        ${escapeHTML(category)}
+                    </span>
+
+                </div>
+
+            </a>
+        `;
+
+    }).join('');
+
+    // Detect images that fail to load
+    grid.querySelectorAll('.gallery-image img').forEach(img => {
+
+        const showFallback = () => {
+            img.style.display = 'none';
+
+            const fallback = img.parentElement.querySelector(
+                '.image-fallback'
+            );
+
+            if (fallback) {
+                fallback.style.display = 'flex';
+            }
+
+            console.error('Artwork image failed to load:', img.src);
+        };
+
+        img.addEventListener('error', showFallback);
+
+        // Handle cached images that already failed
+        if (img.complete && img.naturalWidth === 0) {
+            showFallback();
+        }
+
+    });
+
+    console.log(`${items.length} artworks loaded successfully.`);
+}
+
+// Render gallery
+renderGallery();
+
+
 
 /* ---------- theme toggle ---------- */
 const themeToggle = document.getElementById('theme-toggle');
@@ -872,190 +1086,14 @@ document.addEventListener('DOMContentLoaded', ()=>{
   });
 });
 
+
 /* ============================================================
    ART GALLERY — rendered from ARTS (quote-art-data.js)
    ============================================================ */
-let currentImageIndex = 0;
-let currentImages = []; // the ART objects currently visible, in display order
 
-function renderGallery(filter){
-  const arts = (typeof getAllArts === 'function') ? getAllArts() : (typeof ARTS !== 'undefined' ? ARTS : []);
-  const grid = document.getElementById('galleryGrid');
+ 
 
-  const visible = arts.filter(a => filter === 'all' || !filter || (a.category || 'National') === filter);
 
-  grid.innerHTML = visible.map((a, i) => `
-    <div class="gallery-item" data-category="${escapeHTML(a.category || 'National')}" data-slug="${escapeHTML(a.slug || '')}" data-index="${i}">
-      <div class="gallery-image">
-        <img src="${a.image}" alt="${escapeHTML(a.alt || a.title || '')}">
-      </div>
-      <div class="gallery-overlay">
-        <h3 class="gallery-title">${escapeHTML(a.title || a.alt || '')}</h3>
-        <span class="gallery-category">${escapeHTML(a.category || 'National')}</span>
-      </div>
-    </div>
-  `).join('');
-
-  currentImages = visible;
-
-  grid.querySelectorAll('.gallery-item').forEach(item=>{
-    item.addEventListener('click', ()=>{
-      const idx = parseInt(item.getAttribute('data-index'), 10);
-      openLightbox(idx);
-    });
-  });
-}
-
-/* Build category filter buttons automatically if ARTS uses more than one category */
-function renderFilters(){
-  const arts = (typeof getAllArts === 'function') ? getAllArts() : (typeof ARTS !== 'undefined' ? ARTS : []);
-  const categories = [...new Set(arts.map(a => a.category || 'National'))];
-  const wrap = document.getElementById('filterButtons');
-  if(categories.length <= 1) return; // "All Photos" is enough
-
-  categories.forEach(cat=>{
-    const btn = document.createElement('button');
-    btn.className = 'filter-btn';
-    btn.setAttribute('data-filter', cat);
-    btn.textContent = cat;
-    wrap.appendChild(btn);
-  });
-
-  wrap.querySelectorAll('.filter-btn').forEach(btn=>{
-    btn.addEventListener('click', ()=>{
-      wrap.querySelectorAll('.filter-btn').forEach(b=>b.classList.remove('active'));
-      btn.classList.add('active');
-      renderGallery(btn.getAttribute('data-filter'));
-    });
-  });
-}
-
-/* ---------- lightbox ---------- */
-function openLightbox(index){
-  if(!currentImages.length) return;
-  currentImageIndex = index;
-
-  document.getElementById('lightbox').classList.add('active');
-  document.body.style.overflow = 'hidden';
-
-  updateLightboxImage();
-}
-
-function closeLightbox(){
-  document.getElementById('lightbox').classList.remove('active');
-  document.body.style.overflow = '';
-
-  // drop the ?art= deep-link param when closing, without adding a history entry
-  const url = new URL(window.location.href);
-  if(url.searchParams.has('art')){
-    url.searchParams.delete('art');
-    history.replaceState(null, '', url.toString());
-  }
-}
-
-function changeImage(direction){
-  currentImageIndex += direction;
-  if(currentImageIndex >= currentImages.length) currentImageIndex = 0;
-  if(currentImageIndex < 0) currentImageIndex = currentImages.length - 1;
-  updateLightboxImage();
-}
-
-function updateLightboxImage(){
-  const art = currentImages[currentImageIndex];
-  if(!art) return;
-
-  document.getElementById('lightboxImg').src = art.image;
-  document.getElementById('lightboxImg').alt = art.alt || art.title || '';
-  document.getElementById('lightboxTitle').textContent = art.title || art.alt || '';
-  document.getElementById('lightboxAuthor').textContent = art.author ? `By ${art.author}` : '';
-
-  // update the URL to a shareable permalink for this specific artwork,
-  // without triggering a page reload or breaking back/forward
-  if(art.slug){
-    const url = new URL(window.location.href);
-    url.searchParams.set('art', art.slug);
-    history.replaceState(null, '', url.toString());
-
-    // best-effort: update page meta tags so anything that DOES render this
-    // page (rather than the raw image link) reflects the current artwork
-    document.getElementById('meta-title').textContent = `${art.title} | Getinfo Online Arts`;
-    document.getElementById('meta-og-title').setAttribute('content', art.title || '');
-    document.getElementById('meta-twitter-title').setAttribute('content', art.title || '');
-    const absoluteImg = new URL(art.image, window.location.href).toString();
-    document.getElementById('meta-og-image').setAttribute('content', absoluteImg);
-    document.getElementById('meta-twitter-image').setAttribute('content', absoluteImg);
-  }
-}
-
-/* ---------- sharing a specific artwork ---------- */
-function shareArt(mode){
-  const art = currentImages[currentImageIndex];
-  if(!art) return;
-
-  const pageUrl = new URL(window.location.href);
-  if(art.slug) pageUrl.searchParams.set('art', art.slug);
-  const permalink = pageUrl.toString();
-  const imageUrl = new URL(art.image, window.location.href).toString();
-  const title = art.title || art.alt || 'Getinfo Online — Art Speaks';
-
-  switch(mode){
-    case 'facebook':
-      window.open(`https://www.facebook.com/sharer/sharer.php?u=${encodeURIComponent(permalink)}`, '_blank', 'noopener,noreferrer,width=600,height=520');
-      break;
-    case 'x':
-      window.open(`https://twitter.com/intent/tweet?url=${encodeURIComponent(permalink)}&text=${encodeURIComponent(title)}`, '_blank', 'noopener,noreferrer,width=600,height=520');
-      break;
-    case 'whatsapp':
-      // pairing the caption with the raw image URL gives WhatsApp an inline
-      // image preview, since it recognizes the link as pointing to media
-      window.open(`https://wa.me/?text=${encodeURIComponent(title + ' ' + imageUrl)}`, '_blank', 'noopener,noreferrer');
-      break;
-    case 'copyImage': {
-      const btn = document.getElementById('copy-art-link-btn');
-      navigator.clipboard?.writeText(imageUrl).then(()=> flashCopied(btn)).catch(()=>{});
-      break;
-    }
-    case 'copyPage': {
-      const btn = document.getElementById('copy-art-page-btn');
-      navigator.clipboard?.writeText(permalink).then(()=> flashCopied(btn)).catch(()=>{});
-      break;
-    }
-  }
-}
-
-function flashCopied(btn){
-  if(!btn) return;
-  const original = btn.innerHTML;
-  btn.innerHTML = '<i class="fas fa-check"></i>';
-  btn.classList.add('copied');
-  setTimeout(()=>{ btn.innerHTML = original; btn.classList.remove('copied'); }, 1500);
-}
-
-/* Keyboard navigation for lightbox */
-document.addEventListener('keydown', (e) => {
-  if (!document.getElementById('lightbox').classList.contains('active')) return;
-  if (e.key === 'ArrowLeft') changeImage(-1);
-  if (e.key === 'ArrowRight') changeImage(1);
-  if (e.key === 'Escape') closeLightbox();
-});
-
-/* Close lightbox when clicking on background */
-document.getElementById('lightbox').addEventListener('click', function(e) {
-  if (e.target === this) closeLightbox();
-});
-
-/* ---------- boot ---------- */
-renderGallery('all');
-renderFilters();
-
-/* deep-link support: arts.html?art=<slug> opens straight into that piece */
-(function openFromQueryString(){
-  const params = new URLSearchParams(window.location.search);
-  const slug = params.get('art');
-  if(!slug) return;
-  const idx = currentImages.findIndex(a => a.slug === slug);
-  if(idx !== -1) openLightbox(idx);
-})();
 </script>
 </body>
 </html>

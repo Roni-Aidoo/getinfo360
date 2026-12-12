@@ -59,6 +59,19 @@ const PAGES = [
     // Books/stories aren't "news" content — leave out of news-sitemap.xml
     includeInNewsSitemap: false,
   },
+  {
+    // Arts
+    templateFile: 'artsg.html',
+    dataFile: 'quote-art-data.js',
+    dataVarName: 'ARTS',
+    outputDir: 'arts',
+    urlPathPrefix: '/arts/',
+    ogType: 'article',
+    sitemapChangefreq: 'weekly',
+    sitemapPriority: '0.7',
+    // Books/stories aren't "news" content — leave out of news-sitemap.xml
+    includeInNewsSitemap: false,
+  },
 ];
 
 // Fixed, non-generated pages that should also appear in the sitemap.
