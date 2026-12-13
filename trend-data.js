@@ -8,6 +8,30 @@
    ============================================================ */
 
 const TRENDING = [
+    {
+    slug: "guinness-ghana-withdraws-batch-of-canned-malta-guinness-following-consumer-compl",
+    title: "Guinness Ghana Withdraws Batch of Canned Malta Guinness Following Consumer Complaints",
+    category: "News",
+    author: "Info Desk",
+    date: "December 12, 2026",
+    readTime: "1 min read",
+    image: "/Assets/malta-guinness-bottle-glass-1200x799.webp",
+    imageCaption: "A bottle of Malta Guinness. The retrieval covers one batch of the canned drink · Photo: Banku / Wikimedia Commons, CC BY-SA 3.0",
+    excerpt: "Guinness Ghana Breweries PLC has reportedly withdrawn a batch of its canned Malta Guinness from circulation following consumer complaints about changes in the drink's taste and colour.",
+    tags: ["Guinness Ghana Breweries PLC", "Malta Guinness", "Ghana News"],
+    body: [
+      "<b>Guinness Ghana Breweries PLC has reportedly withdrawn a batch of its canned Malta Guinness from circulation following consumer complaints about changes in the drink's taste and colour.</b>",
+      "The development has raised concerns among consumers of the popular malt beverage, with some questioning the quality and consistency of products being sold on the Ghanaian market.",
+      "The complaints come amid growing public discussions about differences in the taste, appearance and consistency of Malta Guinness products. Some consumers have reportedly raised concerns about beverages that appeared unusually watery or tasted different from what they were accustomed to.",
+      "The concerns have also renewed calls for the manufacturer and relevant regulatory authorities, particularly the Food and Drugs Authority (FDA), to ensure that products on the market meet the required quality and safety standards.",
+      "The FDA has previously taken enforcement action involving unregistered Malta Guinness products imported into Ghana, stressing that all beverage products must satisfy registration requirements before being sold to consumers.",
+      "The reported withdrawal highlights the importance of quality control and consumer protection in Ghana's beverage industry.",
+      "Consumers are expected to receive further clarification from Guinness Ghana regarding the affected batch, the reason for its withdrawal and the measures being taken to prevent similar occurrences.",
+      "## What to do if you bought canned Malta Guinness",
+      "If the drink looks unusual, keep the contents where possible, and the can.",
+      "Call Guinness Ghana's Customer Care on<b> 0302 428 050 </b>and give your purchase details if you have them."
+    ]
+  },
   {
     slug: "guinea-fowls-flew-to-burkina-faso-was-a-wicked-lie-to-tarnish-my-image-mahama",
     title: "‘Guinea Fowls Flew to Burkina Faso’ Was a Wicked Lie to Tarnish My Image – Mahama",
