@@ -24,7 +24,7 @@ const ARTICLES = [
       "His work was driven by an interest in exploring the medicinal properties of plants and understanding how traditional remedies could be investigated, improved and applied through scientific research. He believed in the importance of combining indigenous knowledge with scientific methods to advance healthcare and improve the credibility of herbal medicine.",
       "## A LIFE OF ACADEMIC EXCELLENCE AND PROFESSIONAL DEVELOPMENT",
       "Professor Annan built an impressive academic career through years of dedication to pharmaceutical education and research.",
-      "He studied at the Kwame Nkrumah University of Science and Technology (KNUST), where he obtained his first degree in Pharmacology in 1993. He later pursued postgraduate studies in Pharmacognosy before travelling to the United Kingdom to undertake doctoral studies in Pharmacy at King's College London, completing his PhD in 2007.",
+      "He studied at the Kwame Nkrumah University of Science and Technology (KNUST), where he obtained his first degree in Pharmacy in 1993. He later pursued postgraduate studies in Pharmacognosy before travelling to the United Kingdom to undertake doctoral studies in Pharmacy at King's College London, completing his PhD in 2007.",
       "Upon returning to Ghana, he continued his academic and professional journey, contributing to pharmaceutical education, research and the development of herbal medicine as a recognised field of study.",
       "His career eventually saw him serve as Dean of the Faculty of Pharmacy and Pharmaceutical Sciences at KNUST, in addition to his leadership role in the Department of Herbal Medicine.",
       "## CONTRIBUTIONS TO HERBAL MEDICINE RESEARCH",
