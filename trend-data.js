@@ -9,6 +9,31 @@
 
 const TRENDING = [
     {
+    slug: "guinea-fowls-flew-to-burkina-faso-was-a-wicked-lie-to-tarnish-my-image-mahama",
+    title: "‘Guinea Fowls Flew to Burkina Faso’ Was a Wicked Lie to Tarnish My Image – Mahama",
+    category: "Politics",
+    author: "Info Desk",
+    date: "December 12, 2026",
+    readTime: "2 min read",
+    image: "/Assets/jm3.jfif",
+    imageCaption: "HE. John Dramani Mahama",
+    excerpt: "Responding to a question about opportunities for Ghanaians living abroad to participate in agricultural projects back home, President Mahama revisited the controversy surrounding the SADA guinea fowl initiative.",
+    tags: ["SADA guinea fowl initiative", "President Mahama", "Ghana News"],
+    body: [
+      "<b>President John Dramani Mahama has described the long-standing claim that guinea fowls under the Savannah Accelerated Development Authority (SADA) project flew from Ghana to Burkina Faso as a “very wicked lie” intended to tarnish his reputation.</b>",
+      "He made the remarks during an interaction with members of the Ghanaian community in Ouagadougou, Burkina Faso, on Friday, December 11, 2026, as part of his three-day official visit.",
+      "Responding to a question about opportunities for Ghanaians living abroad to participate in agricultural projects back home, President Mahama revisited the controversy surrounding the SADA guinea fowl initiative.",
+      "He questioned the credibility of the claim, asking how guinea fowls could fly from Ghana to Burkina Faso, a story he said was deliberately used to damage his public image.",
+      "The controversy dates back to 2014, when the SADA guinea fowl production project attracted public criticism over its implementation and the management of public funds.",
+      "President Mahama has consistently denied that the birds migrated to Burkina Faso, explaining that the story originated from a watchman's joke about the birds leaving and returning during the rainy season.",
+      "Meanwhile, during the meeting, the President outlined a new guinea fowl production initiative being developed in the Upper East Region with support from the Ghana Export-Import Bank.",
+      "The proposed initiative will involve an outgrower arrangement in which an established guinea fowl farmer supplies young birds to registered farmers, who will rear them until they are ready for the market.",
+      "The mature birds will subsequently be purchased for processing, packaging and distribution, particularly to markets in southern Ghana.\n\nPresident Mahama said the initiative would create employment opportunities for young people, increase guinea fowl production and encourage Ghanaians living abroad to invest in agriculture.",
+      "He added that the programme could eventually be extended to the Upper West, Northern and Savannah regions if successfully implemented.",
+      "The renewed attention to the SADA controversy comes more than a decade after the project became a subject of national debate, with the President expressing regret over what he considers a damaging false narrative surrounding the initiative."
+    ]
+  },
+    {
     slug: "asantehene-calls-for-traditional-heritage-to-be-reflected-on-ghana-s-banknotes",
     title: "Asantehene Calls for Traditional Heritage to Be Reflected on Ghana’s Banknotes",
     category: "National",
