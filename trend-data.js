@@ -9,6 +9,28 @@
 
 const TRENDING = [
     {
+    slug: "asantehene-calls-for-traditional-heritage-to-be-reflected-on-ghana-s-banknotes",
+    title: "Asantehene Calls for Traditional Heritage to Be Reflected on Ghana’s Banknotes",
+    category: "National",
+    author: "Info Desk",
+    date: "December 12, 2026",
+    readTime: "1 min read",
+    image: "/Assets/asantehene.jfif",
+    imageCaption: "Otumfuo Osei Tutu II",
+    excerpt: "He noted that traditional authorities have played important roles in preserving Ghana’s history, culture, values and identity, as well as supporting development at the community and national levels.",
+    tags: ["Bank of Ghana (BoG)", "Asantehene", "Heritage Series banknotes"],
+    body: [
+      "<b>The Asantehene, Otumfuo Osei Tutu II, has called on the Bank of Ghana (BoG) to recognise traditional institutions, chieftaincy and Ghana’s cultural heritage in the design of future banknotes.</b>",
+      "The Asantehene expressed concern over the absence of traditional symbols in the newly introduced Heritage Series banknotes, questioning why chieftaincy had not been represented despite its significant contributions to national development.",
+      "He noted that traditional authorities have played important roles in preserving Ghana’s history, culture, values and identity, as well as supporting development at the community and national levels.",
+      "Otumfuo made the remarks during the final meeting of the Ashanti Regional House of Chiefs for 2026, where he interacted with representatives of the central bank. He suggested that consulting traditional authorities before introducing the new banknotes would have created an opportunity to include important aspects of Ghanaian culture.",
+      "He therefore urged the Bank of Ghana to correct what he considers an omission and ensure that chiefs and traditional leaders are consulted in future currency design processes.",
+      "“Do well to rectify the mistakes. I hope that in the future when you are introducing new notes we will all be consulted to make inputs,” he stated.",
+      "The call has brought renewed attention to the role of traditional institutions in preserving Ghana’s national identity and the importance of reflecting the country’s diverse cultural heritage in national symbols.",
+      "The Bank of Ghana has explained that the Heritage Series was designed to celebrate Ghana’s history, achievements and values through national personalities, historic monuments and Adinkra symbols."
+    ]
+  },
+    {
     slug: "cheddar-picked-up-by-national-security-personnel-later-released",
     title: "Cheddar picked up by National Security personnel, later released",
     category: "News",
