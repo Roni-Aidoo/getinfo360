@@ -8,7 +8,7 @@
    ============================================================ */
 
 const TRENDING = [
-    {
+  {
     slug: "guinea-fowls-flew-to-burkina-faso-was-a-wicked-lie-to-tarnish-my-image-mahama",
     title: "‘Guinea Fowls Flew to Burkina Faso’ Was a Wicked Lie to Tarnish My Image – Mahama",
     category: "Politics",
@@ -33,6 +33,8 @@ const TRENDING = [
       "The renewed attention to the SADA controversy comes more than a decade after the project became a subject of national debate, with the President expressing regret over what he considers a damaging false narrative surrounding the initiative."
     ]
   },
+
+    
     {
     slug: "asantehene-calls-for-traditional-heritage-to-be-reflected-on-ghana-s-banknotes",
     title: "Asantehene Calls for Traditional Heritage to Be Reflected on Ghana’s Banknotes",
