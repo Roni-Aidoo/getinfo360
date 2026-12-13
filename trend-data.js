@@ -9,6 +9,27 @@
 
 const TRENDING = [
     {
+    slug: "government-working-to-open-sewua-hospital-before-end-of-2026-ashanti-regional-mi",
+    title: "Government Working to Open Sewua Hospital Before End of 2026 – Ashanti Regional Minister",
+    category: "Health",
+    author: "Info Desk",
+    date: "December 13, 2026",
+    readTime: "2 min read",
+    image: "/Assets/WhatsApp Image 2026-12-12 at 10.21.04-780x470.webp",
+    imageCaption: "Dr. Frank Amoakohene, Ashanti Regional Minister",
+    excerpt: "According to the Minister, the National Security, the Ghana Health Service and the contractor working on the project are currently on site to complete the remaining works ahead of the facility's opening.",
+    tags: ["National Security", "Ghana Health Service", "Dr Frank Amoakohene", "Sewua Hospital"],
+    body: [
+      "<b>The Ashanti Regional Minister, Dr Frank Amoakohene, has disclosed that the government is working to operationalise the Sewua Regional Hospital before the end of December 2026 to improve healthcare delivery in the Ashanti Region.</b>",
+      "According to the Minister, the National Security, the Ghana Health Service and the contractor working on the project are currently on site to complete the remaining works ahead of the facility's opening.\n\nHe made this known on Friday, December 11, 2026, during the final sitting of the Ashanti Regional House of Chiefs, chaired by the Asantehene, Otumfuo Osei Tutu II.",
+      "Dr Amoakohene described the hospital as a major healthcare investment for the region, adding that efforts were being intensified to ensure it becomes operational before the year ends.\n\nHe further disclosed that access roads within the hospital's catchment communities have been constructed, while the internal roads at the facility have also been completed to improve accessibility for patients and healthcare workers.",
+      "The Minister explained that staff from Kumasi South Hospital are being transferred to the new facility, with additional personnel expected from the Komfo Anokye Teaching Hospital (KATH).\n\nHe added that the existing Kumasi South Hospital will subsequently be maintained and operated as the Asokwa Municipal Hospital to strengthen healthcare delivery within the municipality.",
+      "Beyond the Sewua project, Dr Amoakohene revealed that the Agenda 111 hospitals at Trede and Oforikrom are also expected to be operationalised before the end of 2026, with contractors currently installing equipment and undertaking other remaining works.\n\nHe noted that the Regional Health Directorate had already prepared staff lists to facilitate the opening of the facilities.",
+      "Meanwhile, the Asantehene, Otumfuo Osei Tutu II, commended the Regional Minister for coordinating development projects in the region and encouraged traditional authorities to continue supporting government initiatives.\n\nThe planned opening of the Sewua Regional Hospital is expected to expand access to healthcare services, reduce pressure on existing health facilities and improve medical care for residents across the Ashanti Region.",
+      "However, the facility's actual opening will depend on the completion of the remaining works and the necessary preparations for full operations."
+    ]
+  },
+    {
     slug: "basiera-saankara-wins-ndc-national-youth-organiser-race",
     title: "Basiera Saankara Wins NDC National Youth Organiser Race",
     category: "Politics",

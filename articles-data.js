@@ -12,7 +12,7 @@ const ARTICLES = [
     slug: "late-prof-kofi-annan-a-scholar-who-dedicated-his-life-to-the-advancement-of-herb",
     title: "Late Prof. Kofi Annan: A Scholar Who Dedicated His Life To The Advancement Of Herbal Medicine",
     category: "Tribute",
-    author: "Roni  Aidoo",
+    author: "Roni Aidoo",
     date: "December 12, 2026",
     readTime: "4 min read",
     image: "/Assets/profannan.webp",

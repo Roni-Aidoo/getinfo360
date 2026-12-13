@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/government-working-to-open-sewua-hospital-before-end-of-2026-ashanti-regional-mi.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:00:00.000Z</news:publication_date>
+      <news:title>Government Working to Open Sewua Hospital Before End of 2026 – Ashanti Regional Minister</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/basiera-saankara-wins-ndc-national-youth-organiser-race.html</loc>
     <news:news>
       <news:publication>
@@ -46,28 +57,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://getinfoonline.com/news/cheddar-picked-up-by-national-security-personnel-later-released.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:00:00.000Z</news:publication_date>
-      <news:title>Cheddar picked up by National Security personnel, later released</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/60-year-old-man-arrested-with-20-parcels-of-suspected-indian-hemp-in-juaboso.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:00:00.000Z</news:publication_date>
-      <news:title>60-Year-Old Man Arrested With 20 Parcels Of Suspected Indian Hemp In Juaboso</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://getinfoonline.com/articles/late-prof-kofi-annan-a-scholar-who-dedicated-his-life-to-the-advancement-of-herb.html</loc>
     <news:news>
       <news:publication>
@@ -76,17 +65,6 @@
       </news:publication>
       <news:publication_date>2026-12-12T08:00:00.000Z</news:publication_date>
       <news:title>Late Prof. Kofi Annan: A Scholar Who Dedicated His Life To The Advancement Of Herbal Medicine</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/articles/healthy-space-healthy-place-healthy-people-navigating-ghana-s-harsh-weather-tran.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-11T08:00:00.000Z</news:publication_date>
-      <news:title>Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition</news:title>
     </news:news>
   </url>
 </urlset>

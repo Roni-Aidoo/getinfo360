@@ -99,7 +99,7 @@ const TEAM = [
     role: "Team Developer",
     category: "Technical Team",
     image: "/Assets/p1.png",
-    bio: "Roni Aidoo is a Developer with brand Rankofsoft"
+    bio: "Roni Nyarko Aidoo is a Ghana-based IT professional known for web developement, graphic designing, and writing"
   },
   
 ];
