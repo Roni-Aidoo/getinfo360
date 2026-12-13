@@ -8,6 +8,48 @@
    ============================================================ */
 
 const TRENDING = [
+      {
+    slug: "24-communities-to-be-affected-by-ecgs-planned-power-outage-in-parts-of-ashanti-r",
+    title: "24 Communities to Be Affected by ECG's Planned Power Outage in Parts of Ashanti Region",
+    category: "National",
+    author: "Info Desk",
+    date: "December 13, 2026",
+    readTime: "1 min read",
+    image: "/Assets/ecg.webp",
+    imageCaption: "Credit: Web",
+    excerpt: "The Electricity Company of Ghana (ECG) has announced a planned power outage affecting 24 communities in parts of the Ashanti Region on Tuesday, December 15, 2026.",
+    tags: ["ECG", "Ashanti Region", "Power Outage"],
+    body: [
+      "<b>The Electricity Company of Ghana (ECG) has announced a planned power outage affecting 24 communities in parts of the Ashanti Region on Tuesday, December 15, 2026.</b>",
+      "According to a public notice issued by the company on Saturday, December 12, the interruption will take place between 8:00 a.m. and 5:00 p.m. to allow engineers to undertake scheduled maintenance works on the electricity distribution network.",
+      "The communities expected to be affected include Kronom Cement, Boussie, Asuofua, Heman, Amoaman, Adankwame, Adugyama, Nketiah, Kokote, Abira, Namong and Barekese.",
+      "Other affected areas are Offinso, KCG, Ahenkro, Kodie, Apagya, Aduamoah, Denase, Akom, Mowire, Amoako, Kwamang, Nkwantakese, Boamang and Tetrem, as well as their surrounding areas.",
+      "ECG explained that the planned maintenance forms part of efforts to strengthen its electricity distribution network and improve the quality and reliability of power supply across the affected communities.",
+      "The company has therefore advised residents, businesses and institutions within the affected areas to make the necessary preparations ahead of the scheduled interruption to minimise disruptions to their daily activities.",
+      "Businesses that depend heavily on electricity, particularly cold stores, manufacturing companies and other commercial operators, have been encouraged to make alternative arrangements during the outage.\n\nThe power distributor has apologised to customers for the inconvenience the exercise may cause, assuring them that the maintenance is necessary to improve service delivery.",
+      "The planned interruption is expected to last approximately nine hours, with electricity supply scheduled to resume at 5:00 p.m., subject to the progress of the maintenance works."
+    ]
+  },
+    {
+    slug: "ghana-gas-suspends-gas-supply-following-technical-fault-at-anokyi-compressor-sta",
+    title: "Ghana Gas Suspends Gas Supply Following Technical Fault at Anokyi Compressor Station",
+    category: "Business",
+    author: "Info Desk",
+    date: "December 13, 2026",
+    readTime: "1 min read",
+    image: "/Assets/oil.webp",
+    imageCaption: "Credit: Web",
+    excerpt: "In a statement issued on Saturday, December 12, 2026, the company disclosed that the disruption was caused by a failure of its Total Plant Energy Management System (TPEM)",
+    tags: ["Ghana National Gas Company Limited", "Anokyi Mainline Compressor Station (AMCS)", "Ghana News"],
+    body: [
+      "<b>The Ghana National Gas Company Limited (Ghana Gas) has temporarily suspended gas supply operations following a technical fault at its Anokyi Mainline Compressor Station (AMCS).</b>",
+      "In a statement issued on Saturday, December 12, 2026, the company disclosed that the disruption was caused by a failure of its Total Plant Energy Management System (TPEM), forcing it to temporarily halt gas supply operations.",
+      "Ghana Gas explained that its technical and engineering teams had been deployed to urgently identify and rectify the fault to ensure the safe restoration of normal operations.\n\nThe company apologised to its customers and other stakeholders for the inconvenience caused by the interruption, assuring them that every effort was being made to resolve the problem as quickly as possible.",
+      "It also promised to provide regular updates on the progress of repair works and the resumption of normal gas supply.\n\nThe company, however, did not immediately provide a specific timeline for the restoration of services.",
+      "The development has raised concerns about the potential impact of the disruption on industries and electricity generation, particularly because natural gas supplied through Ghana Gas infrastructure plays an important role in powering thermal electricity plants.\n\nThe latest incident highlights the importance of maintaining critical gas infrastructure to ensure reliable energy supply and prevent disruptions to the country's power generation system.",
+      "Ghana Gas has urged customers and stakeholders to remain patient as its engineers work to restore normal operations safely."
+    ]
+  },
     {
     slug: "government-working-to-open-sewua-hospital-before-end-of-2026-ashanti-regional-mi",
     title: "Government Working to Open Sewua Hospital Before End of 2026 – Ashanti Regional Minister",

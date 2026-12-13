@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/24-communities-to-be-affected-by-ecgs-planned-power-outage-in-parts-of-ashanti-r.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:00:00.000Z</news:publication_date>
+      <news:title>24 Communities to Be Affected by ECG&apos;s Planned Power Outage in Parts of Ashanti Region</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/ghana-gas-suspends-gas-supply-following-technical-fault-at-anokyi-compressor-sta.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:00:00.000Z</news:publication_date>
+      <news:title>Ghana Gas Suspends Gas Supply Following Technical Fault at Anokyi Compressor Station</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/government-working-to-open-sewua-hospital-before-end-of-2026-ashanti-regional-mi.html</loc>
     <news:news>
       <news:publication>

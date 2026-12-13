@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-12 at 10.21.04-780x470.webp" alt="Government Working to Open Sewua Hospital Before End of 2026 – Ashanti Regional Minister" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/ecg.webp" alt="24 Communities to Be Affected by ECG&apos;s Planned Power Outage in Parts of Ashanti Region" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Government Working to Open Sewua Hospital Before End of 2026 – Ashanti Regional Minister</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">According to the Minister, the National Security, the Ghana Health Service and the contractor working on the project are currently on site to complete the rema…</p>
-        <a href="https://getinfoonline.com/news/government-working-to-open-sewua-hospital-before-end-of-2026-ashanti-regional-mi.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">24 Communities to Be Affected by ECG&apos;s Planned Power Outage in Parts of Ashanti Region</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Electricity Company of Ghana (ECG) has announced a planned power outage affecting 24 communities in parts of the Ashanti Region on Tuesday, December 15, 20…</p>
+        <a href="https://getinfoonline.com/news/24-communities-to-be-affected-by-ecgs-planned-power-outage-in-parts-of-ashanti-r.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/sankara.jfif" alt="Basiera Saankara Wins NDC National Youth Organiser Race" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/oil.webp" alt="Ghana Gas Suspends Gas Supply Following Technical Fault at Anokyi Compressor Station" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Basiera Saankara Wins NDC National Youth Organiser Race</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Saankara defeated his sole contender, Emmanuel Okai Mintah, to secure the position after polling 599 votes against Mintah&apos;s 439 votes</p>
-        <a href="https://getinfoonline.com/news/basiera-saankara-wins-ndc-national-youth-organiser-race.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Ghana Gas Suspends Gas Supply Following Technical Fault at Anokyi Compressor Station</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">In a statement issued on Saturday, December 12, 2026, the company disclosed that the disruption was caused by a failure of its Total Plant Energy Management Sy…</p>
+        <a href="https://getinfoonline.com/news/ghana-gas-suspends-gas-supply-following-technical-fault-at-anokyi-compressor-sta.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
