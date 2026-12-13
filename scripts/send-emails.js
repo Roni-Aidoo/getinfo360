@@ -126,14 +126,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/ronaldaidoo.webp" alt="Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/profannan.webp" alt="Late Prof. Kofi Annan: A Scholar Who Dedicated His Life To The Advancement Of Herbal Medicine" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">From a health geography perspective, the physical environment directly dictates human well-being. When the air we breathe and the spaces we inhabit are comprom…</p>
-        <a href="https://getinfoonline.com/articles/healthy-space-healthy-place-healthy-people-navigating-ghana-s-harsh-weather-tran.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Late Prof. Kofi Annan: A Scholar Who Dedicated His Life To The Advancement Of Herbal Medicine</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">His work was driven by an interest in exploring the medicinal properties of plants and understanding how traditional remedies could be investigated, improved a…</p>
+        <a href="https://getinfoonline.com/articles/late-prof-kofi-annan-a-scholar-who-dedicated-his-life-to-the-advancement-of-herb.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -143,14 +143,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/Screenshot_20260729-123308.jpg" alt="LOVE AND FORGIVENESS" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/ronaldaidoo.webp" alt="Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">LOVE AND FORGIVENESS</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">I have come to understand that our ability to live peacefully with others is not determined by how much we know, how wealthy we are or how influential we have…</p>
-        <a href="https://getinfoonline.com/articles/love-and-forgiveness.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">From a health geography perspective, the physical environment directly dictates human well-being. When the air we breathe and the spaces we inhabit are comprom…</p>
+        <a href="https://getinfoonline.com/articles/healthy-space-healthy-place-healthy-people-navigating-ghana-s-harsh-weather-tran.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

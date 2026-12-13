@@ -63,6 +63,7 @@
   --font-display:'Montserrat', poppins;
   --font-body:'Public Sans', poppins;
   --font-mono:'Public Sans', poppins;
+  --logo: url('GETORI.png');
 }
 
 [data-theme="dark"]{
@@ -82,6 +83,7 @@
   --ash-line:#343945;
   --shadow: 0 10px 30px -12px rgba(0,0,0,0.5);
   --shadow-lg: 0 24px 60px -20px rgba(0,0,0,0.6);
+  --logo: url('GETORI1.png');
 }
 
 *{margin:0;padding:0;box-sizing:border-box;}
@@ -604,7 +606,7 @@ footer.footer{
 <header class="appbar" id="appbar">
   <div class="container appbar-inner">
     <a href="index.html" class="brand-mark">
-      <img src="Assets/GETORI.png" alt="img">
+      <img id="site-logo" src="Assets/GETORI.png" alt="Getinfo Online">
     </a>
 
     <nav class="desktop-nav">
@@ -1207,6 +1209,7 @@ renderArtRail();
 const themeToggle = document.getElementById('theme-toggle');
 function applyTheme(t){
   document.documentElement.setAttribute('data-theme', t);
+  document.getElementById('site-logo').src = t === 'dark' ? 'Assets/GETORI1.png' : 'Assets/GETORI.png';   // new line
   themeToggle.innerHTML = t === 'dark' ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
   try{ localStorage.setItem('getinfo-theme', t); }catch(e){}
 }

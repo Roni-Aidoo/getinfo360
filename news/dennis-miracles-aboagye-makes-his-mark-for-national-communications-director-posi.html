@@ -259,6 +259,32 @@ main{ padding-top:26px; padding-bottom:60px; }
 .not-found p{ color:var(--ink-soft); margin-bottom:22px; }
 .not-found a{ display:inline-flex; align-items:center; gap:8px; background:var(--brand); color:#fff; font-weight:700; padding:12px 22px; border-radius:999px; }
 
+
+/* ================= SEARCH OVERLAY ================= */
+.search-overlay{
+  position:fixed; inset:0; background:var(--paper); z-index:1300;
+  display:flex; flex-direction:column; padding:24px;
+  opacity:0; visibility:hidden; transform:translateY(-12px); transition:all .25s ease;
+}
+.search-overlay.show{ opacity:1; visibility:visible; transform:translateY(0); }
+.search-top, .search-results, .search-hint{ width:100%; max-width:760px; margin-left:auto; margin-right:auto; }
+.search-top{ display:flex; gap:12px; align-items:center; }
+.search-top input{
+  flex:1; min-width:0; padding:14px 18px; border-radius:14px; border:1px solid var(--line);
+  background:var(--surface); color:var(--ink); font-family:inherit; font-size:1.05rem; outline:none;
+}
+.search-top input:focus{ border-color:var(--ember); }
+.search-hint{ margin-top:20px; color:var(--ink-soft); font-size:0.9rem; }
+.search-results{ flex:1; min-height:0; overflow-y:auto; margin-top:16px; }
+.search-result-item{
+  display:flex; align-items:center; gap:14px; padding:12px;
+  border:1px solid var(--line); border-radius:var(--radius-sm); margin-bottom:10px;
+}
+.search-result-item:hover, .search-result-item:focus{ border-color:var(--ember); }
+.search-result-item img{ width:56px; height:56px; border-radius:8px; object-fit:cover; flex-shrink:0; }
+.search-result-cat{ font-size:0.68rem; font-weight:700; letter-spacing:0.08em; text-transform:uppercase; color:var(--ember); }
+.search-result-title{ font-size:0.95rem; font-weight:600; }
+.search-empty{ padding:40px 20px; text-align:center; color:var(--ink-soft); }
 /* ================= FOOTER ================= */
 footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin-top:20px; }
 [data-theme="dark"] footer.footer{ background:#07090C; }
@@ -416,7 +442,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
 <header class="appbar" id="appbar">
   <div class="container appbar-inner">
     <a href="../index.html" class="brand-mark">
-       <img src="../Assets/GETORI.png" alt="img">
+      <img id="site-logo" src="../Assets/GETORI.png" alt="Getinfo Online">
     </a>
 
     <nav class="desktop-nav">
@@ -612,18 +638,22 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
   </div>
 </aside>
 
-<!-- ================= SEARCH OVERLAY ================= -->
 <div class="search-overlay" id="search-overlay">
   <div class="search-top">
     <button class="icon-btn" onclick="toggleSearch()"><i class="fas fa-arrow-left"></i></button>
     <input type="text" placeholder="Search articles, topics, people…" id="search-input">
   </div>
-  <p class="search-hint">Try "Abutrica", "Asantehemaa", or "Kumasi cleanup"</p>
+  <div class="search-results" id="search-results" aria-live="polite"></div>
+  <p class="search-hint" id="search-hint">Try "Abutrica", "Asantehemaa", or "Kumasi cleanup"</p>
 </div>
 
 <!-- Article data (shared across pages) -->
-<script src="../trend-data.js"></script>
-<script src="../team-data.js"></script>
+
+
+<script src="/articles-data.js"></script>
+<script src="/Stories-data.js"></script>
+<script src="/trend-data.js"></script>
+<script src="/team-data.js"></script>
 <script>
   /* Worker URL for the view counter — declared up top so it's available
    before renderArticle() (called below) triggers initViewCounter(). */
@@ -864,6 +894,7 @@ function copyLink(e){
 const themeToggle = document.getElementById('theme-toggle');
 function applyTheme(t){
   document.documentElement.setAttribute('data-theme', t);
+  document.getElementById('site-logo').src = t === 'dark' ? '/Assets/GETORI1.png' : '/Assets/GETORI.png';   // new line
   themeToggle.innerHTML = t === 'dark' ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
   try{ localStorage.setItem('getinfo-theme', t); }catch(e){}
 }
@@ -904,11 +935,71 @@ function toggleDrawerSub(e){
 }
 
 /* ---------- search overlay ---------- */
-function toggleSearch(){
-  const ov = document.getElementById('search-overlay');
-  ov.classList.toggle('show');
-  if(ov.classList.contains('show')) setTimeout(()=>document.getElementById('search-input').focus(), 200);
-}
+
+(function(){
+  const overlay = document.getElementById('search-overlay');
+  const input = document.getElementById('search-input');
+  const results = document.getElementById('search-results');
+  const hint = document.getElementById('search-hint');
+
+  const esc = v => String(v || '').replace(/[&<>"']/g, c =>
+    ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  const clean = v => String(v || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+  const fromRoot = src => !src || /^(https?:|data:|\/)/.test(src) ? (src || '') : '/' + src;
+
+  function allItems(){
+    const list = [];
+    const add = (data, folder, type) => data.forEach(d => list.push({ ...d, folder, type }));
+    if(typeof TRENDING !== 'undefined') add(TRENDING, 'news', 'News');
+    if(typeof ARTICLES !== 'undefined') add(ARTICLES, 'articles', 'Opinion');
+    if(typeof STORIES !== 'undefined') add(STORIES, 'stories', 'Story');
+    return list;
+  }
+
+  function search(){
+    const words = clean(input.value).split(/\s+/).filter(Boolean);
+    hint.style.display = words.length ? 'none' : '';
+    if(!words.length){ results.innerHTML = ''; return; }
+
+    // every word typed must appear somewhere; title matches are listed first
+    const found = allItems().map(item => {
+      const title = clean(item.title);
+      const text = clean([item.title, item.category, item.author, item.excerpt,
+                          [].concat(item.tags || []).join(' '),
+                          [].concat(item.body || []).join(' ')].join(' '));
+      return { item, match: words.every(w => text.includes(w)),
+               score: words.filter(w => title.includes(w)).length };
+    }).filter(r => r.match).sort((a, b) => b.score - a.score);
+
+    results.innerHTML = found.length
+      ? found.map(({item}) => `
+          <a class="search-result-item" href="/${item.folder}/${encodeURIComponent(item.slug)}.html">
+            <img src="${esc(fromRoot(item.image))}" alt="">
+            <div>
+              <span class="search-result-cat">${esc(item.category || item.type)}</span>
+              <div class="search-result-title">${esc(item.title)}</div>
+            </div>
+          </a>`).join('')
+      : '<div class="search-empty">No results found.</div>';
+  }
+
+  window.toggleSearch = function(){
+    if(overlay.classList.toggle('show')){
+      input.value = '';
+      search();
+      setTimeout(() => input.focus(), 200);
+    }
+  };
+
+  input.addEventListener('input', search);
+  input.addEventListener('keydown', e => {
+    const first = results.querySelector('a');
+    if(e.key === 'Enter' && first) first.click();
+  });
+  document.addEventListener('keydown', e => {
+    if(e.key === 'Escape') overlay.classList.remove('show');
+  });
+})();
 
 /* ---------- sticky header shadow ---------- */
 const appbar = document.getElementById('appbar');

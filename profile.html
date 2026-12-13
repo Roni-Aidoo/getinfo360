@@ -322,6 +322,7 @@ renderProfile();
 const themeToggle = document.getElementById('theme-toggle');
 function applyTheme(t){
   document.documentElement.setAttribute('data-theme', t);
+  document.getElementById('site-logo').src = t === 'dark' ? 'Assets/GETORI1.png' : 'Assets/GETORI.png';   // new line
   themeToggle.innerHTML = t === 'dark' ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
   try{ localStorage.setItem('getinfo-theme', t); }catch(e){}
 }

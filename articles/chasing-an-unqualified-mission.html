@@ -430,7 +430,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
 <header class="appbar" id="appbar">
   <div class="container appbar-inner">
     <a href="../index.html" class="brand-mark">
-       <img src="../Assets/GETORI.png" alt="img">
+       <img id="site-logo" src="../Assets/GETORI.png" alt="Getinfo Online">
     </a>
 
     <nav class="desktop-nav">
@@ -1094,6 +1094,7 @@ function copyLink(e){
 const themeToggle = document.getElementById('theme-toggle');
 function applyTheme(t){
   document.documentElement.setAttribute('data-theme', t);
+  document.getElementById('site-logo').src = t === 'dark' ? '/Assets/GETORI1.png' : '/Assets/GETORI.png';   // new line
   themeToggle.innerHTML = t === 'dark' ? '<i class="fas fa-sun"></i>' : '<i class="fas fa-moon"></i>';
   try{ localStorage.setItem('getinfo-theme', t); }catch(e){}
 }
