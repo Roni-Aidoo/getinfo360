@@ -67,16 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/malta-guinness-bottle-glass-1200x799.webp" alt="Guinness Ghana Withdraws Batch of Canned Malta Guinness Following Consumer Complaints" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/sankara.jfif" alt="Basiera Saankara Wins NDC National Youth Organiser Race" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Guinness Ghana Withdraws Batch of Canned Malta Guinness Following Consumer Complaints</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Guinness Ghana Withdraws Batch of Canned Malta Guinness Following Consumer Complaints
-
-Guinness Ghana Breweries PLC has reportedly withdrawn a batch of its can…</p>
-        <a href="https://getinfoonline.com/news/guinness-ghana-withdraws-batch-of-canned-malta-guinness-following-consumer-compl.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Basiera Saankara Wins NDC National Youth Organiser Race</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Saankara defeated his sole contender, Emmanuel Okai Mintah, to secure the position after polling 599 votes against Mintah&apos;s 439 votes</p>
+        <a href="https://getinfoonline.com/news/basiera-saankara-wins-ndc-national-youth-organiser-race.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -86,14 +84,14 @@ Guinness Ghana Breweries PLC has reportedly withdrawn a batch of its can…</p>
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/jm3.jfif" alt="‘Guinea Fowls Flew to Burkina Faso’ Was a Wicked Lie to Tarnish My Image – Mahama" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/malta-guinness-bottle-glass-1200x799.webp" alt="Guinness Ghana Withdraws Batch of Canned Malta Guinness Following Consumer Complaints" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">‘Guinea Fowls Flew to Burkina Faso’ Was a Wicked Lie to Tarnish My Image – Mahama</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Responding to a question about opportunities for Ghanaians living abroad to participate in agricultural projects back home, President Mahama revisited the cont…</p>
-        <a href="https://getinfoonline.com/news/guinea-fowls-flew-to-burkina-faso-was-a-wicked-lie-to-tarnish-my-image-mahama.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Guinness Ghana Withdraws Batch of Canned Malta Guinness Following Consumer Complaints</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Guinness Ghana Breweries PLC has reportedly withdrawn a batch of its canned Malta Guinness from circulation following consumer complaints about changes in the…</p>
+        <a href="https://getinfoonline.com/news/guinness-ghana-withdraws-batch-of-canned-malta-guinness-following-consumer-compl.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

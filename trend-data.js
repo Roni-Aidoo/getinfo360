@@ -9,6 +9,28 @@
 
 const TRENDING = [
     {
+    slug: "basiera-saankara-wins-ndc-national-youth-organiser-race",
+    title: "Basiera Saankara Wins NDC National Youth Organiser Race",
+    category: "Politics",
+    author: "Info Desk",
+    date: "December 12, 2026",
+    readTime: "1 min read",
+    image: "/Assets/sankara.jfif",
+    imageCaption: "Basiera Saankara",
+    excerpt: "Saankara defeated his sole contender, Emmanuel Okai Mintah, to secure the position after polling 599 votes against Mintah's 439 votes",
+    tags: ["NDC", "Saankara", "Emmanuel Okai Mintah", "Ghana News"],
+    body: [
+      "<b>Basiera Saankara has been elected the new National Youth Organiser of the National Democratic Congress (NDC) following a keenly contested internal election held on Saturday, December 12, 2026, at Mampong-Akuapem in the Eastern Region.\n\n</b>",
+      "Saankara defeated his sole contender, Emmanuel Okai Mintah, to secure the position after polling 599 votes against Mintah's 439 votes, representing 57.7 per cent and 42.3 per cent respectively. He won by a margin of 160 votes.",
+      "The election was held at the Anagkazo Bible and Ministry Training Centre as part of the party's National Youth and Women's Wing elections.",
+      "Before his victory, Saankara served as the NDC Youth Organiser for the Wa West Constituency. He succeeds George Opare Addo, popularly known as Pablo, who is currently serving as Ghana's Minister for Youth Development and Empowerment.",
+      "His election is expected to usher in a new phase of leadership for the NDC's youth wing as the party works towards strengthening its grassroots structures and mobilising young people ahead of the 2028 general elections.",
+      "In the contest for Deputy National Youth Organiser, Swala Anass emerged first with 339 votes, while Seth Atanga secured the second position with 281 votes.",
+      "Meanwhile, Abigail Elorm Mensah was also elected as the party's National Women's Organiser at the same conference.",
+      "Saankara's victory marks a significant leadership transition within the NDC youth wing, with expectations that his administration will focus on youth participation, party unity, grassroots mobilisation and opportunities for young people within the party."
+    ]
+  },
+    {
     slug: "guinness-ghana-withdraws-batch-of-canned-malta-guinness-following-consumer-compl",
     title: "Guinness Ghana Withdraws Batch of Canned Malta Guinness Following Consumer Complaints",
     category: "News",
