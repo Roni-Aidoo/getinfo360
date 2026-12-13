@@ -8,6 +8,76 @@
    ============================================================ */
 
 const TRENDING = [
+  {
+    slug: "police-arrest-four-for-posing-as-national-security-to-extort-miners-at-sefwi-muoho",
+    title: "Police Arrest Four For Posing As National Security To Extort Miners At Sefwi Muoho",
+    category: "Crime",
+    author: "Info Desk",
+    date: "December 13, 2026",
+    readTime: "2 min read",
+    image: "/Assets/IMG_aa5bd2e0-1388-4f61-9d8c-ea90450e030b.jpg",
+    imageCaption: "Image of the suspects",
+    excerpt: "Four men have been arrested in the Western North Region for allegedly posing as National Security operatives and extorting money from miners at Sefwi Muoho.",
+    tags: ["Sefwi Muoho", "National Security", "Police Arrest", "Illegal Mining", "Extortion", "Western North Region", "Crime", "Ghana"],
+    body: [
+      "The Ghana Police Service has arrested four men for allegedly posing as National Security operatives and extorting money from miners at Sefwi Muoho in the Western North Region.",
+      "The suspects, identified as Baffour Prince, 32; Awuah Gideon, 21; Michael Osei, 20; and Ahenkan Emmanuel, 19, are all residents of Sefwi Wenchi near Bibiani.",
+      "According to reports, residents alerted the police after becoming suspicious of the activities of the four men, leading to their arrest by officers in the area.",
+      "A search conducted by the police reportedly led to the recovery of a locally manufactured pistol, four sharpened machetes, a long knife, a face mask and several talismans.",
+      "The police also impounded a blue tricycle with registration number M-25-AW 9856, which the suspects allegedly hired in Bibiani.",
+      "The Western North Regional Police Commander, DCOP Dr Francis Kwame Tsidi, confirmed the arrests and commended his officers for their swift response.",
+      "The four suspects are currently in police custody assisting investigations. Police have not yet disclosed when they will be formally charged.",
+      "The Police have urged residents to remain vigilant and report individuals who impersonate security personnel or engage in suspicious activities."
+    ]
+},
+
+{
+    slug: "fbi-hack-exposes-data-on-100000-people-including-judges-and-white-house-staff",
+    title: "Fbi Hack Exposes Data On 100,000 People, Including Judges And White House Staff",
+    category: "Technology",
+    author: "Info Desk",
+    date: "December 13, 2026",
+    readTime: "3 min read",
+    image: "/Assets/IMG_a3aa8933-40b6-40f9-bf15-1b8bf7ab871e.jpg",
+    imageCaption: "Image of FBI Headquarters",
+    excerpt: "A cyberattack on the Federal Bureau of Investigation's recruitment portal has reportedly exposed the personal information of at least 100,000 people, including federal judges, White House personnel and congressional staff.",
+    tags: ["FBI", "Cyberattack", "Data Breach", "ShinyHunters", "Cybersecurity", "White House", "United States", "Technology"],
+    body: [
+      "A cyberattack targeting the Federal Bureau of Investigation's (FBI) recruitment portal has exposed the personal information of at least 100,000 people, including federal judges, White House personnel and congressional staff.",
+      "The breach, which occurred in September 2026, was reportedly carried out by a hacking group known as ShinyHunters, which gained access to sensitive information held within the FBI's recruitment and background screening systems.",
+      "According to information disclosed by US Representative Jamie Raskin, the stolen records included sensitive security clearance investigation materials relating to government personnel.",
+      "The compromised information reportedly contained personal details such as home addresses, Social Security numbers and family contact information, alongside details connected to the background checks of individuals working in sensitive government positions.",
+      "Representative Raskin, a senior Democrat on the House Judiciary Committee, said the FBI had informed Congress that at least 100,000 individuals were affected, adding that the final number could be significantly higher.",
+      "He raised concerns about the possible national security implications of the breach, noting that sensitive background investigation records could expose government officials to blackmail, intimidation and other security threats.",
+      "The incident has also triggered questions about the FBI's cybersecurity practices and its handling of sensitive government information. Raskin has called on FBI Director Kash Patel to appear before Congress to explain the circumstances surrounding the breach and measures being taken to prevent similar incidents.",
+      "The FBI had not immediately responded to requests for comment on the latest disclosure at the time of the Reuters report.",
+      "The breach has renewed concerns about cybersecurity threats facing government institutions and the protection of personal information belonging to individuals working in sensitive public positions."
+    ]
+},
+
+{
+    slug: "ecg-lists-planned-power-cuts-in-accra-west-accra-east-and-tema-from-monday",
+    title: "Ecg Lists Planned Power Cuts In Accra West, Accra East And Tema From Monday",
+    category: "News",
+    author: "Info Desk",
+    date: "December 13, 2026",
+    readTime: "2 min read",
+    image: "/Assets/IMG_06039b11-f614-4219-a873-694002b355f4.jpg",
+    imageCaption: "Credit: Web",
+    excerpt: "The Electricity Company of Ghana has announced planned power interruptions in parts of Accra West, Accra East and Tema from Monday, December 14, as part of scheduled maintenance works.",
+    tags: ["ECG", "Power Outage", "Accra West", "Accra East", "Tema", "Electricity", "Maintenance", "Ghana"],
+    body: [
+      "The Electricity Company of Ghana (ECG) has announced planned power interruptions in parts of Accra West, Accra East and Tema beginning Monday, December 14, 2026.",
+      "The scheduled outages form part of maintenance works aimed at improving electricity supply and strengthening the reliability of the power distribution network.",
+      "According to the published schedule, customers in parts of Accra West and Accra East will experience power interruptions from 9:00 a.m. to 5:00 p.m. on Monday.",
+      "In Accra West, the affected areas include the South Industrial Area, Obetsebi Lamptey Roundabout and surrounding communities.",
+      "For Accra East, the affected locations include Ashiyie, Ampomaa Village, Fulani, Galaxy International School, Sraha, parts of Ogbojo and St. Peters, among other surrounding areas.",
+      "In the Tema Region, the scheduled interruption on Monday will run from 10:00 a.m. to 4:00 p.m., affecting selected communities and locations under the company's maintenance programme.",
+      "ECG has explained that the exercise is necessary to undertake maintenance and improve service delivery to customers.",
+      "Residents and businesses within the affected areas are encouraged to make the necessary preparations and plan their activities around the announced outage periods.",
+      "The company has apologised to customers for the inconvenience the planned exercise may cause."
+    ]
+},
     {
     slug: "jema-tanker-explosion-kills-two-injures-at-least-100-on-techiman-tamale-road",
     title: "Jema tanker explosion kills two, injures at least 100 on Techiman-Tamale road",

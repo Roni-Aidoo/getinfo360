@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/police-arrest-four-for-posing-as-national-security-to-extort-miners-at-sefwi-muoho.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:00:00.000Z</news:publication_date>
+      <news:title>Police Arrest Four For Posing As National Security To Extort Miners At Sefwi Muoho</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/fbi-hack-exposes-data-on-100000-people-including-judges-and-white-house-staff.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:00:00.000Z</news:publication_date>
+      <news:title>Fbi Hack Exposes Data On 100,000 People, Including Judges And White House Staff</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/ecg-lists-planned-power-cuts-in-accra-west-accra-east-and-tema-from-monday.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-13T08:00:00.000Z</news:publication_date>
+      <news:title>Ecg Lists Planned Power Cuts In Accra West, Accra East And Tema From Monday</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/jema-tanker-explosion-kills-two-injures-at-least-100-on-techiman-tamale-road.html</loc>
     <news:news>
       <news:publication>

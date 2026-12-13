@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/jema-tanker-explosion-scene-kintampo-800x389.webp" alt="Jema tanker explosion kills two, injures at least 100 on Techiman-Tamale road" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/IMG_aa5bd2e0-1388-4f61-9d8c-ea90450e030b.jpg" alt="Police Arrest Four For Posing As National Security To Extort Miners At Sefwi Muoho" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Jema tanker explosion kills two, injures at least 100 on Techiman-Tamale road</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Two people died and at least 100 were hurt when a gas tanker exploded near Jema Market in Kintampo South on Saturday.</p>
-        <a href="https://getinfoonline.com/news/jema-tanker-explosion-kills-two-injures-at-least-100-on-techiman-tamale-road.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Police Arrest Four For Posing As National Security To Extort Miners At Sefwi Muoho</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Four men have been arrested in the Western North Region for allegedly posing as National Security operatives and extorting money from miners at Sefwi Muoho.</p>
+        <a href="https://getinfoonline.com/news/police-arrest-four-for-posing-as-national-security-to-extort-miners-at-sefwi-muoho.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/ecg.webp" alt="24 Communities to Be Affected by ECG&apos;s Planned Power Outage in Parts of Ashanti Region" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/IMG_a3aa8933-40b6-40f9-bf15-1b8bf7ab871e.jpg" alt="Fbi Hack Exposes Data On 100,000 People, Including Judges And White House Staff" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">24 Communities to Be Affected by ECG&apos;s Planned Power Outage in Parts of Ashanti Region</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Electricity Company of Ghana (ECG) has announced a planned power outage affecting 24 communities in parts of the Ashanti Region on Tuesday, December 15, 20…</p>
-        <a href="https://getinfoonline.com/news/24-communities-to-be-affected-by-ecgs-planned-power-outage-in-parts-of-ashanti-r.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Fbi Hack Exposes Data On 100,000 People, Including Judges And White House Staff</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">A cyberattack on the Federal Bureau of Investigation&apos;s recruitment portal has reportedly exposed the personal information of at least 100,000 people, including…</p>
+        <a href="https://getinfoonline.com/news/fbi-hack-exposes-data-on-100000-people-including-judges-and-white-house-staff.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
