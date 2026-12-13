@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/ecg.webp" alt="24 Communities to Be Affected by ECG&apos;s Planned Power Outage in Parts of Ashanti Region" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/jema-tanker-explosion-scene-kintampo-800x389.webp" alt="Jema tanker explosion kills two, injures at least 100 on Techiman-Tamale road" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">24 Communities to Be Affected by ECG&apos;s Planned Power Outage in Parts of Ashanti Region</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Electricity Company of Ghana (ECG) has announced a planned power outage affecting 24 communities in parts of the Ashanti Region on Tuesday, December 15, 20…</p>
-        <a href="https://getinfoonline.com/news/24-communities-to-be-affected-by-ecgs-planned-power-outage-in-parts-of-ashanti-r.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Jema tanker explosion kills two, injures at least 100 on Techiman-Tamale road</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Two people died and at least 100 were hurt when a gas tanker exploded near Jema Market in Kintampo South on Saturday.</p>
+        <a href="https://getinfoonline.com/news/jema-tanker-explosion-kills-two-injures-at-least-100-on-techiman-tamale-road.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/oil.webp" alt="Ghana Gas Suspends Gas Supply Following Technical Fault at Anokyi Compressor Station" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/ecg.webp" alt="24 Communities to Be Affected by ECG&apos;s Planned Power Outage in Parts of Ashanti Region" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Ghana Gas Suspends Gas Supply Following Technical Fault at Anokyi Compressor Station</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">In a statement issued on Saturday, December 12, 2026, the company disclosed that the disruption was caused by a failure of its Total Plant Energy Management Sy…</p>
-        <a href="https://getinfoonline.com/news/ghana-gas-suspends-gas-supply-following-technical-fault-at-anokyi-compressor-sta.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">24 Communities to Be Affected by ECG&apos;s Planned Power Outage in Parts of Ashanti Region</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Electricity Company of Ghana (ECG) has announced a planned power outage affecting 24 communities in parts of the Ashanti Region on Tuesday, December 15, 20…</p>
+        <a href="https://getinfoonline.com/news/24-communities-to-be-affected-by-ecgs-planned-power-outage-in-parts-of-ashanti-r.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

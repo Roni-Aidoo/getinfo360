@@ -8,6 +8,30 @@
    ============================================================ */
 
 const TRENDING = [
+    {
+    slug: "jema-tanker-explosion-kills-two-injures-at-least-100-on-techiman-tamale-road",
+    title: "Jema tanker explosion kills two, injures at least 100 on Techiman-Tamale road",
+    category: "News",
+    author: "Info Desk",
+    date: "December 13, 2026",
+    readTime: "2 min read",
+    image: "/Assets/jema-tanker-explosion-scene-kintampo-800x389.webp",
+    imageCaption: "the scene at Jema after Saturday's gas tanker explosion · Photo: Ghana Army Public Relations",
+    excerpt: "Two people died and at least 100 were hurt when a gas tanker exploded near Jema Market in Kintampo South on Saturday.",
+    tags: ["Jema", "Kintampo South", "Techiman-Tamale road", "Ghana News"],
+    body: [
+      "<b>A devastating gas tanker explosion at Jema in the Kintampo South District of the Bono East Region has reportedly claimed two lives and left at least 100 injured, following a massive fire outbreak near the Jema Market.</b>",
+      "The incident occurred on Saturday, December 12, 2026, when a gas tanker travelling from Techiman towards Tamale caught fire and subsequently exploded along the Techiman–Tamale Highway.\n\nThe explosion triggered a widespread fire that affected several nearby businesses, vehicles and residential structures, leaving parts of the community severely damaged.",
+      "According to reports from the Ghana National Fire Service, two people, a man and a woman, lost their lives, while numerous others sustained injuries and were rushed to nearby health facilities for medical attention.",
+      "The extent of the injuries has been reported differently, with some accounts putting the number at about 100, while others, citing the District Fire Service Commander, estimate approximately 200.",
+      "The fire reportedly destroyed about 30 vehicles, 40 shops, 10 buildings and a fuel station, causing significant losses to residents and business owners.\n\nPersonnel from the Ghana National Fire Service, Ghana Police Service, National Ambulance Service and the Ghana Armed Forces were deployed to assist with rescue operations, emergency response and crowd control.",
+      "The Ghana Armed Forces confirmed that personnel from the 50 Engineer Regiment and 67 Artillery Regiment supported the rescue efforts alongside other emergency responders.",
+      "Meanwhile, the Member of Parliament for Kintampo South, Felicia Adjei, has expressed condolences to the bereaved families and sympathised with residents who lost their properties and sources of livelihood.\n\nShe also wished those receiving treatment a speedy recovery and pledged to work with relevant authorities to support affected residents.",
+      "The Ghana National Fire Service has commenced investigations to establish the exact cause of the explosion, urging the public to stay away from emergency scenes to avoid exposing themselves to further danger.",
+      "The tragic incident has renewed concerns about fire safety, emergency preparedness and the handling of highly flammable materials, particularly in busy commercial areas.",
+      "As investigations continue, affected residents are expected to require emergency assistance, medical support and measures to help them recover from the devastating incident."
+    ]
+  },
       {
     slug: "24-communities-to-be-affected-by-ecgs-planned-power-outage-in-parts-of-ashanti-r",
     title: "24 Communities to Be Affected by ECG's Planned Power Outage in Parts of Ashanti Region",
