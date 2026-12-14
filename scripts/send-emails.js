@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/IMG_aa5bd2e0-1388-4f61-9d8c-ea90450e030b.jpg" alt="Police Arrest Four For Posing As National Security To Extort Miners At Sefwi Muoho" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/nigcan.webp" alt="NACOC Arrests Nigerian National, Seizes 22.75kg Of Suspected Cocaine" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Police Arrest Four For Posing As National Security To Extort Miners At Sefwi Muoho</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Four men have been arrested in the Western North Region for allegedly posing as National Security operatives and extorting money from miners at Sefwi Muoho.</p>
-        <a href="https://getinfoonline.com/news/police-arrest-four-for-posing-as-national-security-to-extort-miners-at-sefwi-muoho.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NACOC Arrests Nigerian National, Seizes 22.75kg Of Suspected Cocaine</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Narcotics Control Commission (NACOC) has arrested a Nigerian national and intercepted 22.75 kilogrammes of a substance suspected to be cocaine during an in…</p>
+        <a href="https://getinfoonline.com/news/nacoc-arrests-nigerian-national-seizes-22-75kg-of-suspected-cocaine.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/IMG_a3aa8933-40b6-40f9-bf15-1b8bf7ab871e.jpg" alt="Fbi Hack Exposes Data On 100,000 People, Including Judges And White House Staff" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/popeloe.webp" alt="Pope Leo XIV To Create Seven New Cardinals, Two Of Them African" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Fbi Hack Exposes Data On 100,000 People, Including Judges And White House Staff</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">A cyberattack on the Federal Bureau of Investigation&apos;s recruitment portal has reportedly exposed the personal information of at least 100,000 people, including…</p>
-        <a href="https://getinfoonline.com/news/fbi-hack-exposes-data-on-100000-people-including-judges-and-white-house-staff.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Pope Leo XIV To Create Seven New Cardinals, Two Of Them African</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Pope Leo XIV has announced plans to create seven new cardinals on February 22, 2027, including two African archbishops from Angola and Ethiopia, in his first a…</p>
+        <a href="https://getinfoonline.com/news/pope-leo-xiv-to-create-seven-new-cardinals-two-of-them-african.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

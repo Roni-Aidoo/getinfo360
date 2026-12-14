@@ -9,6 +9,51 @@
 
 const TRENDING = [
   {
+    slug: "nacoc-arrests-nigerian-national-seizes-22-75kg-of-suspected-cocaine",
+    title: "NACOC Arrests Nigerian National, Seizes 22.75kg Of Suspected Cocaine",
+    category: "Crime",
+    author: "Info Desk",
+    date: "December 13, 2026",
+    readTime: "2 min read",
+    image: "/Assets/nigcan.webp",
+    imageCaption: "Alleged Person with Evidence",
+    excerpt: "The Narcotics Control Commission (NACOC) has arrested a Nigerian national and intercepted 22.75 kilogrammes of a substance suspected to be cocaine during an intelligence-led night operation.",
+    tags: ["NACOC", "Cocaine", "Drug Trafficking", "Nigerian National", "Narcotics", "Drug Seizure", "Ghana", "Crime"],
+    body: [
+      "The Narcotics Control Commission (NACOC) has arrested a Nigerian national and intercepted 22.75 kilogrammes of a substance suspected to be cocaine during a special intelligence-led operation on Saturday night, December 12, 2026.",
+      "The Commission disclosed the arrest in a statement following the successful operation, which forms part of its ongoing efforts to combat drug trafficking and dismantle criminal networks involved in the distribution of narcotic substances.",
+      "According to NACOC, the operation was intelligence-led and resulted in the interception of the suspected cocaine and the arrest of the Nigerian national.",
+      "The suspect is currently in the custody of the Commission, assisting with investigations into the circumstances surrounding the seizure.",
+      "NACOC described the operation as part of its sustained commitment to proactively identifying, disrupting and dismantling networks involved in illicit drug activities.",
+      "The latest interception adds to the Commission's ongoing efforts to strengthen drug enforcement and prevent Ghana from being used as a transit or destination point for narcotic substances.",
+      "Investigations into the case are continuing. The substance remains suspected cocaine pending the necessary forensic confirmation."
+    ]
+},
+{
+    slug: "pope-leo-xiv-to-create-seven-new-cardinals-two-of-them-african",
+    title: "Pope Leo XIV To Create Seven New Cardinals, Two Of Them African",
+    category: "Religion",
+    author: "Info Desk",
+    date: "December 13, 2026",
+    readTime: "3 min read",
+    image: "/Assets/popeloe.webp",
+    imageCaption: "Pope Leo XIV",
+    excerpt: "Pope Leo XIV has announced plans to create seven new cardinals on February 22, 2027, including two African archbishops from Angola and Ethiopia, in his first appointments to the College of Cardinals.",
+    tags: ["Pope Leo XIV", "Catholic Church", "New Cardinals", "Africa", "Angola", "Ethiopia", "Vatican", "Religion"],
+    body: [
+      "Pope Leo XIV has announced that he will create seven new cardinals on February 22, 2027, marking the first appointments to the College of Cardinals under his pontificate.",
+      "The announcement was made during the Sunday Angelus at St. Peter's Square in the Vatican on December 13, 2026. The seven appointments include two African archbishops from Angola and Ethiopia.",
+      "The two African nominees are Archbishop José Manuel Imbamba of Saurimo, Angola, and Archbishop Tesfaye Tadesse Gebresilasie of Addis Ababa, Ethiopia.",
+      "Archbishop Imbamba has served as the Metropolitan Archbishop of Saurimo since 2011 and is President of the Bishops' Conference of Angola and São Tomé and Príncipe.",
+      "Archbishop Tesfaye Tadesse Gebresilasie is the Metropolitan Archbishop of Addis Ababa and President of the Catholic Bishops' Conference of Ethiopia. He previously served as the Superior General of the Comboni Missionaries.",
+      "The other five nominees are Archbishop Filippo Iannone, Prefect of the Dicastery for Bishops; Archbishop Laurent Ulrich of Paris, France; Archbishop Charles Philip Richard Moth of Westminster, England; Archbishop Dražen Kutleša of Zagreb, Croatia; and Archbishop Ronald Aldon Hicks of New York, United States.",
+      "The creation of the seven cardinals is scheduled for February 22, 2027, during the opening of the Extraordinary Consistory of Cardinals, which will take place in the Vatican.",
+      "All seven nominees are below the age of 80 and will therefore be eligible to participate in a future papal conclave, where cardinals elect a new Pope.",
+      "Following the appointments, the College of Cardinals is expected to have 246 members, including 122 cardinal electors, according to Vatican News.",
+      "The inclusion of two African archbishops highlights the representation of the African Catholic Church within the global leadership of the Roman Catholic Church."
+    ]
+},
+  {
     slug: "police-arrest-four-for-posing-as-national-security-to-extort-miners-at-sefwi-muoho",
     title: "Police Arrest Four For Posing As National Security To Extort Miners At Sefwi Muoho",
     category: "Crime",
