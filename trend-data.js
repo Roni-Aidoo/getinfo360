@@ -57,7 +57,7 @@ const TRENDING = [
 
 {
     slug: "ecg-lists-planned-power-cuts-in-accra-west-accra-east-and-tema-from-monday",
-    title: "Ecg Lists Planned Power Cuts In Accra West, Accra East And Tema From Monday",
+    title: "ECG Lists Planned Power Cuts In Accra West, Accra East And Tema From Monday",
     category: "News",
     author: "Info Desk",
     date: "December 13, 2026",
