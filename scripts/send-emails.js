@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/nigcan.webp" alt="NACOC Arrests Nigerian National, Seizes 22.75kg Of Suspected Cocaine" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/kofi aka.webp" alt="Percival Kofi Akpaloo Charged With 18 Offences Over GH¢3.16m COCOBOD Funds" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NACOC Arrests Nigerian National, Seizes 22.75kg Of Suspected Cocaine</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Narcotics Control Commission (NACOC) has arrested a Nigerian national and intercepted 22.75 kilogrammes of a substance suspected to be cocaine during an in…</p>
-        <a href="https://getinfoonline.com/news/nacoc-arrests-nigerian-national-seizes-22-75kg-of-suspected-cocaine.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Percival Kofi Akpaloo Charged With 18 Offences Over GH¢3.16m COCOBOD Funds</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Liberal Party of Ghana leader Percival Kofi Akpaloo has been charged with 18 criminal offences over the alleged diversion of GH¢3.16 million in COCOBOD funds.</p>
+        <a href="https://getinfoonline.com/news/percival-akpaloo-charged-18-offences-ghc3-16m-cocobod-funds.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/popeloe.webp" alt="Pope Leo XIV To Create Seven New Cardinals, Two Of Them African" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/slt.webp" alt="SLTF Disburses GH¢36.89m To Nearly 14,000 Students For 2026/2027 Academic Year" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Pope Leo XIV To Create Seven New Cardinals, Two Of Them African</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Pope Leo XIV has announced plans to create seven new cardinals on February 22, 2027, including two African archbishops from Angola and Ethiopia, in his first a…</p>
-        <a href="https://getinfoonline.com/news/pope-leo-xiv-to-create-seven-new-cardinals-two-of-them-african.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">SLTF Disburses GH¢36.89m To Nearly 14,000 Students For 2026/2027 Academic Year</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Students Loan Trust Fund has processed GH¢36.89 million in financial support for 13,924 verified students under its various interventions for the 2026/2027…</p>
+        <a href="https://getinfoonline.com/news/sltf-disburses-ghc36-89m-to-nearly-14000-students-2026-2027-academic-year.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -126,14 +126,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/profannan.webp" alt="Late Prof. Kofi Annan: A Scholar Who Dedicated His Life To The Advancement Of Herbal Medicine" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/atofor.webp" alt="Implication Of The New Economy On Indigenous Businesses In Ghana; What Could We Hope For In 2027?" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Late Prof. Kofi Annan: A Scholar Who Dedicated His Life To The Advancement Of Herbal Medicine</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">His work was driven by an interest in exploring the medicinal properties of plants and understanding how traditional remedies could be investigated, improved a…</p>
-        <a href="https://getinfoonline.com/articles/late-prof-kofi-annan-a-scholar-who-dedicated-his-life-to-the-advancement-of-herb.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Implication Of The New Economy On Indigenous Businesses In Ghana; What Could We Hope For In 2027?</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">All these positive and negative facts veering into the new year 2027.</p>
+        <a href="https://getinfoonline.com/articles/implication-of-the-new-economy-on-indigenous-businesses-in-ghana-what-could-we-h.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -143,14 +143,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/ronaldaidoo.webp" alt="Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/profannan.webp" alt="Late Prof. Kofi Annan: A Scholar Who Dedicated His Life To The Advancement Of Herbal Medicine" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Healthy Space, Healthy Place, Healthy People; Navigating Ghana’s Harsh Weather Transition</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">From a health geography perspective, the physical environment directly dictates human well-being. When the air we breathe and the spaces we inhabit are comprom…</p>
-        <a href="https://getinfoonline.com/articles/healthy-space-healthy-place-healthy-people-navigating-ghana-s-harsh-weather-tran.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Late Prof. Kofi Annan: A Scholar Who Dedicated His Life To The Advancement Of Herbal Medicine</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">His work was driven by an interest in exploring the medicinal properties of plants and understanding how traditional remedies could be investigated, improved a…</p>
+        <a href="https://getinfoonline.com/articles/late-prof-kofi-annan-a-scholar-who-dedicated-his-life-to-the-advancement-of-herb.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

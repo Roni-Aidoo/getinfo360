@@ -9,6 +9,99 @@
 
 const TRENDING = [
   {
+  slug: "percival-akpaloo-charged-18-offences-ghc3-16m-cocobod-funds",
+  title: "Percival Kofi Akpaloo Charged With 18 Offences Over GH¢3.16m COCOBOD Funds",
+  category: "Politics",
+  author: "Info Desk",
+  date: "December 16, 2026",
+  readTime: "2 min read",
+  image: "/Assets/kofi aka.webp",
+  imageCaption: "LPG leader Percival Kofi Akpaloo.",
+  excerpt: "Liberal Party of Ghana leader Percival Kofi Akpaloo has been charged with 18 criminal offences over the alleged diversion of GH¢3.16 million in COCOBOD funds.",
+  tags: ["Percival Akpaloo", "LPG", "COCOBOD", "Money Laundering", "Ghana Politics", "Financial Crime"],
+  body: [
+    "<b>The Attorney-General has charged the founder and leader of the Liberal Party of Ghana (LPG), Percival Kofi Akpaloo, with 18 criminal offences over the alleged diversion of GH¢3,169,432.22 belonging to the Ghana Cocoa Board (COCOBOD).</b>",
+    "The charges, filed at the High Court in Accra, include eight counts of stealing, eight counts of defrauding by false pretences, wilfully causing financial loss to the State and money laundering.",
+    "According to the prosecution, the case involves eight cheques issued by COCOBOD between December 2022 and June 2024 in favour of Pomaa Universal Limited, a company awarded a road construction contract to upgrade the Kumaho-Akutuase-Kyenkyehene feeder road.",
+    "Prosecutors allege that the cheques, totalling GH¢3.16 million, were diverted into the account of another company, POMAAH Universal Limited, allegedly linked to Akpaloo. The prosecution further claims that the name of the second company was made similar to that of the original contractor by adding the letter 'H'.",
+    "The prosecution's case is that the arrangement enabled the payments to be deposited into the account of POMAAH Universal Limited instead of the intended contractor's account.",
+    "Investigators further allege that the funds were subsequently withdrawn and spent, leaving the original contractor unpaid for the work and COCOBOD still indebted to the company.",
+    "The charges were filed by Deputy Attorney-General Dr Justice Srem-Sai on behalf of the Attorney-General. Akpaloo was previously arrested and cautioned in September 2025.",
+    "The case forms part of efforts to investigate the alleged financial diversion involving public funds. Akpaloo is presumed innocent unless proven guilty by a court of competent jurisdiction."
+  ]
+},
+{
+  slug: "sltf-disburses-ghc36-89m-to-nearly-14000-students-2026-2027-academic-year",
+  title: "SLTF Disburses GH¢36.89m To Nearly 14,000 Students For 2026/2027 Academic Year",
+  category: "Education",
+  author: "Info Desks",
+  date: "December 16, 2026",
+  readTime: "2 min read",
+  image: "/Assets/slt.webp",
+  imageCaption: "Students Loan Trust Fund (SLTF) ",
+  excerpt: "The Students Loan Trust Fund has processed GH¢36.89 million in financial support for 13,924 verified students under its various interventions for the 2026/2027 academic year.",
+  tags: ["Students Loan Trust Fund", "SLTF", "Student Financing", "Tertiary Education", "Ghana Education", "GCB Bank"],
+  body: [
+    "<b>The Students Loan Trust Fund (SLTF) has processed payments totalling GH¢36,895,549.34 for 13,924 verified applicants across the country since the commencement of disbursements for the 2026/2027 academic year in November 2026.</b>",
+    "In a press release dated December 16, 2026, the Fund provided an update on its student financing interventions, outlining the number of beneficiaries under its various support programmes.",
+    "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-16 at 12.27.13.jpeg\" ",
+    "According to the SLTF, the payments cover four major interventions: 402 beneficiaries under the No Academic Fees Policy, 484 persons under the Free Tertiary Education for Persons with Disabilities programme, 11,877 beneficiaries under the Regular Student Loan scheme, and 1,161 recipients under the Student Loan Plus programme.",
+    "The Fund explained that disbursements are being made on a rolling basis and remain subject to the required validation processes, including confirmation of students' enrolment by their respective tertiary institutions.",
+    "However, recent technical challenges affecting internet banking services have slowed the payment process. The SLTF disclosed that its banking partner, GCB Bank PLC, has consequently resorted to manually processing payments, resulting in longer-than-usual processing times.",
+    "Management apologised to affected students for the delays and said it was engaging tertiary institutions to provide the necessary concessions to students who may have been unable to meet their financial obligations because of the payment challenges.",
+    "The Fund also cautioned students and the general public against relying on fabricated notices and misleading information about the status of disbursements. It urged applicants to obtain updates exclusively through its official website, verified social media platforms, and campus and zonal offices.",
+    "The SLTF reaffirmed its commitment to ensuring that financial constraints do not prevent access to tertiary education. It assured students that payments would continue until all duly validated and approved applications had been honoured."
+  ]
+},
+  {
+  slug: "ama-kills-over-1700-rats-accra-markets-ahead-christmas",
+  title: "AMA Kills Over 1,700 Rats In Accra Markets Ahead Of Christmas",
+  category: "News",
+  author: "Info Desk",
+  date: "December 16, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-16 at 12.27.12.jpeg",
+  imageCaption: "The Accra Metropolitan Assembly conducted a deratting exercise across major markets in the capital.",
+  excerpt: "The Accra Metropolitan Assembly has killed more than 1,700 rats in a night-time deratting exercise across major markets, including Makola and Agbogbloshie, ahead of Christmas.",
+  tags: ["Accra Metropolitan Assembly", "AMA", "Makola Market", "Agbogbloshie", "Public Health", "Sanitation", "Christmas"],
+  body: [
+    "<b>The Accra Metropolitan Assembly (AMA) has killed more than 1,700 rats in a night-time deratting exercise across major markets in Accra as part of efforts to improve sanitation and protect public health ahead of the Christmas festivities.</b>",
+    "The five-and-a-half-hour operation was carried out on Saturday, November 28, 2026, by the Pest and Vector Control Unit of the Assembly's Metro Public Health Department.",
+    "The exercise covered Makola Market, Makola No. 2, Konkomba Yam Market, London Market, Agbogbloshie Market, Tuesday Market, Kwasiadwaso and other adjoining commercial areas.",
+    "According to the Assembly, the operation began at 6:00 p.m. and ended at 11:30 p.m., allowing the team to work after normal trading hours and minimise disruptions to traders and shoppers.",
+    "The Head of Public Affairs at the AMA, Gilbert Nii Ankrah, disclosed that post-treatment inspections led to the recovery of more than 1,700 rodent carcasses. A total of 84 baits were also retrieved during the inspections.",
+    "The exercise was led by the Head of the Metro Public Health Department, Florence Kuukyi, and involved preliminary inspections of market stalls, food storage facilities, refuse collection points and drainage channels to identify areas with possible rodent infestations.",
+    "The Assembly used a combination of chemical baiting, trapping, environmental sanitation and post-treatment monitoring to address the rodent problem.",
+    "The AMA explained that controlling rodents in busy markets was particularly important ahead of Christmas, when increased trading, food storage and commercial activities could create additional public health challenges.",
+    "The Assembly also indicated that the number of carcasses recovered represented the immediate outcome of the exercise and that further monitoring would be necessary to assess the longer-term reduction in the rodent population."
+  ]
+},
+
+{
+  slug: "fire-destroys-chinese-owned-warehouse-abinkyi-kumasi",
+  title: "Fire Destroys Chinese-Owned Warehouse At Abinkyi In Kumasi",
+  category: "News",
+  author: "Info Desk",
+  date: "December 16, 2026",
+  readTime: "2 min read",
+  image: "/Assets/fire.webp",
+  imageCaption: "An blaze at a warehouse in Abinkyi, Kumasi.",
+  excerpt: "A fire has destroyed a Chinese-owned warehouse stocked with household and electrical appliances at Abinkyi in Kumasi, close to the Vivo Energy fuel depot.",
+  tags: ["Kumasi", "Abinkyi", "Fire Outbreak", "Ghana National Fire Service", "Vivo Energy", "Ashanti Region"],
+  body: [
+    "<b>A fire outbreak has destroyed a Chinese-owned warehouse stocked with household and electrical appliances at Abinkyi in Kumasi, raising concerns over the facility's proximity to the Vivo Energy fuel depot.</b>",
+    "The incident occurred on Wednesday, December 16, 2026, at the warehouse located along the Adum-Dadiesoaba stretch, close to the Vivo Energy depot.",
+    "According to eyewitness accounts, workers noticed smoke coming from the facility and alerted the Ghana National Fire Service (GNFS) after efforts to contain the fire became unsuccessful.",
+    "Firefighters responded to the emergency and managed to bring the blaze under control, preventing it from spreading to the nearby fuel depot and adjoining facilities.",
+    "Reports indicate that several household and electrical appliances, including refrigerators, rice cookers, blenders and other goods, were affected by the fire.",
+    "Assistant Chief Fire Officer Grade One Cecil R. Addo said firefighters faced challenges accessing parts of the building because of inadequate access routes. He urged property owners to make proper provisions for emergency access to their facilities.",
+    "The cause of the fire had not been established at the time of reporting, with investigations expected to determine what triggered the outbreak.",
+    "The incident highlights the importance of fire safety measures and accessible routes for emergency response teams, particularly in commercial areas where warehouses and other businesses operate close to fuel facilities."
+  ]
+},
+
+
+  {
     slug: "nacoc-arrests-nigerian-national-seizes-22-75kg-of-suspected-cocaine",
     title: "NACOC Arrests Nigerian National, Seizes 22.75kg Of Suspected Cocaine",
     category: "Crime",

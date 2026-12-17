@@ -1084,6 +1084,7 @@ function buildRow(href, image, title, meta,category){
 function buildLead(href, item){
   return `
     <a class="lead-story" href="${href}">
+      <span class="card-cat" style="display:flex; justify-content:space-between; margin-bottom:10px; margin-top:3px; font-size: 1rem;"><b>${escapeHtml(item.category)}</b></span>
       <div class="lead-img"><img src="${item.image}" alt="${escapeHtml(item.title)}"></div>
       <div class="lead-text">
       <h3>${escapeHtml(item.title)}</h3>
