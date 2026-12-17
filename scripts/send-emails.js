@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/jm4.jfif" alt="UN Rights Chief Volker Türk Urges Mahama Not To Sign Anti-LGBTQ+ Bill" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-17 at 06.30.01 copy.jpg" alt="20 People Confirmed Dead in Asitey Road Crash, 13 Others Injured" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">UN Rights Chief Volker Türk Urges Mahama Not To Sign Anti-LGBTQ+ Bill</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">UN human rights chief Volker Türk has urged President John Dramani Mahama not to assent to Ghana&apos;s Human Sexual Rights and Family Values Bill, warning of its p…</p>
-        <a href="https://getinfoonline.com/news/un-rights-chief-volker-turk-urges-mahama-not-to-sign-anti-lgbtq-bill.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">20 People Confirmed Dead in Asitey Road Crash, 13 Others Injured</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Twenty people, reportedly livestock traders, have been confirmed dead following a devastating truck accident at Asitey in the Eastern Region. Thirteen others s…</p>
+        <a href="https://getinfoonline.com/news/20-people-confirmed-dead-in-asitey-road-crash-13-injured.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-17 at 06.30.01.jpeg" alt="Prez Mahama Tells Appointees and Envoys to Align With AU Agenda Ahead of 2027" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/jm4.jfif" alt="UN Rights Chief Volker Türk Urges Mahama Not To Sign Anti-LGBTQ+ Bill" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Prez Mahama Tells Appointees and Envoys to Align With AU Agenda Ahead of 2027</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">President John Dramani Mahama has urged government appointees and Ghana&apos;s diplomatic representatives to align their activities with the African Union&apos;s priorit…</p>
-        <a href="https://getinfoonline.com/news/mahama-tells-appointees-and-envoys-to-align-with-au-agenda-ahead-of-2027.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">UN Rights Chief Volker Türk Urges Mahama Not To Sign Anti-LGBTQ+ Bill</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">UN human rights chief Volker Türk has urged President John Dramani Mahama not to assent to Ghana&apos;s Human Sexual Rights and Family Values Bill, warning of its p…</p>
+        <a href="https://getinfoonline.com/news/un-rights-chief-volker-turk-urges-mahama-not-to-sign-anti-lgbtq-bill.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

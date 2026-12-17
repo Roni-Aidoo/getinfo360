@@ -9,6 +9,31 @@
 
 const TRENDING = [
   {
+  slug: "20-people-confirmed-dead-in-asitey-road-crash-13-injured",
+  title: "20 People Confirmed Dead in Asitey Road Crash, 13 Others Injured",
+  category: "News",
+  author: "Ibrahim Umar",
+  date: "December 17, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-17 at 06.30.01 copy.jpg",
+  imageCaption: "The scene of the fatal road accident at Asitey in the Lower Manya Krobo Municipality of the Eastern Region.",
+  excerpt: "Twenty people, reportedly livestock traders, have been confirmed dead following a devastating truck accident at Asitey in the Eastern Region. Thirteen others sustained injuries, with three said to be in critical condition.",
+  tags: ["Asitey Accident", "Lower Manya Krobo", "Eastern Region", "Road Accident", "Road Safety", "Ghana News", "Fatal Crash"],
+  body: [
+    "<b>Twenty people, reportedly livestock traders, have been confirmed dead following a tragic road accident at Asitey in the Lower Manya Krobo Municipality of the Eastern Region.</b>",
+    "The accident occurred on Wednesday night, December 16, 2026, when a truck transporting passengers and livestock reportedly plunged into a deep valley on the outskirts of the Asitey township.",
+    "According to reports, the truck was carrying 36 people, many of whom were travelling from the Akateng cattle market in Ashaiman in the Greater Accra Region.",
+    "The vehicle, identified as a Rhino truck with registration number GW 9414-22, reportedly suffered brake failure while descending the Asitey Mountain, causing the driver to lose control before the truck veered off the road and plunged into a ditch.",
+    "The Municipal Chief Executive for Lower Manya Krobo, John Atteh Matey, confirmed that the accident occurred at approximately 8:00 p.m. on Wednesday.",
+    "Thirteen other passengers sustained injuries and are receiving medical treatment, with three reportedly in critical condition.",
+    "The victims were reportedly involved in livestock trading activities, and the truck was also carrying a number of cattle and other animals at the time of the accident.",
+    "The crash has raised fresh concerns about road safety, particularly along the Asitey Mountain stretch, which features steep descents and challenging road conditions.",
+    "The incident has also drawn attention to the dangers associated with transporting large numbers of passengers alongside livestock, especially when vehicles are travelling through difficult road sections.",
+    "As authorities work to establish the full circumstances surrounding the tragedy, the incident serves as a painful reminder of the importance of vehicle maintenance, proper passenger transportation and strict adherence to road safety regulations.",
+    "The tragic loss of 20 lives has left families and communities mourning, while attention remains focused on the recovery of the injured victims and efforts to prevent similar accidents on Ghana's roads."
+  ]
+},
+  {
   slug: "un-rights-chief-volker-turk-urges-mahama-not-to-sign-anti-lgbtq-bill",
   title: "UN Rights Chief Volker Türk Urges Mahama Not To Sign Anti-LGBTQ+ Bill",
   category: "Politics",

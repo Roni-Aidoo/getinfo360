@@ -98,6 +98,18 @@ const NEWSLETTER = {
   articleLimit: 2,
 };
 
+// Cache busting. Every run of this script bumps a counter and stamps the
+// current date/time, producing a version like "v3-20261217-074012".
+// That version is appended as ?v=... to every local asset URL
+// (CSS, JS, images, fonts) in the generated pages.
+const CACHE_BUST = {
+  enabled: true,
+  versionFile: '.build-version.json', // stores the run counter — commit this file
+  param: 'v',
+  // Only these file types get the ?v= tag (never .html links)
+  extensions: ['.css', '.js', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp', '.ico', '.woff', '.woff2'],
+};
+
 // ============================================================
 // Helpers
 // ============================================================
@@ -277,6 +289,94 @@ function rewriteRelativePaths($, prefix) {
       $el.html(newCss);
     }
   });
+}
+
+// ============================================================
+// Cache busting
+// ------------------------------------------------------------
+// Each run bumps a counter stored in .build-version.json and adds
+// the current date/time, e.g. "v3-20261217-074012". The version is
+// appended as ?v=... to local asset URLs in every generated page.
+// ============================================================
+
+const pad = (n) => String(n).padStart(2, '0');
+
+/** Bumps the counter on every run and returns e.g. "v3-20261217-074012". */
+function nextBuildVersion() {
+  const file = path.resolve(process.cwd(), CACHE_BUST.versionFile);
+  let n = 0;
+  try {
+    n = JSON.parse(fs.readFileSync(file, 'utf8')).build || 0;
+  } catch (_) {
+    /* first run — starts at 1 */
+  }
+  n += 1;
+
+  const d = new Date();
+  const stamp =
+    `${d.getFullYear()}${pad(d.getMonth() + 1)}${pad(d.getDate())}-` +
+    `${pad(d.getHours())}${pad(d.getMinutes())}${pad(d.getSeconds())}`;
+  const version = `v${n}-${stamp}`;
+
+  fs.writeFileSync(
+    file,
+    JSON.stringify({ build: n, version, builtAt: d.toISOString() }, null, 2),
+    'utf8'
+  );
+  return version;
+}
+
+const BUILD_VERSION = CACHE_BUST.enabled ? nextBuildVersion() : null;
+if (BUILD_VERSION) console.log(`🔖 Build version: ${BUILD_VERSION}`);
+
+/** Adds/replaces ?v=... on a local asset URL. Leaves external URLs, anchors, and non-assets alone. */
+function bustUrl(url) {
+  if (!BUILD_VERSION || !url) return url;
+  if (/^([a-z][a-z0-9+.-]*:)?\/\//i.test(url) || /^(#|mailto:|javascript:|data:)/i.test(url)) return url;
+
+  const hashIdx = url.indexOf('#');
+  const hash = hashIdx >= 0 ? url.slice(hashIdx) : '';
+  const rest = hashIdx >= 0 ? url.slice(0, hashIdx) : url;
+  const qIdx = rest.indexOf('?');
+  const pathPart = qIdx >= 0 ? rest.slice(0, qIdx) : rest;
+  const query = qIdx >= 0 ? rest.slice(qIdx + 1) : '';
+
+  if (!CACHE_BUST.extensions.includes(path.extname(pathPart).toLowerCase())) return url;
+
+  // Drop any old ?v= so versions never stack up
+  const params = query.split('&').filter((p) => p && !p.startsWith(`${CACHE_BUST.param}=`));
+  params.push(`${CACHE_BUST.param}=${encodeURIComponent(BUILD_VERSION)}`);
+  return `${pathPart}?${params.join('&')}${hash}`;
+}
+
+function bustCssUrls(css) {
+  return css.replace(/url\((['"]?)([^'")]+)\1\)/g, (m, q, u) => `url(${q}${bustUrl(u)}${q})`);
+}
+
+/** Applies the build version to all asset references in a loaded template. */
+function applyCacheBusting($) {
+  if (!BUILD_VERSION) return;
+
+  $('script[src], img[src], source[src], video[src], audio[src]').each((_, el) => {
+    $(el).attr('src', bustUrl($(el).attr('src')));
+  });
+
+  $('link[href]').each((_, el) => {
+    $(el).attr('href', bustUrl($(el).attr('href')));
+  });
+
+  $('[style]').each((_, el) => {
+    const style = $(el).attr('style');
+    if (style && style.includes('url(')) $(el).attr('style', bustCssUrls(style));
+  });
+
+  $('style').each((_, el) => {
+    const css = $(el).html();
+    if (css && css.includes('url(')) $(el).html(bustCssUrls(css));
+  });
+
+  // Handy for debugging: view-source shows which build produced the page
+  $('head').append(`<meta name="build-version" content="${escapeXml(BUILD_VERSION)}">`);
 }
 
 // ============================================================
@@ -655,6 +755,7 @@ function buildPageSet(cfg) {
 
     const $ = cheerio.load(templateHtml, { decodeEntities: false });
     rewriteRelativePaths($, relPrefix);
+    applyCacheBusting($); // must run after rewriteRelativePaths so "../" is already in place
     applyMeta($, item, cfg);
 
     const outPath = path.join(outDir, `${item.slug}.html`);
