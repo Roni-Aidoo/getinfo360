@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/fatal-rhino-truck-accident-reported-on-asitey-mountain.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>Fatal Rhino Truck Accident Reported On Asitey Mountain</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/lighthouse-chapel-seeks-to-jail-manasseh-azure-awuni-third-time.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>Lighthouse Chapel Seeks To Jail Manasseh Azure Awuni For Third Time</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/percival-akpaloo-charged-18-offences-ghc3-16m-cocobod-funds.html</loc>
     <news:news>
       <news:publication>

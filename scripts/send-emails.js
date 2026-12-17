@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/kofi aka.webp" alt="Percival Kofi Akpaloo Charged With 18 Offences Over GH¢3.16m COCOBOD Funds" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/Assitey accident-800x400.webp" alt="Fatal Rhino Truck Accident Reported On Asitey Mountain" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Percival Kofi Akpaloo Charged With 18 Offences Over GH¢3.16m COCOBOD Funds</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Liberal Party of Ghana leader Percival Kofi Akpaloo has been charged with 18 criminal offences over the alleged diversion of GH¢3.16 million in COCOBOD funds.</p>
-        <a href="https://getinfoonline.com/news/percival-akpaloo-charged-18-offences-ghc3-16m-cocobod-funds.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Fatal Rhino Truck Accident Reported On Asitey Mountain</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Reports of a serious truck accident on Asitey Mountain in the Eastern Region have raised concern, with claims of multiple deaths and injuries awaiting official…</p>
+        <a href="https://getinfoonline.com/news/fatal-rhino-truck-accident-reported-on-asitey-mountain.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/slt.webp" alt="SLTF Disburses GH¢36.89m To Nearly 14,000 Students For 2026/2027 Academic Year" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/med17lh-lhfeat-journalist-manasseh-azure-awuni-speaking-at-a-1200x675.webp" alt="Lighthouse Chapel Seeks To Jail Manasseh Azure Awuni For Third Time" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">SLTF Disburses GH¢36.89m To Nearly 14,000 Students For 2026/2027 Academic Year</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Students Loan Trust Fund has processed GH¢36.89 million in financial support for 13,924 verified students under its various interventions for the 2026/2027…</p>
-        <a href="https://getinfoonline.com/news/sltf-disburses-ghc36-89m-to-nearly-14000-students-2026-2027-academic-year.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Lighthouse Chapel Seeks To Jail Manasseh Azure Awuni For Third Time</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Lighthouse Chapel International has filed a third contempt application seeking to have investigative journalist Manasseh Azure Awuni jailed over comments he ma…</p>
+        <a href="https://getinfoonline.com/news/lighthouse-chapel-seeks-to-jail-manasseh-azure-awuni-third-time.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

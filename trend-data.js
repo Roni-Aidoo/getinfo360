@@ -9,6 +9,47 @@
 
 const TRENDING = [
   {
+  slug: "fatal-rhino-truck-accident-reported-on-asitey-mountain",
+  title: "Fatal Rhino Truck Accident Reported On Asitey Mountain",
+  category: "News",
+  author: "Info Desk",
+  date: "December 17, 2026",
+  readTime: "2 min read",
+  image: "/Assets/Assitey accident-800x400.webp",
+  imageCaption: "Asitey Mountain along the Lower Manya Krobo road in the Eastern Region.",
+  excerpt: "Reports of a serious truck accident on Asitey Mountain in the Eastern Region have raised concern, with claims of multiple deaths and injuries awaiting official confirmation.",
+  tags: ["Asitey Mountain", "Lower Manya Krobo", "Road Accident", "Eastern Region", "Road Safety", "Ghana"],
+  body: [
+    "<b>Reports of a serious road accident involving a Rhino truck on Asitey Mountain in the Lower Manya Krobo Municipality of the Eastern Region have emerged, with claims of multiple fatalities and injuries.</b>",
+    "According to the circulating reports, the truck reportedly experienced brake failure while travelling along the mountain stretch, resulting in a crash.",
+    "The reports claim that 20 people lost their lives, while 13 others sustained injuries. However, these casualty figures and the circumstances surrounding the incident have not yet been independently confirmed by the relevant authorities.",
+    "Asitey Mountain is a stretch of road that has previously recorded serious accidents, raising concerns about road safety and the risks associated with travelling along the route.",
+    "Further details, including the identities of victims, the condition of the injured and the official cause of the reported accident, are yet to be confirmed."
+  ]
+},
+  {
+  slug: "lighthouse-chapel-seeks-to-jail-manasseh-azure-awuni-third-time",
+  title: "Lighthouse Chapel Seeks To Jail Manasseh Azure Awuni For Third Time",
+  category: "News",
+  author: "Info Desk",
+  date: "December 17, 2026",
+  readTime: "2 min read",
+  image: "/Assets/med17lh-lhfeat-journalist-manasseh-azure-awuni-speaking-at-a-1200x675.webp",
+  imageCaption: "Investigative journalist Manasseh Azure Awuni.",
+  excerpt: "Lighthouse Chapel International has filed a third contempt application seeking to have investigative journalist Manasseh Azure Awuni jailed over comments he made in an interview with Belgian broadcaster VRT.",
+  tags: ["Manasseh Azure Awuni", "Lighthouse Chapel International", "The Fourth Estate", "Darkness in a Lighthouse", "Press Freedom", "Contempt of Court"],
+  body: [
+    "<b>Lighthouse Chapel International has asked the High Court in Accra for the third time to commit investigative journalist Manasseh Azure Awuni to prison for contempt of court, following comments he made in an interview with a Belgian broadcaster.</b>",
+    "Awuni disclosed the development in a Facebook post, saying he was scheduled to appear before the court on Thursday, December 17, 2026. He described the latest application as the seventh legal case he has had to defend in connection with The Fourth Estate's 2021 investigative series, 'Darkness in a Lighthouse'.",
+    "According to the journalist, the church's latest application relates to an interview he granted Belgian public broadcaster VRT. He said Lighthouse Chapel International accused him of repeating factual allegations originally made by one of six former pastors and bishops who resigned from the church and subsequently sued it in 2021.",
+    "The investigation, published by The Fourth Estate in April 2021, featured allegations by former ministers concerning unpaid Social Security and National Insurance Trust (SSNIT) contributions, as well as accounts of their experiences within the church.",
+    "Awuni said the seven legal cases comprise four defamation suits, including one filed in the United Kingdom, and three separate contempt applications.",
+    "The latest application adds to the prolonged legal dispute between the church and the journalist over the publication and subsequent discussions surrounding the investigative series.",
+    "Lighthouse Chapel International had not publicly commented on the latest application as of Thursday morning, according to 3News.",
+    "The court is expected to consider the application in determining whether the journalist's interview amounts to contempt. The filing of the application does not mean that Awuni has been found guilty of contempt."
+  ]
+},
+  {
   slug: "percival-akpaloo-charged-18-offences-ghc3-16m-cocobod-funds",
   title: "Percival Kofi Akpaloo Charged With 18 Offences Over GH¢3.16m COCOBOD Funds",
   category: "Politics",
