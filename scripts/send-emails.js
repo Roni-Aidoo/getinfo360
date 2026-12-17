@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/Assitey accident-800x400.webp" alt="Fatal Rhino Truck Accident Reported On Asitey Mountain" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/nwbo.jfif" alt="Nigeria Hit By Nationwide Blackout After National Grid Collapse" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Fatal Rhino Truck Accident Reported On Asitey Mountain</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Reports of a serious truck accident on Asitey Mountain in the Eastern Region have raised concern, with claims of multiple deaths and injuries awaiting official…</p>
-        <a href="https://getinfoonline.com/news/fatal-rhino-truck-accident-reported-on-asitey-mountain.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Nigeria Hit By Nationwide Blackout After National Grid Collapse</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Nigeria experienced a nationwide power outage after its national electricity grid suffered a major collapse, with electricity generation falling to almost zero…</p>
+        <a href="https://getinfoonline.com/news/nigeria-hit-by-nationwide-blackout-after-national-grid-collapse.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/med17lh-lhfeat-journalist-manasseh-azure-awuni-speaking-at-a-1200x675.webp" alt="Lighthouse Chapel Seeks To Jail Manasseh Azure Awuni For Third Time" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-17 at 02.59.31.jpeg" alt="Only Nine Aesthetic Facilities Fully Licensed To Operate In Ghana – HeFRA" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Lighthouse Chapel Seeks To Jail Manasseh Azure Awuni For Third Time</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Lighthouse Chapel International has filed a third contempt application seeking to have investigative journalist Manasseh Azure Awuni jailed over comments he ma…</p>
-        <a href="https://getinfoonline.com/news/lighthouse-chapel-seeks-to-jail-manasseh-azure-awuni-third-time.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Only Nine Aesthetic Facilities Fully Licensed To Operate In Ghana – HeFRA</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">HeFRA has disclosed that only nine aesthetic facilities in Ghana are fully licensed to operate, raising concerns over the growing number of unregulated aesthet…</p>
+        <a href="https://getinfoonline.com/news/only-nine-aesthetic-facilities-fully-licensed-to-operate-in-ghana-hefra.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

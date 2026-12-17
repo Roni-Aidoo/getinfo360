@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/nigeria-hit-by-nationwide-blackout-after-national-grid-collapse.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>Nigeria Hit By Nationwide Blackout After National Grid Collapse</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/only-nine-aesthetic-facilities-fully-licensed-to-operate-in-ghana-hefra.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>Only Nine Aesthetic Facilities Fully Licensed To Operate In Ghana – HeFRA</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/fatal-rhino-truck-accident-reported-on-asitey-mountain.html</loc>
     <news:news>
       <news:publication>

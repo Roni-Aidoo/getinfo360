@@ -9,6 +9,53 @@
 
 const TRENDING = [
   {
+  slug: "nigeria-hit-by-nationwide-blackout-after-national-grid-collapse",
+  title: "Nigeria Hit By Nationwide Blackout After National Grid Collapse",
+  category: "International News",
+  author: "Info Desk",
+  date: "December 17, 2026",
+  readTime: "2 min read",
+  image: "/Assets/nwbo.jfif",
+  imageCaption: "Nigeria's national electricity transmission grid.",
+  excerpt: "Nigeria experienced a nationwide power outage after its national electricity grid suffered a major collapse, with electricity generation falling to almost zero following a system disturbance.",
+  tags: ["Nigeria", "National Grid Collapse", "Blackout", "Electricity", "NISO", "Power Supply", "West Africa"],
+  body: [
+    "<b>Nigeria was plunged into a nationwide blackout after its national electricity grid suffered a major collapse on Wednesday, December 16, 2026, leaving electricity generation across the country's 21 grid-connected power stations at zero.</b>",
+    "The Nigerian Independent System Operator (NISO) confirmed that the incident followed a major system disturbance recorded at 1:05 p.m. on Wednesday.",
+    "According to the operator, preliminary investigations showed that the Ughelli-Benin and Ughelli-Sapele 330-kilovolt transmission lines tripped, resulting in the loss of 408.9 megawatts (MW) of generation from the Delta Power Complex.",
+    "The disturbance also affected the Okpai-Onitsha transmission lines, resulting in a further loss of 429MW from the Okpai Power Complex. The combined loss of more than 838MW triggered further reactions across generating units and transmission lines, leading to the major outage.",
+    "Data from NISO's grid monitoring portal showed that electricity generation had reached 4,087.05MW at 8 a.m. before declining sharply. By 2 p.m., all 21 grid-connected generating stations had recorded zero output.",
+    "The blackout affected electricity distribution across the country, prompting distribution companies to notify customers of the loss of supply while technical teams worked towards restoration.",
+    "NISO said restoration efforts commenced immediately through the activation of its system response measures, dispatch procedures and monitoring systems at the National Control Centre in Osogbo, Osun State.",
+    "The operator added that investigations were ongoing to establish the circumstances surrounding the disturbance and identify measures to prevent similar incidents in the future.",
+    "The latest collapse has renewed concerns about the reliability of Nigeria's electricity infrastructure, particularly as households and businesses prepare for increased power demand during the Christmas and New Year festivities.",
+    "NISO assured Nigerians of its commitment to improving grid stability and maintaining reliable electricity supply, although it did not provide a definite timeline for the complete restoration of power."
+  ]
+},
+  {
+  slug: "only-nine-aesthetic-facilities-fully-licensed-to-operate-in-ghana-hefra",
+  title: "Only Nine Aesthetic Facilities Fully Licensed To Operate In Ghana – HeFRA",
+  category: "Health",
+  author: "Info Desk",
+  date: "December 17, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-17 at 02.59.31.jpeg",
+  imageCaption: "Dr Winfred Korletey Baah, Registrar of the Health Facilities Regulatory Agency.",
+  excerpt: "HeFRA has disclosed that only nine aesthetic facilities in Ghana are fully licensed to operate, raising concerns over the growing number of unregulated aesthetic centres across the country.",
+  tags: ["HeFRA", "Winfred Baah", "Aesthetic Facilities", "Health Regulation", "Patient Safety", "Ghana Health Sector"],
+  body: [
+    "<b>Only nine aesthetic facilities in Ghana are fully licensed to operate, according to the Chief Executive Officer of the Health Facilities Regulatory Agency (HeFRA), Dr Winfred Korletey Baah, who has expressed concern over the growing number of unregulated facilities offering aesthetic procedures.</b>",
+    "Dr Baah said the figure was worrying, particularly as aesthetic centres continue to increase across the country, with significant growth in major cities such as Accra and Kumasi.",
+    "He explained that several facilities are operating without the necessary regulatory approvals, while others reportedly lack qualified personnel to perform the procedures they offer.",
+    "Aesthetic facilities provide services aimed at improving or altering a person's physical appearance. Depending on the procedure involved, these services may include cosmetic treatments and surgical interventions, some of which carry medical risks when performed by unqualified individuals or in facilities that do not meet required standards.",
+    "The disclosure comes amid renewed concerns about the regulation of aesthetic procedures following an incident at Aphrodite Aesthetic Clinic in Accra, where HeFRA officials stopped a liposuction procedure that was being livestreamed on TikTok. The Agency subsequently shut down the facility after discovering that it did not have the required licence and that the individual performing the procedure was not authorised to do so.",
+    "HeFRA said the patient involved in the incident was referred to the Plastic Surgery Unit of the Korle Bu Teaching Hospital for further medical care.",
+    "The Agency has warned that operating a health facility without a valid licence violates the Health Institutions and Facilities Act, 2011 (Act 829), and may attract regulatory sanctions, including closure, fines and imprisonment.",
+    "Dr Baah's disclosure highlights the need for stronger regulatory oversight of aesthetic services and for prospective clients to verify the licensing status of facilities before undergoing cosmetic procedures.",
+    "Members of the public are encouraged to prioritise their safety by seeking treatment only from properly licensed facilities and appropriately qualified healthcare professionals."
+  ]
+},
+  {
   slug: "fatal-rhino-truck-accident-reported-on-asitey-mountain",
   title: "Fatal Rhino Truck Accident Reported On Asitey Mountain",
   category: "News",
