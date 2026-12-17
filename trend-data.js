@@ -9,6 +9,28 @@
 
 const TRENDING = [
   {
+  slug: "meet-staff-sergeant-charles-ix-white-ram-ghana-army-2-infantry-battalion",
+  title: "Meet Staff Sergeant Charles IX: The White Ram In Ghana Army's 2 Infantry Battalion",
+  category: "News",
+  author: "Info Desk",
+  date: "December 17, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-17 at 04.29.38.jpeg",
+  imageCaption: "Staff Sergeant Charles IX, the white ram mascot of the Ghana Army's 2 Infantry Battalion.",
+  excerpt: "The Ghana Army's 2 Infantry Battalion has a unique tradition centred on a spotless white ram named Staff Sergeant Charles IX, whose role represents the unit's heritage, identity and ceremonial spirit.",
+  tags: ["Ghana Army", "Staff Sergeant Charles IX", "2 Infantry Battalion", "Military Tradition", "Myohaung Barracks", "Ghana Armed Forces"],
+  body: [
+    "<b>Meet Staff Sergeant Charles IX, a spotless white ram who holds a special place in the traditions of the Ghana Army's 2 Infantry Battalion (2 Bn), serving as the unit's official mascot and symbol of its heritage and identity.</b>",
+    "The unusual military mascot was named after Sir Charles Noble Arden-Clarke, the last Governor of the Gold Coast, who donated the original ram to the Battalion. The tradition of naming successive mascots after Charles has continued over the years.",
+    "According to the Ghana Army, the current mascot is officially identified as 562016 Staff Sergeant Charles IX. Beyond its unusual military title, the ram represents the spirit and heritage of the Battalion and serves as a symbol of pride and unity among its personnel.",
+    "One of its important ceremonial responsibilities is leading the Battalion's Corps of Drums during parades, making it a recognisable part of the unit's military activities.",
+    "The Battalion also maintains a special tradition of honouring its departed mascots through an annual wreath-laying ceremony at the Mascot Cemetery at Myohaung Barracks.",
+    "On Wednesday, December 16, 2026, the 2 Infantry Battalion held its 64th Mascot Wreath-Laying Ceremony to remember and honour the mascots that had served the unit before the current one.",
+    "During the ceremony, wreaths were laid on behalf of officers and soldiers, defence civilian staff, and the Battalion's families. The event reflected the importance the unit attaches to preserving its traditions and remembering its former mascots.",
+    "The tradition offers a distinctive example of how military institutions preserve their history and identity through symbols and ceremonial practices. For the 2 Infantry Battalion, Staff Sergeant Charles IX is more than an animal mascot; it is a representation of the unit's longstanding heritage."
+  ]
+},
+  {
   slug: "nigeria-hit-by-nationwide-blackout-after-national-grid-collapse",
   title: "Nigeria Hit By Nationwide Blackout After National Grid Collapse",
   category: "International News",
