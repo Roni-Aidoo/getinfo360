@@ -9,6 +9,28 @@
 
 const TRENDING = [
   {
+  slug: "shs-graduate-lynched-over-alleged-robbery-activities-at-asaago",
+  title: "SHS Graduate Lynched Over Alleged Robbery Activities at Asaago in Ashanti Region",
+  category: "News",
+  author: "Ibrahim Umar",
+  date: "December 17, 2026",
+  readTime: "2 min read",
+  image: "/Assets/shsgrad.jfif",
+  imageCaption: "Credit: Web",
+  excerpt: "A Senior High School graduate identified only as Daniel has reportedly been lynched at Asaago in the Atwima Kwanwoma Municipality over alleged involvement in robbery activities in the community.",
+  tags: ["Asaago", "Atwima Kwanwoma", "Ashanti Region", "Mob Justice", "Lynching", "Ghana News"],
+  body: [
+    "<b>A Senior High School graduate identified only as Daniel has reportedly been lynched by some residents of Asaago in the Atwima Kwanwoma Municipality of the Ashanti Region over alleged involvement in robbery activities in the community.</b>",
+    "According to reports, the deceased was suspected of being involved in robbery-related activities in the area, leading to an attack by some residents.",
+    "Daniel was reportedly found tied naked to a pole, with blood oozing from different parts of his body, suggesting that he had suffered severe physical injuries during the incident.",
+    "The circumstances leading to the attack, including what exactly happened before his death and the identities of those involved, remain unclear.",
+    "The incident has once again drawn attention to the dangers of mob justice, where individuals accused of criminal activities are subjected to violence without being given the opportunity to face a lawful investigation and trial.",
+    "While communities have legitimate concerns about robbery and public safety, suspicions and allegations should be reported to the police rather than used as justification for violence.",
+    "The Ghana Police Service is expected to investigate the circumstances surrounding the incident and establish the facts, including whether anyone will be held accountable for the death.",
+    "Daniel's death highlights the importance of protecting human life and allowing the appropriate security agencies and judicial institutions to handle allegations of criminal conduct. No one should be attacked or killed based solely on suspicion."
+  ]
+},
+  {
   slug: "meet-staff-sergeant-charles-ix-white-ram-ghana-army-2-infantry-battalion",
   title: "Meet Staff Sergeant Charles IX: The White Ram In Ghana Army's 2 Infantry Battalion",
   category: "News",
