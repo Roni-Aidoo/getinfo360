@@ -2,6 +2,61 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/un-rights-chief-volker-turk-urges-mahama-not-to-sign-anti-lgbtq-bill.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>UN Rights Chief Volker Türk Urges Mahama Not To Sign Anti-LGBTQ+ Bill</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/mahama-tells-appointees-and-envoys-to-align-with-au-agenda-ahead-of-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>Prez Mahama Tells Appointees and Envoys to Align With AU Agenda Ahead of 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/naimos-raids-six-illegal-mining-sites-arrests-five-foreign-nationals.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>NAIMOS Raids Six Illegal Mining Sites, Arrests 10 Suspects Including Five Foreign Nationals</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/highlife-musician-adomako-nyamekye-honours-otumfuo-with-new-tribute-song.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>Highlife Musician Adomako Nyamekye Honours Otumfuo With New Tribute Song</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/eu-fines-tiktok-1-91-billion-euros-over-addictive-features.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>EU Fines TikTok €1.91 Billion and Orders Platform to Stop Addictive Features</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/shs-graduate-lynched-over-alleged-robbery-activities-at-asaago.html</loc>
     <news:news>
       <news:publication>
