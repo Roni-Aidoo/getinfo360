@@ -46,7 +46,27 @@ const QUOTES = [
    - alt:      accessibility text (falls back to title if omitted)
 */
 const ARTS = [
-  
+
+  {
+  slug: "ac-pen-arts-joins-getinfo-onlines-arts-speak",
+  title: "AC Pen Arts Joins GetInfo Online's Arts Speak ",
+  category: "Feature",
+  author: "Info Desk",
+  date: "December 17, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-14 at 01.39.24.jpeg",
+  excerpt: "Akowuah Caleb is a young artist whose passion for drawing is driven by his desire to transform ordinary images into lifelike works of art.",
+  body: [
+    "<b>Akowuah Caleb Asante is an emerging Ghanaian artist whose passion for drawing is inspired by the ability to go beyond reality and transform ordinary images into artworks that appear almost lifelike.</b>",
+    "His educational journey began at Essaso R/C Junior High School, where he completed his basic education. He later proceeded to Kumasi High School, where he completed his Senior High School education.",
+    "For Caleb, drawing is more than simply putting pencil to paper. It is an opportunity to recreate what he sees and give ordinary images a sense of life through artistic expression.",
+    "Explaining what motivates his creativity, he says: 'What inspires me to draw is the ability to go beyond reality—to transform an ordinary image into something that feels almost lifelike.'",
+    "His interest in the visual arts has also given him opportunities to participate in artistic competitions and exhibitions. In 2026, he competed in the BIC Art Master competition, an experience that allowed him to showcase his artistic abilities.",
+    "He also participated in a district inter-school exhibition, where his school's team emerged as the overall winner, securing first place among the participating schools.",
+    "Caleb's experiences reflect his growing interest in art and the opportunities that school competitions and exhibitions provide for young creative talents to demonstrate their abilities.",
+    "As he continues to develop his artistic skills, his passion for transforming ordinary images into lifelike creations remains a central part of his creative journey."
+  ]
+},
   {
     slug: "deputy-ag-oral-investigation",
     title: "Deputy AG on ORAL Investigation",
@@ -55,7 +75,10 @@ const ARTS = [
     image: "/Assets/Art4.jpg",
     date:"August",
     readTime: "1 min read",
-    excerpt: "Deputy AG on ORAL Investigation"
+    excerpt: "Deputy AG on ORAL Investigation",
+     body: [
+    
+  ]
 
   },
   {
@@ -66,7 +89,10 @@ const ARTS = [
     image: "/Assets/art2.jpg",
     date:"August",
     readTime: "1 min read",
-    excerpt: "President pleads for Ken Ofori-Atta to come back"
+    excerpt: "President pleads for Ken Ofori-Atta to come back",
+     body: [
+    
+  ]
   },
   {
     slug: "abutrica-arrest-comic",
@@ -76,7 +102,10 @@ const ARTS = [
     image: "/Assets/ABUI1.jpg",
     date:"August",
     readTime: "1 min read",
-    excerpt: "Abutrica arrest comic"
+    excerpt: "Abutrica arrest comic",
+     body: [
+    
+  ]
   }
 ];
 

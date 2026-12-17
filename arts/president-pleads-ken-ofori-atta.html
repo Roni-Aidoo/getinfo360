@@ -688,9 +688,19 @@ function escapeHTML(str){
   return div.innerHTML;
 }
 
-/* body items can be plain paragraphs, "## Heading" -> <h2>, "> Quote" -> <blockquote>.
-   Inline <strong> etc. tags in the source data are trusted (author-authored), not user input. */
 
+
+function renderBody(bodyArray){
+  return bodyArray.map(item=>{
+    if(item.startsWith('## ')){
+      return `<h3>${item.slice(3)}</h3>`;
+    }
+    if(item.startsWith('> ')){
+      return `<blockquote>${item.slice(2)}</blockquote>`;
+    }
+    return `<p>${item}</p>`;
+  }).join('');
+}
 
 function renderArticle(){
  function getSlugFromURL() {
@@ -725,6 +735,7 @@ const slug = getSlugFromURL();
   document.getElementById('art-readtime').textContent = article.readTime;
   document.getElementById('art-image').src = article.image;
   document.getElementById('art-image').alt = article.title;
+  document.getElementById('art-body').innerHTML = renderBody(article.body);
   
   
   
