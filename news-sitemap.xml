@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/asiama-urges-public-to-feel-signature-on-new-cedi-notes-to-detect-counterfeits.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
+      <news:title>Asiama Urges Public To Feel Signature On New Cedi Notes To Detect Counterfeits</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/electricity-workers-stage-nationwide-protest-against-private-sector-participation.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
+      <news:title>Electricity Workers Stage Nationwide Protest Against Private Sector Participation</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/four-arrested-over-alleged-planned-robbery-at-adansi-mining-site.html</loc>
     <news:news>
       <news:publication>

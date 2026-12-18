@@ -9,6 +9,72 @@
 
 const TRENDING = [
   {
+  slug: "asiama-urges-public-to-feel-signature-on-new-cedi-notes-to-detect-counterfeits",
+  title: "Asiama Urges Public To Feel Signature On New Cedi Notes To Detect Counterfeits",
+  category: "Business",
+  author: "Info Desk",
+  date: "December 18, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-18 at 03.22.44 copy.jpg",
+  imageCaption: "Bank of Ghana Governor Dr Johnson Pandit Asiama explains the security features of the new Heritage Series banknotes.",
+  excerpt: "Bank of Ghana Governor Dr Johnson Asiama has urged Ghanaians to feel the rough texture around his signature on the new cedi notes as one way of identifying genuine banknotes.",
+  tags: [
+    "Johnson Asiama",
+    "Bank of Ghana",
+    "New Cedi Notes",
+    "Heritage Series",
+    "Counterfeit Currency",
+    "Ghana Cedi",
+    "Banknote Security"
+  ],
+  body: [
+    "<b>Bank of Ghana Governor Dr Johnson Pandit Asiama has urged Ghanaians to check the rough texture around his signature on the new cedi banknotes as part of efforts to identify counterfeit currency.</b>",
+    "Speaking before Parliament's Economy Committee, Dr Asiama explained that genuine banknotes have specially designed raised-print areas that can be detected by touch, particularly around the Governor's signature.",
+    "“Just run your two fingers on the notes. There are certain areas where you feel some roughness. For example, where you see my signature, when you put your two fingers around there, it's like sand,” he said.",
+    "He explained that the tactile feature is among the security measures incorporated into the new Heritage Series banknotes to make them easier to authenticate. It also helps persons with visual impairments identify genuine currency through touch.",
+    "The Governor further encouraged the public to tilt the notes to observe security features that move or change appearance depending on the angle. These features provide another way of distinguishing genuine banknotes from possible counterfeits.",
+    "The Bank of Ghana has promoted a simple verification approach involving three checks: look, feel and tilt. Members of the public are encouraged to examine the notes against the light, feel the raised printing and observe the movement of security features when tilted.",
+    "The new Heritage Series banknotes were introduced into circulation on December 1, 2026, and are designed with enhanced security features to make counterfeiting more difficult.",
+    "The Bank of Ghana has also emphasised that the new notes are not a redenomination of the cedi. They retain their existing face values and will circulate alongside the previous series, which remains legal tender.",
+    "The public is encouraged to familiarise itself with the security features of the new currency and seek assistance from banks or the Bank of Ghana when uncertain about a banknote's authenticity."
+  ]
+}
+  ,
+  {
+  slug: "electricity-workers-stage-nationwide-protest-against-private-sector-participation",
+  title: "Electricity Workers Stage Nationwide Protest Against Private Sector Participation",
+  category: "Business",
+  author: "Info Desk",
+  date: "December 18, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-18 at 03.17.22.jpeg",
+  imageCaption: "Electricity-sector workers demonstrate against the proposed Private Sector Participation arrangement.",
+  excerpt: "Workers of ECG, VRA and NEDCo have staged demonstrations in Accra, Kumasi and other parts of Ghana to oppose proposed private sector participation in electricity distribution.",
+  tags: [
+    "ECG",
+    "VRA",
+    "NEDCo",
+    "PUWU",
+    "Private Sector Participation",
+    "Electricity Workers",
+    "Ghana Demonstration",
+    "Energy Sector"
+  ],
+  body: [
+    "<b>Workers of the Electricity Company of Ghana (ECG), the Volta River Authority (VRA) and the Northern Electricity Distribution Company (NEDCo) have embarked on demonstrations across parts of the country to protest the government's proposed Private Sector Participation (PSP) arrangement in electricity distribution.</b>",
+    "The nationwide action, organised under the Public Utilities Workers' Union (PUWU), is taking place in Accra, Kumasi and other operational areas, with workers dressed in red and carrying placards to express their opposition to the proposed arrangement.",
+    "The workers argue that the proposed involvement of private operators could have serious implications for employment conditions, the future of the public utility companies and the management of electricity distribution in Ghana.",
+    "Their concerns include uncertainty over job security, the extent of responsibilities to be handed to private operators, transparency in the proposed framework and what they describe as inadequate consultation with affected workers.",
+    "Some VRA and NEDCo staff representatives have questioned whether the arrangement, which has been presented as a means of improving billing and revenue collection, could give private operators a broader role in the operations of the distribution company.",
+    "Roland Apo, Chairman of the Senior Staff Association's Akosombo branch, previously told the Ghana News Agency that workers were concerned about provisions affecting existing employees, including an arrangement under which they could initially remain in employment for two years.",
+    "The workers have also questioned the level of investment private operators would bring into the electricity distribution system and called on the government to engage stakeholders before proceeding.",
+    "The protest follows earlier opposition from utility workers, including planned demonstrations and workplace actions in September and December 2026.",
+    "The government has presented private sector participation as part of efforts to improve electricity distribution, strengthen revenue collection and reduce operational losses. However, workers are demanding greater clarity about how the proposed arrangement will be implemented and its potential impact on existing institutions and employees.",
+    "The demonstration is intended to draw the government's attention to the workers' concerns and press for reconsideration and further engagement. The dispute has renewed public discussion about the future management of Ghana's electricity distribution sector."
+  ]
+}
+  ,
+  {
   slug: "four-arrested-over-alleged-planned-robbery-at-adansi-mining-site",
   title: "Four Arrested Over Alleged Planned Robbery At Adansi Mining Site",
   category: "Crime",
