@@ -9,6 +9,36 @@
 
 const TRENDING = [
   {
+  slug: "baffoe-bonnie-to-leave-office-on-december-26-pwamang-next-in-line",
+  title: "Baffoe-Bonnie To Leave Office On December 26, Pwamang Next In Line",
+  category: "Politics",
+  author: "Info Desk",
+  date: "December 17, 2026",
+  readTime: "2 min read",
+  image: "/Assets/baffob.webp",
+  imageCaption: "Chief Justice Paul Kwadwo Baffoe-Bonnie",
+  excerpt: "Chief Justice Paul Kwadwo Baffoe-Bonnie is expected to leave office on December 26 after reaching the constitutional retirement age of 70, with Justice Gabriel Pwamang next in line to act if no successor has assumed office.",
+  tags: [
+    "Paul Baffoe-Bonnie",
+    "Gabriel Pwamang",
+    "Chief Justice",
+    "Supreme Court",
+    "Judiciary",
+    "Ghana Constitution",
+    "Article 144"
+  ],
+  body: [
+    "<b>Chief Justice Paul Kwadwo Baffoe-Bonnie is expected to leave office on December 26, 2026, when he attains the constitutional retirement age of 70 for Supreme Court justices, amid uncertainty over who will succeed him.</b>",
+    "As of December 17, no official successor had been publicly announced by the Presidency. The development has raised questions about who will perform the functions of the Chief Justice if a substantive replacement has not been appointed and assumed office by the time he retires.",
+    "Under Article 144(6) of Ghana's 1992 Constitution, where the office of the Chief Justice becomes vacant, the most senior Justice of the Supreme Court is required to perform the functions of the office until a successor is appointed and assumes those functions.",
+    "The Judicial Service's published list of Supreme Court justices places Justice Gabriel Scott Pwamang immediately after Chief Justice Baffoe-Bonnie in order of seniority. He is therefore next in line to act as Chief Justice should the office become vacant without a successor taking over.",
+    "Justice Pwamang has previously performed the role. In November 2026, he acted as Chief Justice while Baffoe-Bonnie was away, following a circular that cited his seniority on the Supreme Court bench.",
+    "However, acting as Chief Justice is different from being appointed to the substantive position. Article 144(1) provides that the President appoints the Chief Justice in consultation with the Council of State, subject to approval by Parliament.",
+    "Baffoe-Bonnie was appointed by President John Dramani Mahama and sworn into office on November 17, 2025. His departure will therefore bring another leadership transition at the head of Ghana's Judiciary.",
+    "Until an official appointment is completed, the constitutional provision on seniority provides the mechanism for ensuring continuity in the performance of the Chief Justice's duties."
+  ]
+},
+  {
   slug: "armed-men-break-into-asiedu-nketiahs-sons-home-at-trasacco-steal-sidearm",
   title: "Armed Men Break Into Asiedu Nketiah's Son's Home At Trasacco, Steal Sidearm",
   category: "Crime",
