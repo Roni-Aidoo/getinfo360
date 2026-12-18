@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-18 at 03.22.44 copy.jpg" alt="Asiama Urges Public To Feel Signature On New Cedi Notes To Detect Counterfeits" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-18 at 07.21.47.jpeg" alt="GWL To Shutdown Barekese Water Treatment Plant For Maintenance" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Asiama Urges Public To Feel Signature On New Cedi Notes To Detect Counterfeits</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Bank of Ghana Governor Dr Johnson Asiama has urged Ghanaians to feel the rough texture around his signature on the new cedi notes as one way of identifying gen…</p>
-        <a href="https://getinfoonline.com/news/asiama-urges-public-to-feel-signature-on-new-cedi-notes-to-detect-counterfeits.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">GWL To Shutdown Barekese Water Treatment Plant For Maintenance</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Ghana Water Limited will temporarily shut down the Barekese Water Treatment Plant on December 21 for a 12-hour maintenance exercise, potentially disrupting wat…</p>
+        <a href="https://getinfoonline.com/news/gwl-to-shutdown-barekese-water-treatment-plant-for-maintenance.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

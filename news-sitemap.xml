@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/gwl-to-shutdown-barekese-water-treatment-plant-for-maintenance.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
+      <news:title>GWL To Shutdown Barekese Water Treatment Plant For Maintenance</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/asiama-urges-public-to-feel-signature-on-new-cedi-notes-to-detect-counterfeits.html</loc>
     <news:news>
       <news:publication>

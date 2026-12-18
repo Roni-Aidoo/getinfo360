@@ -9,6 +9,35 @@
 
 const TRENDING = [
   {
+  slug: "gwl-to-shutdown-barekese-water-treatment-plant-for-maintenance",
+  title: "GWL To Shutdown Barekese Water Treatment Plant For Maintenance",
+  category: "News",
+  author: "Info Desk",
+  date: "December 18, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-18 at 07.21.47.jpeg",
+  imageCaption: "Barekese Water Treatment Plant in the Ashanti Region.",
+  excerpt: "Ghana Water Limited will temporarily shut down the Barekese Water Treatment Plant on December 21 for a 12-hour maintenance exercise, potentially disrupting water supply in Kumasi and nearby communities.",
+  tags: [
+    "Ghana Water Limited",
+    "Barekese Water Treatment Plant",
+    "Kumasi",
+    "Ashanti Region",
+    "Water Supply",
+    "Maintenance"
+  ],
+  body: [
+    "<b>Residents of Kumasi and adjoining communities are expected to experience temporary interruptions in water supply on Monday, December 21, 2026, as Ghana Water Limited (GWL) undertakes maintenance works at the Barekese Water Treatment Plant.</b>",
+    "According to a statement issued by the company on Friday, December 18, the planned shutdown will run from 6:00 a.m. to 6:00 p.m., during which water production at the facility is expected to be affected.",
+    "GWL explained that the maintenance exercise is necessary to safeguard water quality and ensure reliable supply throughout the Christmas and New Year festivities.",
+    "The company said it has put measures in place to complete the exercise within the scheduled 12 hours and restore normal production and distribution immediately after the work is completed.",
+    "Customers in communities supplied by the Barekese facility have been advised to store adequate quantities of water ahead of the shutdown to minimise the impact of the temporary disruption.",
+    "GWL has apologised for the inconvenience the exercise may cause and appealed to consumers for their understanding and cooperation.",
+    "The Barekese Water Treatment Plant is an important source of treated water for Kumasi and several surrounding communities in the Ashanti Region. Interruptions at the facility can therefore affect households, businesses and institutions that depend on its supply.",
+    "The company has assured consumers that the maintenance is intended to support dependable water delivery during the festive season."
+  ]
+},
+  {
   slug: "asiama-urges-public-to-feel-signature-on-new-cedi-notes-to-detect-counterfeits",
   title: "Asiama Urges Public To Feel Signature On New Cedi Notes To Detect Counterfeits",
   category: "Business",

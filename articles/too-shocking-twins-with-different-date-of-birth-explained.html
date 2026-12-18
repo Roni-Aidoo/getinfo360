@@ -1,8 +1,8 @@
 <!DOCTYPE html><html lang="en"><head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<link rel="Shortcut icon" type="x-icon" href="../Assets\g.png?v=v6-20261218-112623">
-<script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6699341794407199" crossorigin="anonymous"></script>
+<link rel="Shortcut icon" type="x-icon" href="../Assets\g.png?v=v8-20261218-153309">
+
 <title id="meta-title">Too Shocking: Twins with Different Date of Birth Explained | Getinfo Online</title>
 <meta name="description" id="meta-description" content="The idea of twins having different dates of birth may sound strange at first. After all, twins are babies who develop in the same pregnancy and are delivered during the same birth process. So, how ca…">
 <meta property="og:type" content="article">
@@ -22,7 +22,7 @@
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;family=Public+poppins:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 
 <meta name="theme-color" content="#0F3D2E">
-<link rel="icon" href="/favicon.ico?v=v6-20261218-112623">
+<link rel="icon" href="/favicon.ico?v=v8-20261218-153309">
 
 
 
@@ -423,15 +423,31 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
         font-size: 11px;
     }
 }
+.search-overlay.show{ opacity:1; visibility:visible; transform:translateY(0); }
+.search-top{ display:flex; align-items:center; gap:12px; }
+.search-top input{
+  flex:1; font:inherit; font-size:1.05rem; padding:12px 18px;
+  border:1px solid var(--line); border-radius:999px;
+  background:var(--surface); color:var(--ink); outline:none;
+}
+.search-top input:focus{ border-color:var(--brand); }
+.search-hint{ color:var(--ink-soft); font-size:0.85rem; margin:14px 4px 0; }
+.search-results{ flex:1; overflow-y:auto; margin-top:16px; }
+.search-result{ display:flex; gap:14px; padding:12px 4px; border-bottom:1px solid var(--line); }
+.search-result:hover h4{ color:var(--brand); }
+.search-result .trend-thumb{ width:72px; height:72px; }
+.search-result h4{ font-size:0.98rem; font-weight:600; line-height:1.35; }
+.search-result .sr-meta{ font-size:0.75rem; color:var(--ink-soft); margin-top:4px; font-family:var(--font-mono); }
+.search-empty{ color:var(--ink-soft); text-align:center; padding:40px 0; }
 </style>
-<meta name="build-version" content="v6-20261218-112623"></head>
+<meta name="build-version" content="v8-20261218-153309"></head>
 <body>
 
 <!-- ================= APP BAR ================= -->
 <header class="appbar" id="appbar">
   <div class="container appbar-inner">
     <a href="../index.html" class="brand-mark">
-       <img id="site-logo" src="../Assets/GETORI.png?v=v6-20261218-112623" alt="Getinfo Online">
+       <img id="site-logo" src="../Assets/GETORI.png?v=v8-20261218-153309" alt="Getinfo Online">
     </a>
 
     <nav class="desktop-nav">
@@ -479,7 +495,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
          <span><span id="art-des">—</span></span>
          <br>
         <div class="article-meta">
-          <span class="author" style="margin-top: 13px;">By: <div class="pro"><img id="" src="../Assets/p1.png?v=v6-20261218-112623" alt=""></div><b><span id="art-author">—</span></b></span>
+          <span class="author" style="margin-top: 13px;">By: <div class="pro"><img id="" src="../Assets/p1.png?v=v8-20261218-153309" alt=""></div><b><span id="art-author">—</span></b></span>
           <div class="metas">
                       <span>Published: <span id="art-date">—</span></span>
           <span>|<span id="art-readtime">—</span></span>
@@ -675,17 +691,18 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
     <button class="icon-btn" onclick="toggleSearch()"><i class="fas fa-arrow-left"></i></button>
     <input type="text" placeholder="Search articles, topics, people…" id="search-input">
   </div>
-  <p class="search-hint">Try "Abutrica", "Asantehemaa", or "Kumasi cleanup"</p>
+ <p class="search-hint" id="search-hint">Try "Abutrica", "Asantehemaa", or "Kumasi cleanup"</p>
+<div class="search-results" id="search-results"></div>
 </div>
 
 <!-- Article data (shared across pages) -->
-<script src="../articles-data.js?v=v6-20261218-112623"></script>
-<script src="../team-data.js?v=v6-20261218-112623"></script>
+<script src="../articles-data.js?v=v8-20261218-153309"></script>
+<script src="../team-data.js?v=v8-20261218-153309"></script>
 
 <script>
 /* Worker URL for the view counter — declared up top so it's available
    before renderArticle() (called below) triggers initViewCounter(). */
-const VIEW_COUNTER_BASE = 'https://rankofsoft.getinfo360online.workers.dev';
+
 
 /* ---------- render article from URL ?slug=... ---------- */
 function escapeHTML(str){
@@ -1136,11 +1153,95 @@ function toggleDrawerSub(e){
 }
 
 /* ---------- search overlay ---------- */
+/* ---------- search ---------- */
+function getArticlePool(){
+  return (typeof getAllArticles === 'function') ? getAllArticles()
+       : (typeof articlesData !== 'undefined') ? articlesData
+       : (typeof articles !== 'undefined') ? articles
+       : [];
+}
+
+function stripTags(s){ return String(s || '').replace(/<[^>]*>/g, ' '); }
+
+function searchArticles(query){
+  const terms = query.toLowerCase().split(/\s+/).filter(Boolean);
+  if(!terms.length) return [];
+
+  return getArticlePool().map(a => {
+    const title = (a.title || '').toLowerCase();
+    const tags = (a.tags || []).join(' ').toLowerCase();
+    const meta = [a.category, a.author, a.region, a.country].filter(Boolean).join(' ').toLowerCase();
+    const excerpt = (a.excerpt || '').toLowerCase();
+    const body = stripTags(Array.isArray(a.body) ? a.body.join(' ') : a.body).toLowerCase();
+
+    let score = 0;
+    for(const t of terms){               // every word must match somewhere
+      let s = 0;
+      if(title.includes(t))   s += 5;
+      if(tags.includes(t))    s += 3;
+      if(meta.includes(t))    s += 2;
+      if(excerpt.includes(t)) s += 2;
+      if(body.includes(t))    s += 1;
+      if(!s) return null;
+      score += s;
+    }
+    return { a, score };
+  })
+  .filter(Boolean)
+  .sort((x, y) => y.score - x.score)
+  .slice(0, 20)
+  .map(x => x.a);
+}
+
+function renderSearchResults(query){
+  const box = document.getElementById('search-results');
+  const hint = document.getElementById('search-hint');
+  const q = query.trim();
+
+  if(!q){ box.innerHTML = ''; hint.style.display = ''; return; }
+  hint.style.display = 'none';
+
+  const results = searchArticles(q);
+  if(!results.length){
+    box.innerHTML = `<div class="search-empty">No articles found for “${escapeHTML(q)}”.</div>`;
+    return;
+  }
+  box.innerHTML = results.map(a => `
+    <a class="search-result" href="/articles/${encodeURIComponent(a.slug)}.html">
+      <div class="trend-thumb"><img src="${a.image}" alt=""></div>
+      <div class="trend-info">
+        <h4>${escapeHTML(a.title)}</h4>
+        <div class="sr-meta">${escapeHTML(a.category || '')} · ${escapeHTML(a.date || '')}</div>
+      </div>
+    </a>
+  `).join('');
+}
+
 function toggleSearch(){
   const ov = document.getElementById('search-overlay');
-  ov.classList.toggle('show');
-  if(ov.classList.contains('show')) setTimeout(()=>document.getElementById('search-input').focus(), 200);
+  const input = document.getElementById('search-input');
+  const opening = !ov.classList.contains('show');
+  ov.classList.toggle('show', opening);
+  document.body.classList.toggle('menu-open', opening);   // lock page scroll
+  if(opening){
+    setTimeout(() => input.focus(), 200);
+  }else{
+    input.value = '';
+    renderSearchResults('');
+  }
 }
+
+(function initSearch(){
+  const input = document.getElementById('search-input');
+  let timer;
+  input.addEventListener('input', () => {
+    clearTimeout(timer);
+    timer = setTimeout(() => renderSearchResults(input.value), 150);
+  });
+  document.addEventListener('keydown', e => {
+    if(e.key === 'Escape' && document.getElementById('search-overlay').classList.contains('show')) toggleSearch();
+  });
+})();
 
 /* ---------- sticky header shadow ---------- */
 const appbar = document.getElementById('appbar');
