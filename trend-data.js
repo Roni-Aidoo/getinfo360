@@ -9,6 +9,38 @@
 
 const TRENDING = [
   {
+  slug: "four-arrested-over-alleged-planned-robbery-at-adansi-mining-site",
+  title: "Four Arrested Over Alleged Planned Robbery At Adansi Mining Site",
+  category: "Crime",
+  author: "Info Desk",
+  date: "December 18, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-18 at 01.38.30.jpeg",
+  imageCaption: "Image of Suspects. Credit: Ghana Police Service",
+  excerpt: "The Western Central Regional Police Command has arrested four suspects over an alleged plot to rob the Adansi Mining Site at Wassa Akropong, with police reporting the recovery of firearms and other items.",
+  tags: [
+    "Adansi Mining Site",
+    "Wassa Akropong",
+    "Western Region",
+    "Ghana Police Service",
+    "Armed Robbery",
+    "Crime",
+    "Police Arrests"
+  ],
+  body: [
+    "<b>The Western Central Regional Police Command has arrested four suspects for allegedly planning an armed robbery at the Adansi Mining Site at Wassa Akropong in the Western Region.</b>",
+    "According to a press release issued by the Police Public Affairs Unit on December 17, 2026, the suspects were also found in possession of firearms and other offensive weapons without lawful authority.",
+    "The police said their Intelligence Unit received information on December 15 that the suspects were allegedly planning to rob the mining site the following day. Acting on the information, officers arrested the alleged main suspect, Samuel Adjei, popularly known as “Escort”. His three alleged accomplices were subsequently arrested at their hideouts.",
+    "The other suspects have been identified as Isaac Coffie, also known as Ackah Blay Sakomo, aged 38; Theophilus Tetteh, alias Theo, aged 33; and Prince Yeboah, alias Rafael, aged 30. Samuel Adjei is 22 years old.",
+    "Preliminary police investigations indicate that Adjei and Coffie, who reportedly worked as security guards at the mining site, allegedly conspired with Tetteh and Yeboah to carry out the robbery.",
+    "The police said the suspects allegedly targeted gold concentrate, locally referred to as “black”. Investigations further suggested that they had taken photographs of the office safe and allegedly duplicated its keys in an attempt to gain unauthorised access.",
+    "Items reportedly retrieved from the suspects include a pistol, ammunition, military uniforms and headgear, communication devices, handcuffs, pepper spray and other equipment. The police also listed suspected duplicate keys among the exhibits.",
+    "The four suspects are currently in police custody and assisting with investigations.",
+    "The Western Central Regional Police Command commended its Intelligence Unit for what it described as a swift response and urged the public to report suspicious activities to the nearest police station or through the emergency numbers 191 and 18555.",
+    "The suspects have not been convicted. The allegations remain subject to police investigations and the legal process."
+  ]
+},
+  {
   slug: "ndc-bans-proxy-voting-insists-on-physical-presence-at-national-congress",
   title: "NDC Bans Proxy Voting, Insists on Physical Presence at National Congress",
   category: "Politics",

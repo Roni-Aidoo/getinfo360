@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/four-arrested-over-alleged-planned-robbery-at-adansi-mining-site.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
+      <news:title>Four Arrested Over Alleged Planned Robbery At Adansi Mining Site</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/ndc-bans-proxy-voting-insists-on-physical-presence-at-national-congress.html</loc>
     <news:news>
       <news:publication>
@@ -175,61 +186,6 @@
       </news:publication>
       <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
       <news:title>Lighthouse Chapel Seeks To Jail Manasseh Azure Awuni For Third Time</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/percival-akpaloo-charged-18-offences-ghc3-16m-cocobod-funds.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:00.000Z</news:publication_date>
-      <news:title>Percival Kofi Akpaloo Charged With 18 Offences Over GH¢3.16m COCOBOD Funds</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/sltf-disburses-ghc36-89m-to-nearly-14000-students-2026-2027-academic-year.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:00.000Z</news:publication_date>
-      <news:title>SLTF Disburses GH¢36.89m To Nearly 14,000 Students For 2026/2027 Academic Year</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/ama-kills-over-1700-rats-accra-markets-ahead-christmas.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:00.000Z</news:publication_date>
-      <news:title>AMA Kills Over 1,700 Rats In Accra Markets Ahead Of Christmas</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/fire-destroys-chinese-owned-warehouse-abinkyi-kumasi.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:00.000Z</news:publication_date>
-      <news:title>Fire Destroys Chinese-Owned Warehouse At Abinkyi In Kumasi</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/articles/implication-of-the-new-economy-on-indigenous-businesses-in-ghana-what-could-we-h.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-16T08:00:00.000Z</news:publication_date>
-      <news:title>Implication Of The New Economy On Indigenous Businesses In Ghana; What Could We Hope For In 2027?</news:title>
     </news:news>
   </url>
 </urlset>

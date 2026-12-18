@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/ndc1.webp" alt="NDC Bans Proxy Voting, Insists on Physical Presence at National Congress" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-18 at 01.38.30.jpeg" alt="Four Arrested Over Alleged Planned Robbery At Adansi Mining Site" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NDC Bans Proxy Voting, Insists on Physical Presence at National Congress</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The National Democratic Congress (NDC) has ruled out proxy voting at its upcoming National Delegates Congress, insisting that all eligible delegates must be ph…</p>
-        <a href="https://getinfoonline.com/news/ndc-bans-proxy-voting-insists-on-physical-presence-at-national-congress.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Four Arrested Over Alleged Planned Robbery At Adansi Mining Site</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Western Central Regional Police Command has arrested four suspects over an alleged plot to rob the Adansi Mining Site at Wassa Akropong, with police report…</p>
+        <a href="https://getinfoonline.com/news/four-arrested-over-alleged-planned-robbery-at-adansi-mining-site.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
