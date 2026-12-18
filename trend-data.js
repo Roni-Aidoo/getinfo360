@@ -9,6 +9,29 @@
 
 const TRENDING = [
   {
+  slug: "armed-men-break-into-asiedu-nketiahs-sons-home-at-trasacco-steal-sidearm",
+  title: "Armed Men Break Into Asiedu Nketiah's Son's Home At Trasacco, Steal Sidearm",
+  category: "Crime",
+  author: "Info Desk",
+  date: "December 17, 2026",
+  readTime: "2 min read",
+  image: "/Assets/Asiedu-Nketiah Jnr-800x504.webp",
+  imageCaption: "Dr Kwaku Asiedu Nketiah, son of NDC National Chairman Johnson Asiedu Nketiah.",
+  excerpt: "Armed men have broken into the Trasacco residence of Dr Kwaku Asiedu Nketiah, son of NDC National Chairman Johnson Asiedu Nketiah, and reportedly stolen his sidearm.",
+  tags: ["Asiedu Nketiah", "Trasacco", "Armed Robbery", "Ghana Police Service", "NDC", "Accra Security"],
+  body: [
+    "<b>Armed men have reportedly broken into the residence of Dr Kwaku Asiedu Nketiah, son of National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah, at Trasacco Valley Estate in Accra, stealing his sidearm.</b>",
+    "The incident occurred around midnight on Tuesday, December 15, into Wednesday, December 16, 2026, according to Ronald Sylvestin Antwi, a research fellow at the Office of the NDC National Chairman.",
+    "Speaking on Onua TV's morning programme, Maakye, on Thursday, December 17, Antwi confirmed that the armed men entered the residence, searched parts of the property and gained access to one of the vehicles.",
+    "He explained that the intruders reportedly took only Dr Asiedu Nketiah's sidearm, despite other valuable items being available in the house. He also disclosed that Dr Asiedu Nketiah was at home but had stepped out shortly before the incident occurred.",
+    "The incident has raised concerns among the family, particularly over how the armed men managed to gain access to the gated residential estate and identify the specific house.",
+    "Antwi said the matter had been reported to the police on Wednesday, December 16. The family has also engaged the estate's security personnel and requested access to available CCTV footage to assist investigations.",
+    "He added that the family did not suspect any particular individual and was awaiting further information from the police, who had reportedly promised to provide an update.",
+    "The incident has attracted public attention following speculation on social media about a possible assassination attempt. However, Antwi did not confirm any such motive and said the family was waiting for the outcome of police investigations.",
+    "The circumstances surrounding the break-in, including the identities and intentions of the intruders, remain under investigation."
+  ]
+},
+  {
   slug: "20-people-confirmed-dead-in-asitey-road-crash-13-injured",
   title: "20 People Confirmed Dead in Asitey Road Crash, 13 Others Injured",
   category: "News",

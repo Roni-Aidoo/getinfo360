@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/armed-men-break-into-asiedu-nketiahs-sons-home-at-trasacco-steal-sidearm.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>Armed Men Break Into Asiedu Nketiah&apos;s Son&apos;s Home At Trasacco, Steal Sidearm</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/20-people-confirmed-dead-in-asitey-road-crash-13-injured.html</loc>
     <news:news>
       <news:publication>
