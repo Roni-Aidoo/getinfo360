@@ -9,6 +9,60 @@
 
 const TRENDING = [
   {
+  slug: "ndc-bans-proxy-voting-insists-on-physical-presence-at-national-congress",
+  title: "NDC Bans Proxy Voting, Insists on Physical Presence at National Congress",
+  category: "Politics",
+  author: "Info Desk",
+  date: "December 17, 2026",
+  readTime: "3 min read",
+  image: "/Assets/ndc1.webp",
+  imageCaption: "NDC General Secretary Fifi Fiavi Kwetey addressing the media ahead of the party's National Delegates Congress.",
+  excerpt: "The National Democratic Congress (NDC) has ruled out proxy voting at its upcoming National Delegates Congress, insisting that all eligible delegates must be physically present and personally cast their ballots in the December 19 national executive elections.",
+  tags: ["NDC", "Fifi Fiavi Kwetey", "National Delegates Congress", "Ghana Politics", "Proxy Voting", "Accra Sports Stadium", "Internal Democracy"],
+  body: [
+    "<b>The National Democratic Congress (NDC) has banned proxy voting at its upcoming National Delegates Congress, insisting that every eligible delegate must be physically present to cast their own ballot.</b>",
+    "The party's General Secretary, Fifi Fiavi Kwetey, announced the directive on Thursday, December 17, 2026, while briefing the media on preparations for the party's 11th National Delegates Congress scheduled for Saturday, December 19, at the Accra Sports Stadium.",
+    "Mr Kwetey stressed that no individual would be permitted to vote on behalf of another delegate, explaining that personal participation was mandatory for all eligible voters.",
+    "He further indicated that delegates must undergo accreditation and have their eligibility verified against the officially approved delegates' register before being allowed to vote.",
+    "For identification and verification purposes, delegates will be required to present any of the approved identification documents, including a valid Voter ID card, NDC membership card, Ghana Card or Ghanaian passport.",
+    "The party has also directed that only accredited delegates whose names appear on the approved register will be allowed into the designated voting areas. Accreditation cards will determine access and seating arrangements at the venue.",
+    "Voting is scheduled to begin at 11:00 a.m., following the official opening of the congress at 10:00 a.m. The elections will be conducted through secret ballots, with each eligible delegate entitled to cast one vote for each relevant position.",
+    "According to the General Secretary, the Electoral Commission of Ghana will conduct and supervise the electoral process with support from the party's National Elections Committee, while the Ghana Police Service will provide security throughout the exercise.",
+    "A total of 84 aspirants are expected to contest 16 elective positions across seven national executive categories. Three positions, namely General Secretary, National Organiser and National Communication Officer, have been declared unopposed.",
+    "The NDC has also made arrangements to establish approximately 36 voting centres at the Accra Sports Stadium to facilitate the participation of more than 9,000 delegates expected to attend the congress.",
+    "Mr Kwetey has urged all aspirants, their agents, supporters and delegates to comply with the electoral guidelines and maintain peace before, during and after the elections.",
+    "He emphasised that the party's internal democracy must be demonstrated not only through the voting process but also through the conduct of members and their willingness to respect the outcome.",
+    "The December 19 congress will mark the conclusion of the NDC's nationwide internal reorganisation exercise, which has involved elections at the branch, constituency, regional and national levels.",
+    "The party says the measures are intended to promote transparency, accountability and credibility as it prepares to elect national officers who will lead its structures towards the 2028 general elections."
+  ]
+},
+  {
+  slug: "uae-candidate-lana-nusseibeh-seeks-ghanas-support-for-un-secretary-general-position",
+  title: "UAE's UN Secretary-General Candidate Lana Nusseibeh Seeks Ghana's Support",
+  category: "Politics",
+  author: "Ibrahim Umar",
+  date: "December 17, 2027",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-17 at 13.42.10 copy.jpg",
+  imageCaption: "UAE Minister of State Lana Nusseibeh meeting Ghana's Foreign Affairs Minister Samuel Okudzeto Ablakwa in Accra.",
+  excerpt: "United Arab Emirates Minister of State Lana Nusseibeh has visited Ghana to seek the country's support for her candidature for the position of United Nations Secretary-General, outlining her vision for peace, mediation and institutional reforms within the global organisation.",
+  tags: ["Lana Nusseibeh", "United Arab Emirates", "UAE", "Samuel Okudzeto Ablakwa", "United Nations", "UN Secretary-General", "Ghana Foreign Affairs", "International Relations"],
+  body: [
+    "<b>United Arab Emirates (UAE) Minister of State for Foreign Affairs, Her Excellency Lana Nusseibeh, has called on Ghana to support her candidature for the position of United Nations Secretary-General during a meeting with Ghana's Foreign Affairs Minister, Samuel Okudzeto Ablakwa.</b>",
+    "The UAE diplomat visited Ghana as part of her diplomatic engagements to seek international support for her ambition to lead the United Nations, the world's foremost international organisation responsible for promoting peace, security and cooperation among nations.",
+    "During the meeting, held at the office of the Minister for Foreign Affairs, Nusseibeh presented her vision for the future of the United Nations and outlined some of the priorities she intends to pursue if elected to the position.",
+    "Among the key areas highlighted in her vision were strengthening international peace and mediation efforts, as well as pursuing reforms within the United Nations to improve the organisation's effectiveness and ability to respond to global challenges.",
+    "She also emphasised the importance of managing institutional reforms intelligently to ensure that the United Nations remains relevant and effective in addressing the changing needs of the international community.",
+    "Responding to her presentation, Ghana's Foreign Affairs Minister, Samuel Okudzeto Ablakwa, congratulated her on the vision she had outlined, noting that several of the priorities were consistent with Ghana's own areas of interest.",
+    "He particularly connected the discussions to Ghana's preparations to assume the African Union chairmanship in 2027, highlighting the country's commitment to promoting peace, strengthening international cooperation and advancing Africa's interests on the global stage.",
+    "Ablakwa wished Nusseibeh well in her pursuit of the United Nations' top diplomatic position and reaffirmed Ghana's appreciation for the strong diplomatic relations between Ghana and the United Arab Emirates.",
+    "The visit forms part of the diplomatic engagements surrounding the race to succeed the current United Nations Secretary-General, with prospective candidates seeking the support of member states for their respective visions.",
+    "The position of UN Secretary-General is one of the most influential diplomatic offices in the international system, with responsibilities that include leading the UN Secretariat, facilitating international cooperation and supporting efforts to prevent and resolve conflicts.",
+    "Nusseibeh's engagement with Ghana highlights the importance of African countries in international diplomatic discussions, particularly as the continent continues to push for greater representation and influence within global institutions.",
+    "Ghana's response to her visit reflects the country's interest in strengthening bilateral relations while maintaining its broader commitment to multilateral cooperation and the advancement of international peace and security."
+  ]
+},
+  {
   slug: "baffoe-bonnie-to-leave-office-on-december-26-pwamang-next-in-line",
   title: "Baffoe-Bonnie To Leave Office On December 26, Pwamang Next In Line",
   category: "Politics",

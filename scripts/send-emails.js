@@ -67,14 +67,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/baffob.webp" alt="Baffoe-Bonnie To Leave Office On December 26, Pwamang Next In Line" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-17 at 13.42.10 copy.jpg" alt="UAE&apos;s UN Secretary-General Candidate Lana Nusseibeh Seeks Ghana&apos;s Support" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Baffoe-Bonnie To Leave Office On December 26, Pwamang Next In Line</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Chief Justice Paul Kwadwo Baffoe-Bonnie is expected to leave office on December 26 after reaching the constitutional retirement age of 70, with Justice Gabriel…</p>
-        <a href="https://getinfoonline.com/news/baffoe-bonnie-to-leave-office-on-december-26-pwamang-next-in-line.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">UAE&apos;s UN Secretary-General Candidate Lana Nusseibeh Seeks Ghana&apos;s Support</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">United Arab Emirates Minister of State Lana Nusseibeh has visited Ghana to seek the country&apos;s support for her candidature for the position of United Nations Se…</p>
+        <a href="https://getinfoonline.com/news/uae-candidate-lana-nusseibeh-seeks-ghanas-support-for-un-secretary-general-position.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/Asiedu-Nketiah Jnr-800x504.webp" alt="Armed Men Break Into Asiedu Nketiah&apos;s Son&apos;s Home At Trasacco, Steal Sidearm" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/ndc1.webp" alt="NDC Bans Proxy Voting, Insists on Physical Presence at National Congress" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Armed Men Break Into Asiedu Nketiah&apos;s Son&apos;s Home At Trasacco, Steal Sidearm</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Armed men have broken into the Trasacco residence of Dr Kwaku Asiedu Nketiah, son of NDC National Chairman Johnson Asiedu Nketiah, and reportedly stolen his si…</p>
-        <a href="https://getinfoonline.com/news/armed-men-break-into-asiedu-nketiahs-sons-home-at-trasacco-steal-sidearm.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NDC Bans Proxy Voting, Insists on Physical Presence at National Congress</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The National Democratic Congress (NDC) has ruled out proxy voting at its upcoming National Delegates Congress, insisting that all eligible delegates must be ph…</p>
+        <a href="https://getinfoonline.com/news/ndc-bans-proxy-voting-insists-on-physical-presence-at-national-congress.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

@@ -29,11 +29,11 @@ const TEAM = [
 
   // ---------------- Reporters ----------------
   {
-    name: "Curtis Nkansah bentum",
+    name: "Ibrahim Umar",
     role: "Team Writer",
     category: "Reporters",
     image: "/Assets/p1.png",
-    bio: "Curitis is a team writer with getinfoonline"
+    bio: "Ibrahim Umar is a team Writer and Reporter for Getinfo Online."
   },
   {
     name: "Jesse Mabery",
@@ -63,12 +63,12 @@ const TEAM = [
     image: "/Assets/p1.png",
     bio: " Miss Jennifer is an expert storyteller and poet with great works. contact: jenniferaggyei@getinfoonline.com "
   },
-  {
-    name: "Mensah Bismark Donkor",
+   {
+    name: "Curtis Nkansah bentum",
     role: "Team Writer",
     category: "Reporters",
     image: "/Assets/p1.png",
-    bio: " Bismark is a team writer with getinfoonline "
+    bio: "Curitis is a team writer with getinfoonline"
   },
  
 

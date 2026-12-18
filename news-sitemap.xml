@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/ndc-bans-proxy-voting-insists-on-physical-presence-at-national-congress.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>NDC Bans Proxy Voting, Insists on Physical Presence at National Congress</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/uae-candidate-lana-nusseibeh-seeks-ghanas-support-for-un-secretary-general-position.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-12-17T08:00:00.000Z</news:publication_date>
+      <news:title>UAE&apos;s UN Secretary-General Candidate Lana Nusseibeh Seeks Ghana&apos;s Support</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/baffoe-bonnie-to-leave-office-on-december-26-pwamang-next-in-line.html</loc>
     <news:news>
       <news:publication>
