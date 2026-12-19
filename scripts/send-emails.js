@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-18 at 12.48.46.jpeg" alt="WAEC Releases 2026 WASSCE Private Candidates Second Series Results" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-19 at 03.25.56.jpeg" alt="EC Ready For NDC National Elections As Police Deploy Over 2,000 Personnel" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">WAEC Releases 2026 WASSCE Private Candidates Second Series Results</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">WAEC has released provisional results for the 2026 WASSCE Private Candidates Second Series, with 33,887 candidates registered and 354 candidates having their e…</p>
-        <a href="https://getinfoonline.com/news/waec-releases-2026-wassce-private-candidates-second-series-results.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">EC Ready For NDC National Elections As Police Deploy Over 2,000 Personnel</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Electoral Commission says it is fully prepared to supervise the NDC&apos;s national executive elections, with more than 2,000 police personnel expected to provi…</p>
+        <a href="https://getinfoonline.com/news/ec-ready-for-ndc-national-elections-police-deploy-over-2000-personnel.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

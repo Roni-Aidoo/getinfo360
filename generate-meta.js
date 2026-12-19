@@ -108,6 +108,10 @@ const CACHE_BUST = {
   param: 'v',
   // Only these file types get the ?v= tag (never .html links)
   extensions: ['.css', '.js', '.png', '.jpg', '.jpeg', '.gif', '.svg', '.webp', '.ico', '.woff', '.woff2'],
+  // Existing hand-written pages that should ALSO get the version on every run.
+  // These are edited IN PLACE (the file is rewritten with fresh ?v=... values).
+  // Add more later, e.g. 'Treanding.html', '360.html', 'Stories.html'.
+  staticFiles: ['index.html'],
 };
 
 // ============================================================
@@ -377,6 +381,51 @@ function applyCacheBusting($) {
 
   // Handy for debugging: view-source shows which build produced the page
   $('head').append(`<meta name="build-version" content="${escapeXml(BUILD_VERSION)}">`);
+}
+
+/**
+ * Applies cache busting to existing static pages (e.g. index.html) IN PLACE.
+ * Uses targeted text replacement instead of re-serializing the whole page
+ * through cheerio, so the rest of your hand-written file stays exactly as
+ * you wrote it. Safe to run repeatedly: an old ?v=... is replaced, never stacked.
+ */
+function bustStaticFiles() {
+  if (!BUILD_VERSION) return;
+
+  for (const file of CACHE_BUST.staticFiles || []) {
+    const filePath = path.resolve(process.cwd(), file);
+    if (!fs.existsSync(filePath)) {
+      console.warn(`⚠️  Static file "${file}" not found — skipped cache busting.`);
+      continue;
+    }
+
+    const original = fs.readFileSync(filePath, 'utf8');
+    let changed = 0;
+
+    // 1) src/href on <script>, <link>, <img>, <source>, <video>, <audio> tags
+    let updated = original.replace(
+      /<(?:script|link|img|source|video|audio)\b[^>]*>/gi,
+      (tag) =>
+        tag.replace(/(?<![\w-])(src|href)=(["'])(.*?)\2/i, (m, attr, q, url) => {
+          if (url.includes('${')) return m; // JS template placeholder, not a real URL
+          const busted = bustUrl(url);
+          if (busted !== url) changed++;
+          return `${attr}=${q}${busted}${q}`;
+        })
+    );
+
+    // 2) url(...) references inside <style> blocks
+    updated = updated.replace(/<style\b[^>]*>[\s\S]*?<\/style>/gi, (block) => {
+      const out = bustCssUrls(block);
+      if (out !== block) changed++;
+      return out;
+    });
+
+    if (updated !== original) {
+      fs.writeFileSync(filePath, updated, 'utf8');
+    }
+    console.log(`✅ ${file}: cache-busted ${changed} reference(s) with ${BUILD_VERSION}`);
+  }
 }
 
 // ============================================================
@@ -797,6 +846,12 @@ for (const cfg of PAGES) {
   } catch (err) {
     console.error(`❌ Failed building "${cfg.templateFile}":`, err.message);
   }
+}
+
+try {
+  bustStaticFiles();
+} catch (err) {
+  console.error('❌ Failed cache-busting static files:', err.message);
 }
 
 try {

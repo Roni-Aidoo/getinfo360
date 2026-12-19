@@ -9,6 +9,83 @@
 
 const TRENDING = [
   {
+  slug: "ec-ready-for-ndc-national-elections-police-deploy-over-2000-personnel",
+  title: "EC Ready For NDC National Elections As Police Deploy Over 2,000 Personnel",
+  category: "Politics",
+  author: "Info Desk",
+  date: "December 19, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-19 at 03.25.56.jpeg",
+  imageCaption: "Preparations at the Accra Sports Stadium ahead of the NDC National Delegates Congress.",
+  excerpt: "The Electoral Commission says it is fully prepared to supervise the NDC's national executive elections, with more than 2,000 police personnel expected to provide security as approximately 9,500 delegates cast their ballots.",
+  tags: [
+    "Electoral Commission",
+    "NDC Congress",
+    "Joseph Kwaku Asamoah",
+    "Ghana Police Service",
+    "NDC Elections 2026",
+    "Accra Sports Stadium",
+    "Ghana Politics"
+  ],
+  body: [
+    "<b>The Electoral Commission (EC) has assured the public of its readiness to conduct the National Democratic Congress (NDC) national executive elections today, December 19, 2026, as the Ghana Police Service prepares to deploy more than 2,000 personnel to provide security at the Accra Sports Stadium.</b>",
+    "The EC's Deputy Chairman in charge of Operations, Dr Joseph Kwaku Asamoah, said the Commission had completed the necessary logistical arrangements, including the preparation of ballot papers and other electoral materials, to ensure a smooth and credible exercise.",
+    "Speaking to the Daily Graphic, Dr Asamoah disclosed that approximately 9,300 delegates were expected to participate in the election, with 36 polling centres to be established at the stadium to facilitate voting.",
+    "He added that four collation centres would also be established to process the results after voting.",
+    "## Police Deploy Over 2,000 Personnel",
+    "The Ghana Police Service is expected to deploy more than 2,000 officers to maintain law and order throughout the congress.",
+    "The security arrangement is intended to protect delegates, candidates, party officials and other participants while ensuring that the electoral process proceeds without disruption.",
+    "Independence Square, located close to the Accra Sports Stadium, has been designated as the main parking area for participants attending the congress.",
+    "## About 9,500 Delegates To Vote",
+    "The NDC's National Delegates Congress is expected to bring together approximately 9,500 delegates from across the country to elect national executives who will manage the party's affairs for the next four years.",
+    "The delegates include constituency representatives, current and former Members of Parliament, ministers of state, current and former Metropolitan, Municipal and District Chief Executives, presidential staffers, national and regional executives, diaspora representatives and members of the party's Professionals Forum.",
+    "Voting is expected to begin after the opening proceedings and speeches by party leaders. The EC will deploy presiding officers, ballot issuers, name reference list officers and ink markers across the 36 polling centres.",
+    "## No Proxy Voting",
+    "The NDC's National Director of Elections and IT, Mahdi Gibrill, said aspirants had been taken through the electoral procedures and provided with the certified delegates' register.",
+    "He stressed that proxy voting would not be allowed, meaning every eligible delegate must be physically present, properly accredited and verified before casting a ballot.",
+    "The congress will determine the party's national leadership following the decision of outgoing National Chairman Johnson Asiedu Nketiah not to seek another term.",
+    "Four candidates are contesting the chairmanship position: former Odododiodio MP Edwin Nii Lante Vanderpuye, former Local Government Minister Akwasi Oppong-Fosu, incumbent National Vice-Chairman Sofo Azorka and former Greater Accra Regional Minister Nii Armah Ashietey.",
+    "Meanwhile, incumbent General Secretary Fifi Fiavi Kwetey, National Organiser Joseph Yammin and National Communications Officer Godwin Ako-Gunn are contesting their respective positions unopposed.",
+    "The congress forms part of the NDC's internal reorganisation ahead of the 2028 general elections. The newly elected executives will be responsible for strengthening the party's structures, coordinating its activities and preparing it for the next national elections."
+  ]
+},
+  {
+  slug: "nia-prepares-for-2027-gh-card-registration-for-children-aged-zero-to-five",
+  title: "NIA Prepares For 2027 Ghana Card Registration For Children Aged 0 To 5",
+  category: "Education",
+  author: "National",
+  date: "December 19, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-19 at 03.12.23.jpeg",
+  imageCaption: "The National Identification Authority is preparing to register children aged zero to five for Ghana Card Personal Identification Numbers in 2027.",
+  excerpt: "The National Identification Authority is preparing to roll out Ghana Card PIN registration for children aged zero to five in 2027, following successful testing involving more than 200 newborns in the North-East Region.",
+  tags: [
+    "National Identification Authority",
+    "NIA",
+    "Ghana Card",
+    "Child Registration",
+    "Birth Registration",
+    "Ghana Health Service",
+    "2027 Registration"
+  ],
+  body: [
+    "<b>The National Identification Authority (NIA) is preparing to begin the 2027 registration of Ghana Card Personal Identification Numbers (PINs) for children aged zero to five years as part of efforts to link birth registration with national identification from birth.</b>",
+    "The planned nationwide exercise follows a pilot programme conducted in 2024, which encountered significant technical challenges that prevented the successful registration of children and issuance of Ghana Card PINs.",
+    "In a press release dated December 19, 2026, the NIA said it was working with key partner institutions to address the challenges and strengthen the systems required for a successful nationwide rollout.",
+    "## More Than 200 Newborns Registered During Testing",
+    "As part of preparations, the NIA, in collaboration with the Births and Deaths Registry (BDR), participated in a three-day training exercise on the Ghana Health Service's E-Tracker system in the North-East Region.",
+    "The exercise, held from December 9 to 11, 2026, focused on the platform's Population Register, Child Health Registry (CHR) and newly introduced Birth Notification (BN) feature.",
+    "According to the Authority, officials successfully registered more than 200 newborns in the North-East Region during system testing. The exercise represents progress towards resolving the technical difficulties encountered during the 2024 pilot.",
+    "## Strengthening Birth And National Identification Systems",
+    "The training also familiarised officials with the procedures for capturing newborns and improved coordination among institutions responsible for birth registration and national identification.",
+    "The NIA explained that the exercise helped strengthen the technical connections needed to support the planned 2027 registration programme.",
+    "Through continued collaboration with the Births and Deaths Registry and the Ghana Health Service, the Authority hopes to establish a more coordinated and efficient system for registering children and issuing them Ghana Card PINs.",
+    "The initiative is expected to make it possible for children to be linked to Ghana's national identification system from an early age, strengthening the country's efforts to build a more comprehensive population register.",
+    "However, the NIA has not yet announced the specific commencement date, registration centres or detailed procedures for parents and guardians ahead of the nationwide exercise.",
+    "Parents and guardians are therefore encouraged to follow official announcements from the NIA for further information about the 2027 registration."
+  ]
+},
+  {
   slug: "waec-releases-2026-wassce-private-candidates-second-series-results",
   title: "WAEC Releases 2026 WASSCE Private Candidates Second Series Results",
   category: "Education",

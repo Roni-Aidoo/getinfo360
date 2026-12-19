@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/ec-ready-for-ndc-national-elections-police-deploy-over-2000-personnel.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:00:00.000Z</news:publication_date>
+      <news:title>EC Ready For NDC National Elections As Police Deploy Over 2,000 Personnel</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/nia-prepares-for-2027-gh-card-registration-for-children-aged-zero-to-five.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:00:00.000Z</news:publication_date>
+      <news:title>NIA Prepares For 2027 Ghana Card Registration For Children Aged 0 To 5</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/waec-releases-2026-wassce-private-candidates-second-series-results.html</loc>
     <news:news>
       <news:publication>
