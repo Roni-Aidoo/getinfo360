@@ -40,7 +40,8 @@ const TRENDING = [
     "According to GIS, its official eVisa platform provides access to published visa fees, real-time application tracking and visa decisions issued directly by the Immigration Service.",
     "The portal also provides customer support around the clock to assist applicants with enquiries relating to their submissions.",
     "The Service is encouraging prospective visitors to Ghana to use only [https://evisa.immigration.gov.gh](https://evisa.immigration.gov.gh) when applying for an electronic visa.",
-    "The warning forms part of efforts to protect travellers from online fraud and ensure that Ghana's electronic visa application process remains secure and accessible."
+    "The warning forms part of efforts to protect travellers from online fraud and ensure that Ghana's electronic visa application process remains secure and accessible.",
+    
   ]
 },
   {
@@ -82,6 +83,7 @@ const TRENDING = [
     "Four candidates are contesting the chairmanship position: former Odododiodio MP Edwin Nii Lante Vanderpuye, former Local Government Minister Akwasi Oppong-Fosu, incumbent National Vice-Chairman Sofo Azorka and former Greater Accra Regional Minister Nii Armah Ashietey.",
     "Meanwhile, incumbent General Secretary Fifi Fiavi Kwetey, National Organiser Joseph Yammin and National Communications Officer Godwin Ako-Gunn are contesting their respective positions unopposed.",
     "The congress forms part of the NDC's internal reorganisation ahead of the 2028 general elections. The newly elected executives will be responsible for strengthening the party's structures, coordinating its activities and preparing it for the next national elections."
+     
   ]
 },
   {

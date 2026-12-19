@@ -437,6 +437,27 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
 .pot{
   color: #1f0c70;
 }
+/* Prevent long links from stretching the page */
+#art-body a {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+/* Keep article content within the screen */
+#art-body {
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+.pota a{
+  overflow-wrap: anywhere;
+  word-break: break-word;
+
+}
+.pota {
+  max-width: 100%;
+    overflow-wrap: break-word;
+
+}
 
 </style>
 </head>
@@ -524,8 +545,10 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
       <br>
       <div class="article-body reveal" id="art-body">
         <!-- paragraphs injected by JS -->
+         
       </div>
-
+       <p class="pota">Click link to follow our WhatApp Channel for News Updates: <br><a class="pot" href="https://whatsapp.com/channel/0029Vb96IS54NViqJKQstZ2m" target="_blank" rel="noopener noreferrer">https://whatsapp.com/channel/0029Vb96IS54NViqJKQstZ2m</a></p>
+      
       <div id="author-profile" class="author-profile hidden">
     <div class="author-profile-image">
         <img id="author-profile-img" src="" alt="">

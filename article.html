@@ -426,6 +426,30 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
         font-size: 11px;
     }
 }
+.pot{
+  color: #1f0c70;
+}
+/* Prevent long links from stretching the page */
+#art-body a {
+    overflow-wrap: anywhere;
+    word-break: break-word;
+}
+
+/* Keep article content within the screen */
+#art-body {
+    max-width: 100%;
+    overflow-wrap: break-word;
+}
+.pota a{
+  overflow-wrap: anywhere;
+  word-break: break-word;
+
+}
+.pota {
+  max-width: 100%;
+    overflow-wrap: break-word;
+
+}
 </style>
 </head>
 <body>
@@ -513,8 +537,10 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
       <br>
       <div class="article-body reveal" id="art-body">
         <!-- paragraphs injected by JS -->
+        
       </div>
-
+      <p class="pota">Click link to follow our WhatApp Channel for News Updates: <br><a class="pot" href="https://whatsapp.com/channel/0029Vb96IS54NViqJKQstZ2m" target="_blank" rel="noopener noreferrer">https://whatsapp.com/channel/0029Vb96IS54NViqJKQstZ2m</a></p>
+      
      <!-- Author Profile -->
 <div id="author-profile" class="author-profile hidden">
     <div class="author-profile-image">
@@ -700,18 +726,38 @@ function escapeHTML(str){
 
 /* body items can be plain paragraphs, "## Heading" -> <h2>, "> Quote" -> <blockquote>.
    Inline <strong> etc. tags in the source data are trusted (author-authored), not user input. */
-function renderBody(bodyArray){
-  return bodyArray.map(item=>{
-    if(item.startsWith('## ')){
+function renderBody(bodyArray) {
+  return bodyArray.map(item => {
+
+    // Handle headings
+    if (item.startsWith('## ')) {
       return `<h3>${item.slice(3)}</h3>`;
     }
-    if(item.startsWith('> ')){
+
+    // Handle blockquotes
+    if (item.startsWith('> ')) {
       return `<blockquote>${item.slice(2)}</blockquote>`;
     }
+
+    // Handle clickable links: [visible URL](actual URL)
+    const linkRegex = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g;
+
+    if (linkRegex.test(item)) {
+      linkRegex.lastIndex = 0;
+
+      const formattedText = item.replace(
+        linkRegex,
+        '<a class="pot" href="$2" target="_blank" rel="noopener noreferrer">$1</a>'
+      );
+
+      return `<p>${formattedText}</p>`;
+    }
+
+    // Handle normal paragraphs
     return `<p>${item}</p>`;
+
   }).join('');
 }
-
 function renderArticle(){
  function getSlugFromURL() {
   const params = new URLSearchParams(window.location.search);
