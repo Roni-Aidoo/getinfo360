@@ -9,6 +9,45 @@
 
 const TRENDING = [
   {
+  slug: "waec-releases-2026-wassce-private-candidates-second-series-results",
+  title: "WAEC Releases 2026 WASSCE Private Candidates Second Series Results",
+  category: "Education",
+  author: "Info Desk",
+  date: "December 18, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-18 at 12.48.46.jpeg",
+  imageCaption: "The West African Examinations Council has released the provisional results for the 2026 WASSCE for Private Candidates, Second Series.",
+  excerpt: "WAEC has released provisional results for the 2026 WASSCE Private Candidates Second Series, with 33,887 candidates registered and 354 candidates having their entire results cancelled over examination malpractice.",
+  tags: [
+    "WAEC",
+    "WASSCE 2026",
+    "Private Candidates",
+    "Examination Results",
+    "Education",
+    "Ghana",
+    "Examination Malpractice"
+  ],
+  body: [
+    "<b>The West African Examinations Council (WAEC) has released the provisional results of candidates who sat for the 2026 West African Senior School Certificate Examination (WASSCE) for Private Candidates, Second Series.</b>",
+    "In a press release dated December 18, 2026, WAEC announced that a total of 33,887 candidates registered for the examination, comprising 14,073 males and 19,814 females.",
+    "Among the candidates who sat for the examination were 22 visually impaired candidates and one candidate with hearing impairment. However, 2,463 candidates who registered for the examination were absent.",
+    "### Results Cancelled Over Examination Malpractice",
+    "WAEC disclosed that the entire results of 354 candidates and the subject results of 639 others had been cancelled following their involvement in various forms of examination malpractice.",
+    "The reported offences included collusion, impersonation, bringing foreign materials and mobile phones into examination halls, as well as seeking external assistance during the examination.",
+    "Candidates whose results have been cancelled have been directed to visit WAEC's irregularity portal at https://irreg.waecgh.org for further information.",
+    "### Performance In Core Subjects",
+    "The Council also provided statistics on candidates' performance in the four core subjects: English Language, Core Mathematics, Integrated Science and Social Studies.",
+    "In English Language, 12,897 candidates, representing 76.08 per cent, obtained grades A1 to C6. For Core Mathematics, 9,962 candidates, representing 41.43 per cent, obtained the same grade range.",
+    "Integrated Science recorded 5,118 candidates, representing 26.89 per cent, with grades A1 to C6, while 11,549 candidates, representing 78.47 per cent, achieved grades A1 to C6 in Social Studies.",
+    "The figures show that Social Studies recorded the highest proportion of candidates obtaining grades A1 to C6 among the four core subjects, while Integrated Science recorded the lowest.",
+    "### WAEC Warns Against Results Scams",
+    "WAEC has cautioned candidates against fraudsters who contact them and promise to upgrade their examination results in exchange for payments through mobile money transfers.",
+    "The Council stressed that its results database is secured and that all results can be authenticated. Institutions and organisations have also been advised to verify results directly through WAEC or use the confirmation and verification service available on its website.",
+    "Candidates can check their provisional results through the official WAEC Ghana website at https://www.waecgh.org.",
+    "WAEC expressed appreciation to supervisors, invigilators, examiners and other stakeholders who contributed to the conduct of the examination and the release of the results."
+  ]
+},
+  {
   slug: "kofi-akpaloo-faces-18-counts-over-alleged-ghc3-17m-cocobod-diversion",
   title: "Kofi Akpaloo Faces 18 Counts Over Alleged GH¢3.17m COCOBOD Diversion",
   category: "Politics",
