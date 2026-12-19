@@ -9,6 +9,37 @@
 
 const TRENDING = [
   {
+  slug: "baltasar-ebang-engonga-freed-from-prison-in-equatorial-guinea",
+  title: "Baltasar Ebang Engonga Freed From Prison After Corruption Conviction",
+  category: "International",
+  author: "Info Desk",
+  date: "December 18, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-18 at 09.02.12.jpeg",
+  imageCaption: "Former Equatorial Guinea financial investigation chief Baltasar Ebang Engonga.",
+  excerpt: "Baltasar Ebang Engonga, the former Equatorial Guinea official who became internationally known after hundreds of intimate videos went viral in 2024, has been released from prison after serving part of an eight-year sentence for corruption.",
+  tags: [
+    "Baltasar Ebang Engonga",
+    "Equatorial Guinea",
+    "Black Beach Prison",
+    "Corruption",
+    "Viral Videos",
+    "Africa News"
+  ],
+  body: [
+    "<b>Baltasar Ebang Engonga, the former senior government official in Equatorial Guinea who became internationally notorious after hundreds of intimate videos involving him circulated online in 2024, has been released from prison following his conviction for corruption and embezzlement of public funds.</b>",
+    "His lawyer, Angel Mba, confirmed the development to Agence France-Presse (AFP), saying Engonga was released from Black Beach Prison in Malabo on Tuesday, December 15, 2026.",
+    "However, the lawyer did not disclose the circumstances surrounding his release, leaving questions about the legal basis for his early departure from prison.",
+    "Engonga was sentenced in August 2025 to eight years in prison after being found guilty of embezzling public funds. The court also imposed a fine of approximately US$220,000.",
+    "Before his arrest, he served as Director-General of Equatorial Guinea's National Financial Investigation Agency (ANIF). He was initially detained in connection with investigations into the alleged diversion of public funds.",
+    "His case attracted worldwide attention in October 2024 when hundreds of intimate recordings involving him and multiple women emerged and spread across social media platforms. Some of the recordings were reportedly made in government offices.",
+    "The videos triggered widespread controversy in the Central African country and beyond, generating intense public discussion, online reactions and criticism over privacy and the circulation of intimate material.",
+    "Authorities in Equatorial Guinea also took measures to restrict the spread of the recordings, including limiting internet access and the sharing of multimedia content through some platforms.",
+    "Despite the international attention surrounding the recordings, Engonga's imprisonment was linked to the separate financial crime case involving public funds.",
+    "His release comes after approximately 16 months in prison, despite the eight-year sentence imposed in 2025. As of December 18, 2026, Equatorial Guinea's authorities had not publicly explained the circumstances or legal grounds for his release."
+  ]
+},
+  {
   slug: "gwl-to-shutdown-barekese-water-treatment-plant-for-maintenance",
   title: "GWL To Shutdown Barekese Water Treatment Plant For Maintenance",
   category: "News",
