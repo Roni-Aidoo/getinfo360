@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-18 at 09.02.12.jpeg" alt="Baltasar Ebang Engonga Freed From Prison After Corruption Conviction" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-18 at 10.29.12.jpeg" alt="Kofi Akpaloo Faces 18 Counts Over Alleged GH¢3.17m COCOBOD Diversion" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Baltasar Ebang Engonga Freed From Prison After Corruption Conviction</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Baltasar Ebang Engonga, the former Equatorial Guinea official who became internationally known after hundreds of intimate videos went viral in 2024, has been r…</p>
-        <a href="https://getinfoonline.com/news/baltasar-ebang-engonga-freed-from-prison-in-equatorial-guinea.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Kofi Akpaloo Faces 18 Counts Over Alleged GH¢3.17m COCOBOD Diversion</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">LPG leader Percival Kofi Akpaloo has been charged with 18 offences over allegations that he diverted GH¢3.17 million in COCOBOD road contract payments into an…</p>
+        <a href="https://getinfoonline.com/news/kofi-akpaloo-faces-18-counts-over-alleged-ghc3-17m-cocobod-diversion.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

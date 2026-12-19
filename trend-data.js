@@ -9,6 +9,40 @@
 
 const TRENDING = [
   {
+  slug: "kofi-akpaloo-faces-18-counts-over-alleged-ghc3-17m-cocobod-diversion",
+  title: "Kofi Akpaloo Faces 18 Counts Over Alleged GH¢3.17m COCOBOD Diversion",
+  category: "Politics",
+  author: "Info Desk",
+  date: "December 18, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-18 at 10.29.12.jpeg",
+  imageCaption: "Liberal Party of Ghana founder and leader Percival Kofi Akpaloo.",
+  excerpt: "LPG leader Percival Kofi Akpaloo has been charged with 18 offences over allegations that he diverted GH¢3.17 million in COCOBOD road contract payments into an account belonging to a company with a nearly identical name to the intended contractor.",
+  tags: [
+    "Kofi Akpaloo",
+    "Liberal Party of Ghana",
+    "COCOBOD",
+    "GH¢3.17 Million",
+    "Financial Crime",
+    "Money Laundering",
+    "Ghana Judiciary",
+    "ORAL"
+  ],
+  body: [
+    "<b>Founder and leader of the Liberal Party of Ghana (LPG), Percival Kofi Akpaloo, is facing 18 criminal charges over allegations that he diverted GH¢3,169,432.22 belonging to the Ghana Cocoa Board (COCOBOD) through a private company bearing a name almost identical to that of the intended road contractor.</b>",
+    "The charges were filed at the High Court in Accra by the Attorney-General on December 16, 2026, following investigations into payments made under a road construction contract awarded by COCOBOD.",
+    "According to the prosecution's brief facts, COCOBOD awarded POMAA Universal (Gh.) Limited a contract valued at GH¢29,342,157.30 on December 18, 2020, for the upgrading of the Kumaho-Akutuase-Kyenkyehene feeder road.",
+    "The prosecution alleges that Akpaloo subsequently changed the name of one of his private companies to POMAAH Universal (Gh.) Limited, adding the letter 'H' to the original contractor's name.",
+    "The alleged scheme involved eight cheques issued by COCOBOD between December 2022 and June 2024. Although the cheques were made payable to POMAA Universal, prosecutors claim Akpaloo deposited them into an account belonging to POMAAH Universal at First Bank Ghana Limited.",
+    "The eight payments amounted to GH¢3,169,432.22. Prosecutors further allege that Akpaloo provided bank officials with the account details of POMAAH, creating the impression that the receiving account belonged to the contractor named on the cheques.",
+    "The prosecution says the alleged diversion came to light after the director of POMAA Universal approached COCOBOD to demand outstanding payments for work carried out. The Board reportedly indicated that the payments had already been made, prompting further enquiries.",
+    "According to the prosecution, investigations established that the money was subsequently withdrawn and spent, while POMAA Universal did not receive any part of the disputed GH¢3.17 million. COCOBOD was consequently said to remain indebted to the contractor for the outstanding amount.",
+    "The 18 charges comprise eight counts of stealing, eight counts of defrauding by false pretences, one count of wilfully causing financial loss to the State and one count of money laundering.",
+    "Akpaloo was arrested and cautioned on September 3, 2025, according to the prosecution's account. The charges are part of the government's Operation Recover All Loot (ORAL) investigations.",
+    "The allegations have not yet been established in court. Akpaloo is presumed innocent unless proven guilty through the judicial process."
+  ]
+},
+  {
   slug: "baltasar-ebang-engonga-freed-from-prison-in-equatorial-guinea",
   title: "Baltasar Ebang Engonga Freed From Prison After Corruption Conviction",
   category: "International",
