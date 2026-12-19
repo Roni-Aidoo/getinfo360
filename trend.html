@@ -434,6 +434,9 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
         font-size: 11px;
     }
 }
+.pot{
+  color: #1f0c70;
+}
 
 </style>
 </head>
@@ -669,17 +672,40 @@ function escapeHTML(str){
 
 /* body items can be plain paragraphs, "## Heading" -> <h2>, "> Quote" -> <blockquote>.
    Inline <strong> etc. tags in the source data are trusted (author-authored), not user input. */
-function renderBody(bodyArray){
-  return bodyArray.map(item=>{
-    if(item.startsWith('## ')){
+
+function renderBody(bodyArray) {
+  return bodyArray.map(item => {
+
+    // Handle headings
+    if (item.startsWith('## ')) {
       return `<h3>${item.slice(3)}</h3>`;
     }
-    if(item.startsWith('> ')){
+
+    // Handle blockquotes
+    if (item.startsWith('> ')) {
       return `<blockquote>${item.slice(2)}</blockquote>`;
     }
+
+    // Handle clickable links: [visible URL](actual URL)
+    const linkRegex = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g;
+
+    if (linkRegex.test(item)) {
+      linkRegex.lastIndex = 0;
+
+      const formattedText = item.replace(
+        linkRegex,
+        '<a class="pot" href="$2" target="_blank" rel="noopener noreferrer">$1</a>'
+      );
+
+      return `<p>${formattedText}</p>`;
+    }
+
+    // Handle normal paragraphs
     return `<p>${item}</p>`;
+
   }).join('');
 }
+
 
 function renderArticle(){
 function getSlugFromURL() {

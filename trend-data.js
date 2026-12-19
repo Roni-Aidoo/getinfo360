@@ -9,6 +9,41 @@
 
 const TRENDING = [
   {
+  slug: "gis-warns-public-against-fake-ghana-evisa-websites",
+  title: "GIS Warns Public Against Fake Ghana eVisa Websites",
+  category: "News",
+  author: "Info Desk",
+  date: "December 19, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-19 at 03.25.56 copy.jpg",
+  imageCaption: "The Ghana Immigration Service & Ministry of Foriegn Affairs Logo",
+  excerpt: "The Ghana Immigration Service has warned prospective travellers against fraudulent eVisa websites and agents, stressing that evisa.immigration.gov.gh is the only official platform for Ghana's electronic visa applications.",
+  tags: [
+    "Ghana Immigration Service",
+    "Ghana eVisa",
+    "Visa Fraud",
+    "Online Scams",
+    "Travel Advisory",
+    "Ghana",
+    "Immigration"
+  ],
+  body: [
+    "<b>The Ghana Immigration Service (GIS) has cautioned prospective travellers against using unauthorised websites and third-party agents to apply for Ghanaian visas, declaring evisa.immigration.gov.gh as the country's only official electronic visa application portal.</b>",
+    "In a public notice issued on December 19, 2026, the Service warned that it cannot track, verify or provide assistance for visa applications, payments and supporting documents submitted through other websites.",
+    "The warning follows reports that some applicants who used third-party platforms later contacted the Immigration Service seeking assistance to track their applications, make amendments or obtain clarification about their submissions.",
+    "GIS explained that its ability to provide assistance is limited to applications submitted directly through its official portal.",
+    "## Applicants Warned About Financial Risks",
+    "The Service cautioned that individuals who use unofficial platforms risk losing money or exposing their personal information and supporting documents to unauthorised parties.",
+    "It further clarified that additional service or processing fees charged by third-party websites and agents are not collected by or payable to the Ghana Immigration Service.",
+    "Applicants have therefore been advised to carefully verify website addresses before entering personal details, uploading passport information or making payments.",
+    "## Official Portal Offers Application Tracking",
+    "According to GIS, its official eVisa platform provides access to published visa fees, real-time application tracking and visa decisions issued directly by the Immigration Service.",
+    "The portal also provides customer support around the clock to assist applicants with enquiries relating to their submissions.",
+    "The Service is encouraging prospective visitors to Ghana to use only [https://evisa.immigration.gov.gh](https://evisa.immigration.gov.gh) when applying for an electronic visa.",
+    "The warning forms part of efforts to protect travellers from online fraud and ensure that Ghana's electronic visa application process remains secure and accessible."
+  ]
+},
+  {
   slug: "ec-ready-for-ndc-national-elections-police-deploy-over-2000-personnel",
   title: "EC Ready For NDC National Elections As Police Deploy Over 2,000 Personnel",
   category: "Politics",
@@ -52,8 +87,8 @@ const TRENDING = [
   {
   slug: "nia-prepares-for-2027-gh-card-registration-for-children-aged-zero-to-five",
   title: "NIA Prepares For 2027 Ghana Card Registration For Children Aged 0 To 5",
-  category: "Education",
-  author: "National",
+  category: "National",
+  author: "Info Desk",
   date: "December 19, 2026",
   readTime: "2 min read",
   image: "/Assets/WhatsApp Image 2026-12-19 at 03.12.23.jpeg",
