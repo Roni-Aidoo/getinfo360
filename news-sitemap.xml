@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/mtn-teases-something-faster-as-customers-report-5g-signals-across-ghana.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-19T08:00:00.000Z</news:publication_date>
+      <news:title>MTN Teases &apos;Something Faster&apos; As Customers Report 5G Signals Across Ghana</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/gis-warns-public-against-fake-ghana-evisa-websites.html</loc>
     <news:news>
       <news:publication>

@@ -9,6 +9,47 @@
 
 const TRENDING = [
   {
+  slug: "mtn-teases-something-faster-as-customers-report-5g-signals-across-ghana",
+  title: "MTN Teases 'Something Faster' As Customers Report 5G Signals Across Ghana",
+  category: "Technology",
+  author: "Info Desk",
+  date: "December 19, 2026",
+  readTime: "3 min read",
+  image: "/Assets/mtn-5g-phone-screens-x-posts-800x534.webp",
+  imageCaption: "MTN Ghana customers report seeing 5G network indicators on their mobile phones.",
+  excerpt: "MTN Ghana has hinted at an upcoming faster network experience with a cryptic social media post, as customers share screenshots showing 5G signals in parts of the country.",
+  tags: [
+    "MTN Ghana",
+    "5G Network",
+    "Telecommunications",
+    "Mobile Internet",
+    "Ghana Technology",
+    "Digital Connectivity",
+    "5G Rollout"
+  ],
+  body: [
+    "<b>MTN Ghana has sparked excitement among mobile phone users after teasing an upcoming faster network experience, with several customers reporting that their phones are displaying 5G network signals in different parts of the country.</b>",
+    "The telecommunications company, in a post on its official social media account on Saturday, December 19, 2026, wrote: “Something faster is coming. Ghana, are you ready for the next level?”",
+    "The message has generated reactions among subscribers, particularly as screenshots and reports showing 5G indicators on mobile phones have begun circulating online.",
+    "Customers on social media have reported seeing the 5G signal in areas including Accra, Tema, Kumasi, Dansoman, Labadi, Obuasi and parts of the Central Region. Some users have also shared their experiences of switching between 4G/LTE and 5G connections.",
+    "## Is MTN Ghana Rolling Out 5G?",
+    "The recent reports have raised expectations that MTN may be testing or gradually activating its 5G network ahead of a wider commercial rollout.",
+    "However, MTN Ghana has not yet issued a detailed public announcement confirming the extent of the reported network activation, the locations covered or the official date for commercial availability.",
+    "The company's latest teaser has therefore added to speculation that subscribers could soon begin experiencing fifth-generation mobile connectivity.",
+    "## Ghana's 5G Rollout Plans",
+    "The development comes after MTN Ghana secured spectrum licences in the 700 MHz and 3 GHz bands to support the deployment of 5G and other mobile broadband services.",
+    "The National Communications Authority's licensing process opened opportunities for qualified telecommunications operators to acquire spectrum for the next generation of mobile connectivity.",
+    "Communications Minister Samuel Nartey George previously indicated that Ghana was preparing for the introduction of 5G services, with consumers expected to begin accessing the technology around the start of 2027.",
+    "MTN Ghana's Chief Technology Officer, Reuben Opata, has also indicated that the company plans to roll out 5G services in 2027 following the acquisition of the required operating licence.",
+    "## What 5G Means For Phone Users",
+    "5G, which stands for fifth-generation mobile network technology, is designed to provide faster internet speeds, lower response times and greater network capacity compared with previous generations such as 4G.",
+    "For users, the technology could improve video streaming, online gaming, video calls, large file downloads and other activities that require reliable high-speed internet connectivity.",
+    "However, access to 5G depends on several factors, including having a compatible smartphone, being within an area covered by the network and using a SIM and service arrangement supported by the operator.",
+    "While customers are already reporting 5G signals in some locations, the actual coverage, speed and stability of the service will become clearer as MTN provides more details and expands its network.",
+    "For now, the company's message has left subscribers anticipating what it describes as something faster, as attention turns to the next phase of mobile connectivity in Ghana."
+  ]
+},
+  {
   slug: "gis-warns-public-against-fake-ghana-evisa-websites",
   title: "GIS Warns Public Against Fake Ghana eVisa Websites",
   category: "News",

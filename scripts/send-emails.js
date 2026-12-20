@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-19 at 03.25.56 copy.jpg" alt="GIS Warns Public Against Fake Ghana eVisa Websites" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/mtn-5g-phone-screens-x-posts-800x534.webp" alt="MTN Teases &apos;Something Faster&apos; As Customers Report 5G Signals Across Ghana" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">GIS Warns Public Against Fake Ghana eVisa Websites</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Ghana Immigration Service has warned prospective travellers against fraudulent eVisa websites and agents, stressing that evisa.immigration.gov.gh is the on…</p>
-        <a href="https://getinfoonline.com/news/gis-warns-public-against-fake-ghana-evisa-websites.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">MTN Teases &apos;Something Faster&apos; As Customers Report 5G Signals Across Ghana</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">MTN Ghana has hinted at an upcoming faster network experience with a cryptic social media post, as customers share screenshots showing 5G signals in parts of t…</p>
+        <a href="https://getinfoonline.com/news/mtn-teases-something-faster-as-customers-report-5g-signals-across-ghana.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
