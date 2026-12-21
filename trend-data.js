@@ -9,6 +9,46 @@
 
 const TRENDING = [
   {
+  slug: "iran-bans-gta-6-from-shops-and-websites-over-violence-and-nudity",
+  title: "Iran Bans GTA 6 From Shops And Websites Over Violence And Nudity",
+  category: "Technology",
+  author: "Info Desk",
+  date: "December 20, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-20 at 12.03.26.jpeg",
+  imageCaption: "Grand Theft Auto VI, the latest instalment in the popular video game franchise developed by Rockstar Games.",
+  excerpt: "Iranian authorities have prohibited the sale and online distribution of Grand Theft Auto VI, citing concerns over realistic violence, nudity, sexual content, drug use and criminal activity.",
+  tags: [
+    "Iran",
+    "GTA 6",
+    "Grand Theft Auto VI",
+    "Rockstar Games",
+    "Video Games",
+    "Gaming Ban",
+    "Technology",
+    "Censorship"
+  ],
+  body: [
+    "<b>Iran has banned the sale and distribution of Grand Theft Auto VI (GTA 6) through retail shops and websites, citing concerns over violence, nudity, sexual content and other adult-oriented material contained in the popular video game.</b>",
+    "The decision was announced by Reza Ahmadi, Deputy Director for Supervision at Iran's National Foundation for Computer Games, on Saturday, December 19, 2026.",
+    "According to Ahmadi, the Committee for Determining Instances of Criminal Content reviewed the game and prohibited its release and publication through websites and physical retailers across the country.",
+    "## Why Iran Banned GTA 6",
+    "Ahmadi explained that the game contains several elements considered inappropriate under the country's content regulations.",
+    "These include intense and realistic violence, adult jokes and language, nudity, sexual content, drug and alcohol use, unconventional relationships and portrayals of criminal activities.",
+    "The authorities consider these elements unsuitable for children and teenagers, prompting the decision to prevent the game's official distribution in the country.",
+    "## Digital Access Could Make Enforcement Difficult",
+    "Despite the restrictions, enforcing the ban could prove challenging because GTA 6 is available through digital gaming platforms and online console stores.",
+    "Some Iranian gamers had reportedly purchased the game following its global release in November 2026, with copies costing approximately US$100.",
+    "The ban could therefore affect retailers and websites operating within Iran without necessarily preventing every player from accessing the game through international digital platforms.",
+    "## Previous Restrictions On GTA Games",
+    "The decision follows similar restrictions imposed on previous instalments of the Grand Theft Auto franchise in Iran.",
+    "The series, developed by Rockstar Games, has frequently attracted controversy because of its depictions of crime, violence, drugs and sexual content.",
+    "Iran has also restricted other internationally popular video games over cultural, political and security concerns.",
+    "The latest decision adds GTA 6 to the list of internationally recognised games facing distribution restrictions in the country.",
+    "While the franchise continues to attract a large international gaming audience, the Iranian authorities maintain that the content of the latest instalment conflicts with their national content regulations."
+  ]
+},
+  {
   slug: "know-the-newly-elected-executives-of-ndc",
   title: "Know The Newly Elected Executives Of NDC",
   category: "Politics",
