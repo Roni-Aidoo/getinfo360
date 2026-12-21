@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/know-the-newly-elected-executives-of-ndc.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-20T08:00:00.000Z</news:publication_date>
+      <news:title>Know The Newly Elected Executives Of NDC</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/mtn-teases-something-faster-as-customers-report-5g-signals-across-ghana.html</loc>
     <news:news>
       <news:publication>
@@ -43,83 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-19T08:00:00.000Z</news:publication_date>
       <news:title>NIA Prepares For 2027 Ghana Card Registration For Children Aged 0 To 5</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/waec-releases-2026-wassce-private-candidates-second-series-results.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
-      <news:title>WAEC Releases 2026 WASSCE Private Candidates Second Series Results</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/kofi-akpaloo-faces-18-counts-over-alleged-ghc3-17m-cocobod-diversion.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
-      <news:title>Kofi Akpaloo Faces 18 Counts Over Alleged GH¢3.17m COCOBOD Diversion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/baltasar-ebang-engonga-freed-from-prison-in-equatorial-guinea.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
-      <news:title>Baltasar Ebang Engonga Freed From Prison After Corruption Conviction</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/gwl-to-shutdown-barekese-water-treatment-plant-for-maintenance.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
-      <news:title>GWL To Shutdown Barekese Water Treatment Plant For Maintenance</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/asiama-urges-public-to-feel-signature-on-new-cedi-notes-to-detect-counterfeits.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
-      <news:title>Asiama Urges Public To Feel Signature On New Cedi Notes To Detect Counterfeits</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/electricity-workers-stage-nationwide-protest-against-private-sector-participation.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
-      <news:title>Electricity Workers Stage Nationwide Protest Against Private Sector Participation</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/four-arrested-over-alleged-planned-robbery-at-adansi-mining-site.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-18T08:00:00.000Z</news:publication_date>
-      <news:title>Four Arrested Over Alleged Planned Robbery At Adansi Mining Site</news:title>
     </news:news>
   </url>
   <url>

@@ -70,6 +70,13 @@ const TEAM = [
     image: "/Assets/p1.png",
     bio: "Curitis is a team writer with getinfoonline"
   },
+  {
+    name: "AC Pen Art",
+    role: "Team Writer",
+    category: "Reporters",
+    image: "/Assets/p1.png",
+    bio: "AC Pen Art is an artist whose passion for drawing is driven by his desire to transform ordinary images into lifelike works of art. Contact: +233 20 974 7324"
+  },
  
 
   // ---------------- Contributors ----------------

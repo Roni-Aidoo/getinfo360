@@ -46,6 +46,20 @@ const QUOTES = [
    - alt:      accessibility text (falls back to title if omitted)
 */
 const ARTS = [
+   {
+  slug: "art-speak-sunday-december-12-ac-pen-art",
+  title: "Art Speak: Sunday, December 12-AC Pen Art",
+  category: "Arts",
+  author: "AC Pen Art",
+  date: "December 20, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-20 at 07.33.09.jpeg",
+  excerpt: "",
+  body: [
+    "",
+   
+  ]
+},
 
   {
   slug: "ac-pen-arts-joins-getinfo-onlines-arts-speak",
