@@ -4,13 +4,13 @@
 <script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6699341794407199" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="Shortcut icon" type="x-icon" href="../Assets\g.png?v=v36-20261220-200517">
+<link rel="Shortcut icon" type="x-icon" href="../Assets\g.png?v=v51-20261221-134840">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;family=Public+poppins:wght@400;500;600;700;800&amp;family=IBM+Plex+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
 
 
 <meta name="theme-color" content="#0F3D2E">
-<link rel="icon" href="/favicon.ico?v=v36-20261220-200517">
+<link rel="icon" href="/favicon.ico?v=v51-20261221-134840">
 
 <title id="meta-title">NAGRAT To Government: Don’t Keep Teachers In The Dark If Deadline Will Fail | Getinfo Online</title>
 <meta name="description" id="meta-description" content="The National Association of Graduate Teachers (NAGRAT) has urged the government to communicate early with teachers if it becomes clear that the September 2026 deadline for resolving outstanding promo…">
@@ -456,15 +456,48 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
 
 }
 
+/* ---------- IN-ARTICLE ADS ---------- */
+.ad-slot{
+  margin:2rem 0;
+  padding:12px;
+  
+  
+  
+  text-align:center;
+}
+.ad-slot .ad-label{
+  display:block;
+  font-family:var(--font-mono);
+  font-size:10px;
+  letter-spacing:.1em;
+  text-transform:uppercase;
+  color:var(--ink-soft);
+  margin-bottom:8px;
+}
+.ad-slot a{ display:block; }
+.ad-slot img{
+  width:100%;
+  max-height:320px;
+  object-fit:contain;
+  margin:0 auto;
+ 
+}
+.ad-slot .ad-cta{
+  display:inline-flex; align-items:center; gap:6px;
+  margin-top:10px;
+  font-size:.8rem; font-weight:700;
+  color:var(--brand);
+}
+
 </style>
-<meta name="build-version" content="v36-20261220-200517"></head>
+<meta name="build-version" content="v51-20261221-134840"></head>
 <body>
 
 <!-- ================= APP BAR ================= -->
 <header class="appbar" id="appbar">
   <div class="container appbar-inner">
     <a href="../index.html" class="brand-mark">
-      <img id="site-logo" src="../Assets/GETORI.png?v=v36-20261220-200517" alt="Getinfo Online">
+      <img id="site-logo" src="../Assets/GETORI.png?v=v51-20261221-134840" alt="Getinfo Online">
     </a>
 
     <nav class="desktop-nav">
@@ -512,7 +545,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
         <span><span id="art-des">—</span></span>
         <br>
         <div class="article-meta">
-          <span class="author" style="margin-top: 13px;">By: <div class="pro"><img id="" src="../Assets/p1.png?v=v36-20261220-200517" alt=""></div><b><span id="art-author">—</span></b></span>
+          <span class="author" style="margin-top: 13px;">By: <div class="pro"><img id="" src="../Assets/p1.png?v=v51-20261221-134840" alt=""></div><b><span id="art-author">—</span></b></span>
           <div class="metas">
           <span>Published: <span id="art-date">—</span></span>
           <span>|<span id="art-readtime">—</span></span>
@@ -674,10 +707,11 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
 <!-- Article data (shared across pages) -->
 
 
-<script src="/articles-data.js?v=v36-20261220-200517"></script>
-<script src="/Stories-data.js?v=v36-20261220-200517"></script>
-<script src="/trend-data.js?v=v36-20261220-200517"></script>
-<script src="/team-data.js?v=v36-20261220-200517"></script>
+<script src="/articles-data.js?v=v51-20261221-134840"></script>
+<script src="/Stories-data.js?v=v51-20261221-134840"></script>
+<script src="/trend-data.js?v=v51-20261221-134840"></script>
+<script src="/team-data.js?v=v51-20261221-134840"></script>
+ <script src="/ads-data.js?v=v51-20261221-134840"></script>
 <script>
   /* Worker URL for the view counter — declared up top so it's available
    before renderArticle() (called below) triggers initViewCounter(). */
@@ -707,7 +741,7 @@ function renderBody(bodyArray) {
     }
 
     // Handle clickable links: [visible URL](actual URL)
-    const linkRegex = /\[([^\]]+)\]\((https?:\/\/[^)]+)\)/g;
+    const linkRegex = /\[([^\]]+)\]\(((?:https?:\/\/|mailto:)[^)]+)\)/g;
 
     if (linkRegex.test(item)) {
       linkRegex.lastIndex = 0;
@@ -724,6 +758,119 @@ function renderBody(bodyArray) {
     return `<p>${item}</p>`;
 
   }).join('');
+}
+
+
+/* ================================================================
+   IN-ARTICLE ADS
+   ================================================================ */
+function shuffleArray(arr){
+  const a = arr.slice();
+  for(let i = a.length - 1; i > 0; i--){
+    const j = Math.floor(Math.random() * (i + 1));
+    [a[i], a[j]] = [a[j], a[i]];
+  }
+  return a;
+}
+
+/* WhatsApp wins if present, otherwise email. Returns {href, type} or null. */
+function buildAdLink(ad){
+  const defaultMsg = `Hello ${ad.name || ''}, I saw your ad on Getinfo Online and I'm interested.`;
+
+  // 1. Any website / page
+  if(ad.link){
+    let url = String(ad.link).trim();
+    if(!/^https?:\/\//i.test(url)) url = 'https://' + url;   // allow "example.com" without https
+    try{
+      const u = new URL(url);
+      if(u.protocol === 'http:' || u.protocol === 'https:'){
+        return { type: 'link', href: u.href };
+      }
+    }catch(e){ /* invalid URL, fall through to the next option */ }
+  }
+
+  // 2. WhatsApp
+  if(ad.whatsapp){
+    const num = String(ad.whatsapp).replace(/\D/g, '');
+    if(num){
+      return {
+        type: 'whatsapp',
+        href: `https://wa.me/${num}?text=${encodeURIComponent(ad.message || defaultMsg)}`
+      };
+    }
+  }
+
+  // 3. Email
+  if(ad.email){
+    const subject = ad.subject || 'Enquiry from Getinfo Online';
+    return {
+      type: 'email',
+      href: `mailto:${ad.email}?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(ad.message || defaultMsg)}`
+    };
+  }
+
+  return null;
+}
+
+function createAdElement(ad){
+  const link = buildAdLink(ad);
+  if(!link) return null;
+
+  const wrap = document.createElement('div');
+  wrap.className = 'ad-slot';
+
+  const label = document.createElement('span');
+  label.className = 'ad-label';
+  label.textContent = 'Advertisement';
+
+  const a = document.createElement('a');
+  a.href = link.href;
+  a.rel = 'sponsored noopener noreferrer';
+  if(link.type === 'whatsapp' || link.type === 'link') a.target = '_blank';
+  a.setAttribute('aria-label', 'Contact ' + (ad.name || 'advertiser'));
+
+  const img = document.createElement('img');
+  img.src = ad.image;
+  img.alt = ad.name || 'Advertisement';
+  img.loading = 'lazy';
+  // if an ad image fails to load, remove the whole slot instead of showing a broken box
+  img.onerror = () => wrap.remove();
+
+  const cta = document.createElement('span');
+  cta.className = 'ad-cta';
+  cta.innerHTML =
+  link.type === 'whatsapp' ? '' :
+  link.type === 'email'    ? '' :
+                             '';
+  a.appendChild(img);
+  a.appendChild(cta);
+  wrap.appendChild(label);
+  wrap.appendChild(a);
+  return wrap;
+}
+
+/* Inserts ads between paragraphs.
+   firstAfter: show the first ad after this many paragraphs
+   every:      then one more ad every N paragraphs
+   maxAds:     hard cap per article */
+function injectAds(container, { firstAfter = 2, every = 3, maxAds = 3 } = {}){
+  if(typeof ADS === 'undefined' || !Array.isArray(ADS) || !container) return;
+
+  const pool = shuffleArray(
+    ADS.filter(ad => ad.active !== false && ad.image && (ad.link || ad.whatsapp || ad.email))
+  );
+  if(!pool.length) return;
+
+  const paragraphs = Array.from(container.children).filter(el => el.tagName === 'P');
+  let adIndex = 0;
+
+  for(let pos = firstAfter; pos < paragraphs.length; pos += every){
+    if(adIndex >= pool.length || adIndex >= maxAds) break;   // no repeats in the same article
+    const el = createAdElement(pool[adIndex]);
+    if(!el) { adIndex++; continue; }
+    paragraphs[pos - 1].insertAdjacentElement('afterend', el);
+    adIndex++;
+  }
 }
 
 
@@ -762,6 +909,7 @@ const slug = getSlugFromURL();
   document.getElementById('art-image').alt = article.title;
   document.getElementById('art-caption').textContent = article.imageCaption || 'Getinfo Online';
   document.getElementById('art-body').innerHTML = renderBody(article.body);
+  injectAds(document.getElementById('art-body')); 
 
   const maker = document.getElementById('art-author');
 maker.innerHTML = `<a href="../profile.html?name=${encodeURIComponent(article.author)}">${escapeHTML(article.author)}</a>`;

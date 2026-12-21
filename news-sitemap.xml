@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/csa-warns-of-critical-microsoft-iis-asp-net-vulnerability-nemesiis.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:00:00.000Z</news:publication_date>
+      <news:title>CSA Warns Of Critical Microsoft IIS And ASP.NET Vulnerability</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/ato-forson-outlines-plan-to-build-full-textile-and-garment-value-chain-in-ghana.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:00:00.000Z</news:publication_date>
+      <news:title>Ato Forson Outlines Plan To Build Full Textile And Garment Value Chain In Ghana</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/donald-yeboah-jailed-for-killing-mother-leticia-brobbey-in-london.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-21T08:00:00.000Z</news:publication_date>
+      <news:title>Ghanaian Donald Yeboah Jailed 7 Years And 4 Months For Killing Mother In London</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/iran-bans-gta-6-from-shops-and-websites-over-violence-and-nudity.html</loc>
     <news:news>
       <news:publication>
@@ -24,50 +57,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://getinfoonline.com/news/mtn-teases-something-faster-as-customers-report-5g-signals-across-ghana.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:00:00.000Z</news:publication_date>
-      <news:title>MTN Teases &apos;Something Faster&apos; As Customers Report 5G Signals Across Ghana</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/gis-warns-public-against-fake-ghana-evisa-websites.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:00:00.000Z</news:publication_date>
-      <news:title>GIS Warns Public Against Fake Ghana eVisa Websites</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/ec-ready-for-ndc-national-elections-police-deploy-over-2000-personnel.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:00:00.000Z</news:publication_date>
-      <news:title>EC Ready For NDC National Elections As Police Deploy Over 2,000 Personnel</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/nia-prepares-for-2027-gh-card-registration-for-children-aged-zero-to-five.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:00:00.000Z</news:publication_date>
-      <news:title>NIA Prepares For 2027 Ghana Card Registration For Children Aged 0 To 5</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://getinfoonline.com/news/uae-candidate-lana-nusseibeh-seeks-ghanas-support-for-un-secretary-general-position.html</loc>
     <news:news>
       <news:publication>
@@ -76,17 +65,6 @@
       </news:publication>
       <news:publication_date>2027-12-17T08:00:00.000Z</news:publication_date>
       <news:title>UAE&apos;s UN Secretary-General Candidate Lana Nusseibeh Seeks Ghana&apos;s Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/articles/johnson-asiedu-nketiah-ends-journey-as-ndc-party-executive.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-19T08:00:00.000Z</news:publication_date>
-      <news:title>Johnson Asiedu Nketiah Ends His Journey As NDC Party Executive Today: A Look At His 21-Year Leadership And Legacy</news:title>
     </news:news>
   </url>
 </urlset>
