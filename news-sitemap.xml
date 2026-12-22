@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/jema-gas-tanker-explosion-death-toll-rises-to-four-27-still-hospitalised.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:00:00.000Z</news:publication_date>
+      <news:title>Jema Gas Tanker Explosion Death Toll Rises To Four, 27 Still Hospitalised</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/court-declines-arrest-warrant-for-lpg-founder-kofi-akpaloo.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:00:00.000Z</news:publication_date>
+      <news:title>Court Declines Arrest Warrant For LPG Founder Kofi Akpaloo</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/nigeria-shuts-border-crossings-after-influx-of-arabs-expelled-from-niger.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:00:00.000Z</news:publication_date>
+      <news:title>Nigeria Shuts Border Crossings After Influx Of Arabs Expelled From Niger</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/npa-suspends-operations-at-jp-fuel-station-ajiringanor-over-reckless-driving.html</loc>
     <news:news>
       <news:publication>
