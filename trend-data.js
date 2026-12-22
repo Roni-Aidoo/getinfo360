@@ -9,6 +9,51 @@
 
 const TRENDING = [
   {
+  slug: "china-reports-three-mers-coronavirus-cases-including-one-death-as-who-investigates",
+  title: "China Reports Three MERS Coronavirus Cases, Including One Death, As WHO Investigates",
+  category: "World News",
+  author: "Info Desk",
+  date: "December 21, 2026",
+  readTime: "3 min read",
+  image: "/Assets/IMG_c17e3b4f-69d4-4d88-ae3f-0a086022f1db.jpg",
+  imageCaption: "The World Health Organization is monitoring three confirmed cases of MERS coronavirus reported in Urumqi, China.",
+  excerpt: "China has reported three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV), including one death, in Urumqi. The WHO says investigations are ongoing, with no secondary infections detected among contacts who have completed follow-up.",
+  tags: [
+    "China",
+    "MERS Coronavirus",
+    "MERS-CoV",
+    "World Health Organization",
+    "WHO",
+    "Urumqi",
+    "Health",
+    "Disease Outbreak",
+    "Public Health"
+  ],
+  body: [
+    "<b>China has reported three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV), including one death, in the north-western city of Urumqi, prompting ongoing investigations by the World Health Organization (WHO).</b>",
+    "The WHO said China's National Disease Control and Prevention Administration notified it of the infections on December 18, 2026, after the cases were confirmed in Xinjiang.",
+    "According to the global health agency, all three patients were over 50 years old and had underlying medical conditions. None of them were healthcare or care workers.",
+    "## No Secondary Infections Detected So Far",
+    "The WHO said Chinese authorities have identified 367 contacts linked to the three confirmed cases, including close and other contacts.",
+    "As of December 16, 281 contacts had completed a 14-day medical observation period. No secondary infections had been detected among contacts who completed follow-up, while investigations and monitoring of the remaining contacts continued.",
+    "Authorities have also reported that no direct epidemiological link has so far been established between the three patients.",
+    "The patients reportedly had no history of international travel or travel outside Urumqi during the 14 days before developing symptoms. They also did not report contact with known MERS patients, camels or camel-derived products.",
+    "## Source Of Infections Remains Unknown",
+    "The source of the infections has not yet been established, with investigations continuing into possible exposures and transmission pathways.",
+    "The WHO noted that two of the patients were admitted to the same hospital but stayed on different floors and reportedly did not share healthcare or cleaning personnel.",
+    "Genetic analysis of the virus from the deceased patient found a high degree of similarity to MERS-CoV sequences previously identified in camels. However, the WHO cautioned that this finding alone does not establish the source of infection or a direct link to any particular location.",
+    "## What Is MERS Coronavirus?",
+    "Middle East respiratory syndrome, commonly known as MERS, is a viral respiratory illness caused by the MERS coronavirus.",
+    "According to the WHO, the virus is primarily transmitted to humans through contact with infected dromedary camels. Human-to-human transmission can also occur, particularly in healthcare settings where infection prevention and control measures are insufficient.",
+    "The illness can cause fever, cough and breathing difficulties, and may develop into severe respiratory disease, particularly among people with underlying health conditions.",
+    "The WHO's latest global risk assessment, published in January 2026, classified the overall risk associated with MERS-CoV as moderate.",
+    "## WHO Continues To Monitor The Situation",
+    "The WHO said it will update its risk assessment based on findings from the ongoing investigations in China.",
+    "China previously reported an imported MERS-CoV case in May 2015, which was linked to a healthcare-associated outbreak in South Korea.",
+    "The agency has emphasised that investigations into the latest cases are continuing and that the absence of detected secondary infections among contacts who completed follow-up does not rule out the possibility of additional cases or previously undetected transmission."
+  ]
+},
+  {
   slug: "csa-warns-of-critical-microsoft-iis-asp-net-vulnerability-nemesiis",
   title: "CSA Warns Of Critical Microsoft IIS And ASP.NET Vulnerability",
   category: "Technology",

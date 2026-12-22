@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/IMG_627592fe-b497-49ea-8225-60ceb24a3766.jpg" alt="CSA Warns Of Critical Microsoft IIS And ASP.NET Vulnerability" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/IMG_c17e3b4f-69d4-4d88-ae3f-0a086022f1db.jpg" alt="China Reports Three MERS Coronavirus Cases, Including One Death, As WHO Investigates" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">CSA Warns Of Critical Microsoft IIS And ASP.NET Vulnerability</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Ghana&apos;s Cyber Security Authority has warned organisations about a critical Microsoft IIS and ASP.NET vulnerability identified as CVE-2026-142748, which could a…</p>
-        <a href="https://getinfoonline.com/news/csa-warns-of-critical-microsoft-iis-asp-net-vulnerability-nemesiis.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">China Reports Three MERS Coronavirus Cases, Including One Death, As WHO Investigates</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">China has reported three laboratory-confirmed cases of Middle East respiratory syndrome coronavirus (MERS-CoV), including one death, in Urumqi. The WHO says in…</p>
+        <a href="https://getinfoonline.com/news/china-reports-three-mers-coronavirus-cases-including-one-death-as-who-investigates.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
