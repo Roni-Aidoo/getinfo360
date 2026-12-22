@@ -9,6 +9,45 @@
 
 const TRENDING = [
   {
+  slug: "npa-suspends-operations-at-jp-fuel-station-ajiringanor-over-reckless-driving",
+  title: "NPA Suspends Operations At JP Fuel Station In Ajiringanor Over Reckless Driving",
+  category: "News",
+  author: "Info Desk",
+  date: "December 22, 2026",
+  readTime: "3 min read",
+  image: "/Assets/VideoCapture_20261222-140326.jpg",
+  imageCaption: "Scene of Reckless Driving.",
+  excerpt: "The National Petroleum Authority has suspended operations at JP Fuel Station in Ajiringanor after videos showing reckless and dangerous vehicle manoeuvres within the station's forecourt circulated on social media.",
+  tags: [
+    "National Petroleum Authority",
+    "NPA",
+    "JP Fuel Station",
+    "Ajiringanor",
+    "Reckless Driving",
+    "Fuel Station Safety",
+    "Petroleum Industry",
+    "Ghana"
+  ],
+  body: [
+    "<b>The National Petroleum Authority (NPA) has suspended operations at JP Fuel Station in Ajiringanor following an incident involving reckless and dangerous vehicle manoeuvres within the station's forecourt.</b>",
+    "In a public notice issued on Tuesday, December 22, 2026, the Authority said it had taken enforcement action against the operators of the fuel station after videos of the incident circulated widely on social media.",
+    "The NPA described the conduct as a significant safety risk to customers, employees and members of the general public, particularly because of the presence of highly flammable petroleum products at the facility.",
+    "## NPA Locks Down Fuel Station",
+    "As part of its enforcement measures, the Authority has suspended the station from loading petroleum products and receiving product consignments.",
+    "The station has also been locked with the NPA's official locking seals pending further investigations and regulatory action.",
+    "The enforcement action means the facility cannot continue its normal petroleum retail operations while the suspension remains in force.",
+    "## NPA Warns Against Dangerous Driving At Fuel Stations",
+    "The Authority has reminded the public and operators of petroleum retail outlets that fuel station forecourts are high-risk environments requiring strict adherence to safety protocols.",
+    "It specifically warned against reckless driving, including performing doughnut manoeuvres and other dangerous vehicle stunts within fuel station premises.",
+    "According to the NPA, such activities could potentially trigger fires or explosions because of the presence of flammable petroleum products.",
+    "The Authority stressed that such conduct would not be tolerated at fuel stations.",
+    "## Commitment To Petroleum Safety",
+    "The NPA reaffirmed its commitment to safeguarding lives, protecting property and ensuring strict compliance with safety standards across Ghana's petroleum downstream industry.",
+    "The Authority's action follows growing concerns over the dangers associated with reckless vehicle manoeuvres at fuel stations, where even a minor incident could expose customers, workers and nearby residents to serious risks.",
+    "Further regulatory action is expected to depend on the outcome of investigations into the incident."
+  ]
+},
+  {
   slug: "china-reports-three-mers-coronavirus-cases-including-one-death-as-who-investigates",
   title: "China Reports Three MERS Coronavirus Cases, Including One Death, As WHO Investigates",
   category: "World News",

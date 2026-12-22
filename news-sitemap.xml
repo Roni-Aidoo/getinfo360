@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/npa-suspends-operations-at-jp-fuel-station-ajiringanor-over-reckless-driving.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-22T08:00:00.000Z</news:publication_date>
+      <news:title>NPA Suspends Operations At JP Fuel Station In Ajiringanor Over Reckless Driving</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/china-reports-three-mers-coronavirus-cases-including-one-death-as-who-investigates.html</loc>
     <news:news>
       <news:publication>
@@ -43,28 +54,6 @@
       </news:publication>
       <news:publication_date>2026-12-21T08:00:00.000Z</news:publication_date>
       <news:title>Ghanaian Donald Yeboah Jailed 7 Years And 4 Months For Killing Mother In London</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/iran-bans-gta-6-from-shops-and-websites-over-violence-and-nudity.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:00:00.000Z</news:publication_date>
-      <news:title>Iran Bans GTA 6 From Shops And Websites Over Violence And Nudity</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/know-the-newly-elected-executives-of-ndc.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-20T08:00:00.000Z</news:publication_date>
-      <news:title>Know The Newly Elected Executives Of NDC</news:title>
     </news:news>
   </url>
   <url>
