@@ -9,6 +9,64 @@
 
 const TRENDING = [
   {
+  slug: "catherine-pollard-becomes-first-woman-to-lead-un-as-caretaker-secretary-general",
+  title: "Catherine Pollard Becomes First Woman To Lead UN As Caretaker Secretary-General",
+  category: "International",
+  author: "Info Desk",
+  date: "December 24, 2026",
+  readTime: "3 min read",
+  image: "/Assets/CP.jfif",
+  imageCaption: "Catherine Pollard",
+  excerpt: "Guyanese diplomat Catherine Pollard has been appointed caretaker Secretary-General of the United Nations, making history as the first woman to lead the organisation.",
+  tags: ["Catherine Pollard", "United Nations", "UN Secretary-General", "Guyana", "International News", "Women in Leadership"],
+  body: [
+    "<b>Guyanese diplomat Catherine Pollard has been appointed caretaker Secretary-General of the United Nations, becoming the first woman to lead the global organisation in its 81-year history.</b>",
+    "The 193-member UN General Assembly approved Pollard's appointment on Wednesday, December 23, following a recommendation by the Security Council to have her oversee the organisation for two months, from January 1 to February 28, 2027.",
+    "Her appointment comes after the Security Council struggled for months to agree on a permanent successor to outgoing Secretary-General António Guterres, whose second five-year term ends on December 31, 2026.",
+    "## A Historic Appointment",
+    "The Security Council adopted Resolution 2846 by acclamation on December 21, recommending Pollard for the temporary position. The General Assembly subsequently approved the recommendation, ensuring continuity in the UN's leadership while discussions over a permanent successor continue.",
+    "Pollard's appointment marks a historic moment for women in international diplomacy, as no woman has previously occupied the position of UN Secretary-General, even temporarily.",
+    "## Who Is Catherine Pollard?",
+    "Pollard is a senior United Nations official from Guyana who joined the organisation in 1989. She currently serves as Under-Secretary-General for Management Strategy, Policy and Compliance, overseeing important administrative, management and budget-related responsibilities.",
+    "Throughout her career, she has held senior positions in areas including peacekeeping, human resources, financial management and General Assembly affairs.",
+    "Her extensive experience within the UN system is expected to support the organisation's operations during the leadership transition.",
+    "## Not Eligible For Permanent Position",
+    "Although Pollard will temporarily lead the United Nations, the Security Council's resolution expressly states that she cannot be considered for appointment as the next permanent Secretary-General under the caretaker arrangement.",
+    "The Security Council is expected to continue consultations to identify a permanent successor to Guterres while Pollard oversees the organisation during the two-month period.",
+    "Her appointment represents a significant milestone in the history of the United Nations and international leadership."
+  ]
+},
+{
+  slug: "russian-strikes-kill-at-least-seven-in-kyiv-ahead-of-christmas-ceasefire",
+  title: "Russian Strikes Kill At Least Seven In Kyiv Ahead Of Christmas Ceasefire",
+  category: "International",
+  author: "Info Desk",
+  date: "December 24, 2026",
+  readTime: "3 min read",
+  image: "/Assets/kyiv.jfif",
+  imageCaption: "Scene of the Event",
+  excerpt: "Russian missile and drone attacks across Ukraine have killed civilians, damaged infrastructure and disrupted essential services ahead of a planned Christmas ceasefire.",
+  tags: ["Russia", "Ukraine", "Kyiv", "Christmas Ceasefire", "Volodymyr Zelenskyy", "International News"],
+  body: [
+    "<b>Russian missile and drone strikes have killed civilians and caused widespread damage across Ukraine, including the capital Kyiv, ahead of a planned Christmas ceasefire between Moscow and Kyiv.</b>",
+    "Ukrainian authorities initially reported that at least seven people had been killed in the attacks, with several others injured. Subsequent reports placed the overall death toll across Ukraine at at least 20, including casualties in Kyiv and the southern city of Zaporizhzhia.",
+    "In Kyiv, the strikes damaged residential buildings, transport infrastructure and other facilities. Emergency services were deployed to affected areas as authorities dealt with fires, casualties and damage to public infrastructure.",
+    "## Essential Services Disrupted",
+    "The attacks also affected electricity, heating and water supplies in parts of Kyiv, leaving residents facing additional difficulties during the winter season.",
+    "Ukrainian President Volodymyr Zelenskyy said Russia had launched missiles and hundreds of drones during the assault, targeting energy, logistics and other infrastructure.",
+    "The International Committee of the Red Cross also reported damage to its delegation building in Kyiv following a drone strike. The organisation condemned the incident and reiterated that humanitarian facilities and civilians must be protected under international humanitarian law.",
+    "## Christmas Ceasefire",
+    "The attacks came ahead of a 48-hour Christmas ceasefire agreed to by Russia and Ukraine following diplomatic efforts involving the United States.",
+    "The temporary truce was scheduled to begin on December 23 and continue through December 25. It forms part of planned holiday pauses intended to reduce hostilities during Christmas and other celebrations.",
+    "Russia's Defence Ministry later said its forces would observe the ceasefire, while both sides indicated they would respond to alleged violations.",
+    "## International Reactions",
+    "The attacks have drawn renewed criticism from Ukraine and international observers, particularly over the reported damage to civilian infrastructure and humanitarian facilities.",
+    "Canada also summoned Russia's ambassador following damage to a residential building in Kyiv housing Canadian diplomatic personnel. Canadian officials said their personnel were safe.",
+    "The latest strikes have raised further concerns about the prospects of maintaining the temporary ceasefire as the war between Russia and Ukraine continues."
+  ]
+}
+  ,
+  {
   slug: "contractors-raise-alarm-over-illegal-mining-near-accra-kumasi-bypass-project",
   title: "Contractors Raise Alarm Over Illegal Mining Near Accra-Kumasi Bypass Project",
   category: "News",
@@ -1404,7 +1462,7 @@ const TRENDING = [
   body: [
     "<b>The Students Loan Trust Fund (SLTF) has processed payments totalling GH¢36,895,549.34 for 13,924 verified applicants across the country since the commencement of disbursements for the 2026/2027 academic year in November 2026.</b>",
     "In a press release dated December 16, 2026, the Fund provided an update on its student financing interventions, outlining the number of beneficiaries under its various support programmes.",
-    "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-16 at 12.27.13.jpeg\" ",
+    "\<div class=\"EVi\"><img src=\"/Assets/WhatsApp Image 2026-12-16 at 12.27.13.jpeg\" ",
     "According to the SLTF, the payments cover four major interventions: 402 beneficiaries under the No Academic Fees Policy, 484 persons under the Free Tertiary Education for Persons with Disabilities programme, 11,877 beneficiaries under the Regular Student Loan scheme, and 1,161 recipients under the Student Loan Plus programme.",
     "The Fund explained that disbursements are being made on a rolling basis and remain subject to the required validation processes, including confirmation of students' enrolment by their respective tertiary institutions.",
     "However, recent technical challenges affecting internet banking services have slowed the payment process. The SLTF disclosed that its banking partner, GCB Bank PLC, has consequently resorted to manually processing payments, resulting in longer-than-usual processing times.",
@@ -2908,7 +2966,7 @@ const TRENDING = [
     body: [
       "<b>President John Dramani Mahama has dissolved the governing boards of nine state institutions with immediate effect.\n\nThe directive forms part of measures by the government to reorganise the leadership and governance structures of key state-owned institutions.</b>",
       "Among the institutions affected are the Ghana National Petroleum Corporation (GNPC), Bulk Oil Storage and Transportation Company Limited (BOST), Volta Aluminium Company Limited (VALCO), Ghana Post Company Limited and Consolidated Bank Ghana Limited (CBG).\n\nThe others are Prestea Sankofa Gold Limited, TDC Ghana Limited, the Road Maintenance Trust Fund and the National Sports Authority (NSA).",
-       "<div class=\"EV\"><img src=\"/Assets/Ep.jfif\" alt=\"letter1\" ></div><br><br><br>",
+       "<div class=\"EVi\"><img src=\"/Assets/Ep.jfif\" alt=\"letter1\" ></div><br><br><br>",
       "A communication from the Office of the President directed the affected institutions to take the necessary steps to formally notify members of the dissolved boards of the decision.\n\nDespite the dissolution, the institutions are expected to continue their normal operations under their respective management teams until new governing boards are appointed.",
       "The management of the affected institutions has also been directed to refrain from taking major policy, financial or contractual decisions that require board approval without obtaining the necessary authorisation.\n\nThe Presidency is expected to reconstitute the boards in due course.",
       "President Mahama has meanwhile expressed appreciation to members of the dissolved boards for their service and contributions during their respective tenures."
@@ -3769,7 +3827,7 @@ const TRENDING = [
     body: [
       "US President Donald Trump has confirmed that he secretly switched planes while leaving Turkey following the NATO summit in July, saying the decision was made because of a potential security threat.\n\nTrump said he followed instructions from the US Secret Service and military officials, who believed the aircraft he was originally scheduled to use faced a greater risk. The revelation has since raised questions about the nature of the threat and the extraordinary security measures taken to protect the president.",
       "According to reports, Trump was discreetly moved from Air Force One to a smaller US military aircraft at Ankara airport. The transfer was reportedly carried out using a catering truck, allowing the president to leave without attracting attention.\n\nThe original aircraft was reportedly left to continue as a decoy, with members of the White House staff, security personnel and journalists still aboard. Trump later described the decision as a security precaution and said he regularly receives threats.\n\nUS media reports have linked the operation to concerns about a possible threat from Iran, although the full intelligence behind the decision has not been publicly disclosed. Reuters reported that the operation was organised by the Secret Service and military authorities after concerns about Trump's safety.",
-      "<div class=\"EV\"><img src=\"/Assets/te.jfif\" alt=\"letter1\" ></div><br><br><br><br><br><br>",
+      "<div class=\"EVi\"><img src=\"/Assets/te.jfif\" alt=\"letter1\" ></div><br><br><br><br><br><br>",
       "The unusual operation took place against the backdrop of heightened tensions between Washington and Tehran. Reports said Iranian threats and the security situation in the region were among the factors considered by US officials.\n\nTrump, however, acknowledged that the alternative aircraft may itself have faced risks, but said he relied on the judgement of his security and military teams.\n\nThe revelation has attracted considerable attention because presidential movements are normally surrounded by extensive security arrangements, while the president's travelling press corps is usually kept informed of his movements.",
       "The incident highlights the extraordinary lengths security agencies can take to protect a sitting US president when intelligence indicates a potential threat. It also underscores the continuing tensions between the United States and Iran and the security challenges facing American officials travelling abroad."
     ]
@@ -3952,7 +4010,7 @@ const TRENDING = [
       "The application comes barely days after Wontumi was convicted and sentenced by the High Court in a case involving illegal mining-related offences. He is currently serving his sentence at the Nsawam Medium Security Prison while awaiting the outcome of the legal processes initiated by his defence team.",
       "In the motion filed before the Criminal Division of the High Court, Wontumi's lawyers argue that their client has substantial grounds of appeal with a high likelihood of success. They contend that the appeal raises serious legal and factual issues that merit careful consideration by the appellate court.\nThe defence is also urging the court to exercise its discretionary powers to grant bail, insisting that Wontumi poses no flight risk and has demonstrated his willingness to comply with all judicial proceedings throughout the trial. According to the application, he is prepared to satisfy any conditions the court may impose if granted temporary release.",
       "The motion was filed pursuant to the relevant provisions of Ghana's Criminal and Other Offences (Procedure) Act and the Courts Act, which empower the High Court to grant bail to convicted persons in appropriate circumstances while their appeals are pending.\nLegal experts note that bail pending appeal is not granted automatically. The court must be satisfied that the appeal presents arguable grounds with a realistic prospect of success or that there are exceptional circumstances warranting the applicant's release pending the final determination of the appeal.\nThe bail application has been scheduled to be heard on August 19, 2026. Should the court grant the request, Chairman Wontumi will be released on bail under conditions to be determined by the court until the Court of Appeal delivers its judgment.",
-      "<div class=\"EV\"><img src=\"/Assets/Wo1.jpeg\" alt=\"letter1\" ></div><br><br><br><br>",
+      "<div class=\"EVi\"><img src=\"/Assets/Wo1.jpeg\" alt=\"letter1\" ></div><br><br><br><br>",
       "The case continues to generate widespread public and political interest, given Wontumi's influential position within the opposition New Patriotic Party. His conviction has sparked intense debate across the political landscape, with supporters expressing confidence that the appeal will overturn the judgment, while others insist the judicial process should be allowed to run its course.\nThe outcome of the bail application is expected to be closely watched, as it will determine whether the outspoken politician remains in custody or is temporarily released while pursuing his appeal against the conviction and sentence."
     ]
   },
@@ -4057,8 +4115,8 @@ const TRENDING = [
       "In Notice No. BG/GOV/SEC/2026/25, dated August 3, 2026, the Bank said it had observed the continued operation of several digital credit service providers offering loans through mobile applications despite lacking approval to operate under Ghana's financial laws.",
       "The central bank explained that the activities of these entities contravene the Directive for Digital Credit Service Providers in Ghana, introduced in September 2025, as well as other applicable regulatory requirements governing digital lending services.",
       "The affected applications are Adamfo Loan, Agyapacredit, Amanfi Loan, Arco Cash, Aya Lend, Bucks Now, CediGo, CGrab, DumboCash, FCash, GH Loans, GH Loans Pro, Hasty Credit, Newgry Money Tree, Omanpesa, PoPoCedi, Ready Money, Sika Tap, Sikapa Loan, and Zigwe Loan.\nAccording to the Bank of Ghana, the operations of these unlicensed loan providers pose significant risks to consumers, including breaches of customer data privacy, violations of consumer protection standards, and non-compliance with established financial regulations.\nThe Bank stressed that it will continue collaborating with relevant state institutions to identify, investigate, and take enforcement action against illegal digital lenders in order to safeguard consumers and maintain the integrity and stability of Ghana's financial system.",
-       "<div class=\"EV\"><img src=\"/Assets/BV1.jpg\" alt=\"letter1\" ></div><br><br><br><br>",
-      "<div class=\"EV\"><img src=\"/Assets/BV2.jpg\" alt=\"letter2\"></div><br><br><br><br>",
+       "<div class=\"EVi\"><img src=\"/Assets/BV1.jpg\" alt=\"letter1\" ></div><br><br><br><br>",
+      "<div class=\"EVi\"><img src=\"/Assets/BV2.jpg\" alt=\"letter2\"></div><br><br><br><br>",
       "It also cautioned banks, Specialised Deposit-Taking Institutions (SDIs), and Payment Service Providers (PSPs) against facilitating transactions or providing services to any unlicensed digital loan provider.\nThe Bank further encouraged members of the public who become aware of the activities of illegal digital lenders to report them to its Fintech and Innovation Department for investigation.\nThe notice, signed by Aimee Vyda Quashie (Ms.), Secretary of the Bank of Ghana, forms part of the central bank's ongoing efforts to strengthen regulation of Ghana's fast-growing digital lending sector and ensure that only licensed institutions provide financial services to the public.",
       "The latest action reinforces the Bank of Ghana's commitment to protecting consumers from unregulated lenders while promoting a secure, transparent, and accountable digital financial ecosystem."
     ]
@@ -4096,7 +4154,7 @@ const TRENDING = [
     body: [
       "August 3, 2026 — President John Dramani Mahama has directed an immediate GH¢2.00 reduction in the regulatory margin on diesel for a period of one month in a move aimed at easing the financial burden on Ghanaians amid rising fuel prices.",
       "The directive, announced in a statement issued by the Presidency on Monday, August 3, follows a Cabinet decision and builds on the government's successful fuel price intervention introduced in April 2026.\nAccording to the statement signed by Felix Kwakye Ofosu, MP, Spokesperson to the President and Minister for Government Communications, the reduction will take effect from Tuesday, August 4, 2026, and will remain in force for one month unless reviewed by the government.\nThe Presidency explained that the temporary intervention is intended to cushion consumers from the impact of increasing fuel prices, prevent transport fare hikes, contain inflationary pressures, and reduce the pass-through effect of higher fuel costs on the general cost of living.\nThe government noted that lowering the regulatory margin on diesel forms part of broader efforts to protect households and businesses while sustaining Ghana's ongoing economic recovery.\nDiesel is the primary fuel used by commercial transport operators, heavy-duty vehicles, industries, and many businesses. As a result, the reduction is expected to provide relief to transport operators and businesses whose operating costs have risen following recent increases in petroleum prices. Consumers could also benefit if transport operators pass the reduction on through lower or stable transport fares.",
-      "<div class=\"EV\"><img src=\"/Assets/PV1.jpg\" alt=\"letter1\" ></div><br><br><br><br>",
+      "<div class=\"EVi\"><img src=\"/Assets/PV1.jpg\" alt=\"letter1\" ></div><br><br><br><br>",
       "The announcement comes at a time when concerns over fuel prices and inflation continue to dominate public discourse. In recent weeks, increases in the prices of petroleum products have heightened fears of rising transportation costs and higher prices for goods and services.\nGovernment assured the public that it will continue to monitor developments in the international energy market and implement additional policy measures where necessary to safeguard the interests of Ghanaians.\nThe one-month intervention is expected to serve as a temporary relief measure while authorities assess global oil market trends and their impact on the domestic economy."
     ]
   },
@@ -4253,8 +4311,8 @@ const TRENDING = [
     body: [
       "The West African Examinations Council (WAEC) has released the provisional results of candidates who sat for the 2026 Basic Education Certificate Examination (BECE) for School Candidates.\nA total of 620,243 candidates from 20,789 schools sat the examination, with 3,601 candidates absent.",
       "Following investigations into examination malpractice, WAEC cancelled the subject results of 496 candidates and the entire results of 105 candidates. It also withheld the subject results of 119 candidates, the entire results of 48 candidates, and the subject results of 2,722 candidates from 229 schools pending further investigations. The Council said the withheld results will either be released or cancelled by August 31, 2026.",
-      "<div class=\"EV\"><img src=\"/Assets/We1.jpg\" alt=\"letter1\" ></div><br><br><br><br>",
-      "<div class=\"EV\"><img src=\"/Assets/We2.jpg\" alt=\"letter2\"></div><br><br><br><br>",
+      "<div class=\"EVi\"><img src=\"/Assets/We1.jpg\" alt=\"letter1\" ></div><br><br><br><br>",
+      "<div class=\"EVi\"><img src=\"/Assets/We2.jpg\" alt=\"letter2\"></div><br><br><br><br>",
       "Candidates with cancelled or withheld results have been advised to check their status through WAEC's irregularity portal. The Council also warned the public against fraudsters who claim they can upgrade examination results for a fee, stressing that all WAEC results are secure and can be authenticated."
     ]
   },
@@ -4274,7 +4332,7 @@ const TRENDING = [
       "In a press release issued on Wednesday, July 29, 2026, the Ministry said the decision was taken after several interventions failed to restore calm and order at the institution. According to the statement, despite numerous meetings, counselling sessions and appeals involving key stakeholders, including the Regional Security Council (REGSEC), some students continued to engage in actions that disrupted academic activities and threatened the peace, safety and orderly administration of the college",
       "The Ministry explained that the temporary closure is intended to restore calm, protect lives and property, and allow the appropriate authorities to assess the situation before determining the necessary steps towards reopening the institution under conducive condition",
       "As part of the directive, all students were ordered to vacate the campus peacefully and return to their respective homes by 5:00 p.m. on Wednesday, July 29, 2026. Parents and guardians were also advised to make the necessary arrangements for their wards.",
-      "<div class=\"EV\"><img src=\"/Assets/Kl.jpg\" alt=\"letter1\" ></div><br><br><br><br>",
+      "<div class=\"EVi\"><img src=\"/Assets/Kl.jpg\" alt=\"letter1\" ></div><br><br><br><br>",
       "The Ministry assured students, parents, staff and the general public that every effort would be made to resolve the situation promptly. It added that the reopening date would be communicated through official channels once conditions are deemed safe for academic activities to resume.",
       "The closure follows reports of prolonged tensions on campus, with authorities indicating that previous efforts to address the concerns through dialogue and mediation were unsuccessful. The Ministry has appealed to all stakeholders to cooperate as it works to restore a safe, peaceful and disciplined learning environment at the college"
     ]
@@ -4314,7 +4372,7 @@ const TRENDING = [
       "According to GRIDCo, the incident occurred at approximately 3:11 a.m., triggering the simultaneous shutdown of several power generation plants connected to the national grid. The disruption affected electricity supply in several parts of the country.\nIn a statement, the company said it immediately activated its emergency system restoration procedures, with engineers and system operators working around the clock in collaboration with other stakeholders in the power sector to restore electricity to affected areas as quickly and safely as possible.",
       "GRIDCo also disclosed that a comprehensive technical investigation is underway to establish the exact cause of the disturbance.",
       "> \"Our engineers and system operators are working continuously, in close collaboration with power sector stakeholders, to restore power within the shortest possible time without compromising safety,\" the company stated.",
-      "<div class=\"EV\"><img src=\"/Assets/EV2.jpg\" alt=\"letter2\"></div> <br> <br><br>",
+      "<div class=\"EVi\"><img src=\"/Assets/EV2.jpg\" alt=\"letter2\"></div> <br> <br><br>",
       "The transmission company apologised to customers for the inconvenience caused and expressed appreciation for the public's patience and understanding as restoration efforts continue.\n\nGRIDCo assured the public that additional updates would be provided as investigations progress and more information becomes available."
     ]
   },
@@ -4334,7 +4392,7 @@ const TRENDING = [
       "The appeal, led by lawyer Samuel Atta Akyea, was lodged on Monday, July 28, 2026, seeking to overturn both the conviction and the sentence handed down by the High Court.",
       "According to the Notice of Appeal, the appellants argue that the convictions are not supported by the evidence presented during the trial. They further contend that the trial judge failed to properly interpret the provisions of the Minerals and Mining Act, 2006 (Act 703), as amended, insisting that a combined reading of Sections 13(8) and 46 supports the innocence of the accused persons.",
       "The appeal also argues that the trial court exceeded its constitutional authority by interpreting provisions of the 1992 Constitution in a manner that, according to the defence, falls within the exclusive jurisdiction of the Supreme Court. The lawyers maintain that there were differing interpretations of key provisions of the Minerals and Mining Act, making the judge's conclusions legally flawed.\n\nChairman Wontumi was sentenced on July 20, 2026, by the Accra High Court after being found guilty of offences linked to illegal mining activities.",
-      "<div class=\"EV\"><img src=\"/Assets/Ev.jpg\" alt=\"Letter1\"></div><br><br><br>",
+      "<div class=\"EVi\"><img src=\"/Assets/Ev.jpg\" alt=\"Letter1\"></div><br><br><br>",
       "In the 59-page judgment obtained, presiding judge Justice Audrey Kocuvie-Tay said the sentence was intended to serve as a strong deterrent against illegal mining and help protect Ghana's environment from further destruction.\n\nThe court held that the offences involved the unlawful exploitation of the country's mineral resources, actions which undermine Ghana's mining regulations and contribute significantly to environmental degradation.\n\nAlthough the prosecution sought severe punishment, the judge noted that Chairman Wontumi's status as a first-time offender was taken into account, resulting in a sentence below the maximum allowed by law.\n\nThe court sentenced him to 20 years' imprisonment with hard labour on two counts, in addition to fines of 10,000 penalty units for each count, with a default sentence of three years' imprisonment in hard labour should the fines remain unpaid",
       "The third accused person was also fined 15,000 penalty units on two separate counts. The court ordered that all custodial sentences run concurrently.\n\nThe Court of Appeal is expected to determine whether the convictions and sentence should be upheld or set aside after hearing arguments from both parties."
     ]

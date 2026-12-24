@@ -9,6 +9,39 @@
 
 const STORIES = [
     {
+    slug: "here-comes-the-rain",
+    title: "HERE COMES THE RAIN",
+    category: "Poetry",
+    author: "Jennifer Agyei",
+    date: "December 24, 2026",
+    readTime: "1 min read",
+    image: "/Assets/rain.jfif",
+    imageCaption: "istockphoto, Credit: Julia_Sudnitskaya",
+    excerpt: "",
+    tags: ["Jennifer Agyei", "Rain", "Life"],
+    body: [
+      "From whence cometh the rain?\nFrom the clouds above,\nLittle droplets from the skies above,\nEnough to make a plant to grow.",
+      "From whence cometh the rain?\nFrom the clouds above.\nThe outpour gives forth enough water.\nFor a livelihood.\nFor all things living and non-living.",
+      "From whence cometh the rain?\nFrom the clouds above.\nIt fills the room with relief,\nFrom the heat of the scorching sun.",
+      "From whence cometh the rain?\nFrom the clouds above.\nWe stand to enjoy the whips of the rain,\nWith smiles and laughter,\nWith umbrellas of various coloured and shapes.\nAs canopies from above,\nWith creative minds \nmaking tiny paper boats\nTo sail through the streams of rain."
+    ]
+  },
+  {
+    slug: "are-we-bound-by-our-own-limitations-to-live-the-same-way",
+    title: "ARE WE BOUND BY OUR OWN LIMITATIONS TO LIVE THE SAME WAY?",
+    category: "Poetry",
+    author: "Jesse Mabery",
+    date: "December 24, 2026",
+    readTime: "1 min read",
+    image: "/Assets/WhatsApp Image 2026-12-23 at 01.21.12.jpeg",
+    imageCaption: "",
+    excerpt: "The very things taught to a large number of people...those people inherit the limitations/shortcomings, advantages and disadvantages of those things taught to them. And this is how a society is ruled.",
+    tags: ["Society", "Life", "Narrow - mindedness", "Foundation", "Shuckles"],
+    body: [
+      "Ancient, lost,who was there to tell your story.\n No one? A pity. It could have told us what secrets your time held,\n what stories you must hold, what lies you must have. \nDo you also preach that everything built with foundations find itself bound with the shuckles of that same foundation;\n a prison of our own making. Strong externally but broken internally,\n is this the story you have for us? Thus the pressure fill up so? \nThat you didn't have a choice? \nDear lost story, I'm sorry. \nNone of us were strong enough to be free from the shuckles of our own foundations."
+    ]
+  },
+    {
     slug: "the-other-side-of-happiness-episode-three-being-a-mum",
     title: "The Other side Of Happiness | EPISODE THREE: BEING A MUM",
     category: "Story",

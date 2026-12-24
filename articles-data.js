@@ -8,6 +8,26 @@
    ============================================================ */
 
 const ARTICLES = [
+    {
+    slug: "ronis-folder-death-graduates",
+    title: "Roni's Folder: Death Graduates",
+    category: "Safety",
+    author: "Roni Nyarko Aidoo",
+    date: "December 24, 2026",
+    readTime: "1 min read",
+    image: "/Assets/deatgrad.jfif",
+    imageCaption: "Credit: Web",
+    excerpt: "Choosing “Death Graduate” as the title for this article introduces some ambiguity, however I will make my words short, not long.",
+    tags: ["Asitey road", "Akateng Market", "Rhino truck"],
+    body: [
+      "<b>Sometimes it’s heartbreaking when people overlook signs that might save them. Do they do this out of ignorance? </b>",
+      "The incident that happened on the Asitey road last week kept me thinking of how sad life can be sometimes. And how chances regarding life could be.",
+      "Choosing “Death Graduate” as the title for this article introduces some ambiguity, however I will make my words short, not long.",
+      "According to an eye-witness account, on Wednesday night, December 16, 2026, 36 people were travelling from Akateng Market to Ashaiman. Majority of which were Livestock traders. They packed the livestock into a vehicle which was identified as a Rhino truck with registration number GW 9414-22 and all that the driver said was “oh, I have a problem with my brakes, but I’m going to manage” A word which sounded like a sign of relief but an unknown end.",
+      "Reportedly they suffered a brake failure while descending the Asitey Mountain, causing the driver to lose control before the truck veered off the road and plunged into a ditch. By Thursday, twenty people were confirmed dead with sixteen survivors still at St. Martin de Porres Hospital, and a handful in critical condition.",
+      "Now the question is, did they ignore a sign that could save them, did they accept death or decide to exercise faith. But to me, they should have considered the comment made by the driver and probed into it more to confirm their safety. My advice therefore is, don’t ignore signs that could save you."
+    ]
+  },
   {
   slug: "johnson-asiedu-nketiah-ends-journey-as-ndc-party-executive",
   title: "Johnson Asiedu Nketiah Ends His Journey As NDC Party Executive Today: A Look At His 21-Year Leadership And Legacy",

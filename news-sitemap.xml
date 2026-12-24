@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/catherine-pollard-becomes-first-woman-to-lead-un-as-caretaker-secretary-general.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:00:00.000Z</news:publication_date>
+      <news:title>Catherine Pollard Becomes First Woman To Lead UN As Caretaker Secretary-General</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/russian-strikes-kill-at-least-seven-in-kyiv-ahead-of-christmas-ceasefire.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:00:00.000Z</news:publication_date>
+      <news:title>Russian Strikes Kill At Least Seven In Kyiv Ahead Of Christmas Ceasefire</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/contractors-raise-alarm-over-illegal-mining-near-accra-kumasi-bypass-project.html</loc>
     <news:news>
       <news:publication>
@@ -87,6 +109,17 @@
       </news:publication>
       <news:publication_date>2027-12-17T08:00:00.000Z</news:publication_date>
       <news:title>UAE&apos;s UN Secretary-General Candidate Lana Nusseibeh Seeks Ghana&apos;s Support</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/articles/ronis-folder-death-graduates.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-23T08:00:00.000Z</news:publication_date>
+      <news:title>Roni&apos;s Folder: Death Graduates</news:title>
     </news:news>
   </url>
 </urlset>

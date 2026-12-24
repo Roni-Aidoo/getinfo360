@@ -1,12 +1,12 @@
 const ADS = [
   {
     id: "ad-001",
-    name: "Kofi Electronics",
-    image: "/Assets/ppad.png",
-    whatsapp: "233201234567",              // international format, digits only (no + or spaces)
-    email: "sales@kofielectronics.com",    // optional fallback
-    message: "Hello Kofi Electronics, I saw your ad on Getinfo Online and I'm interested.",
-      active: false
+    name: "Eli's Delish",
+    image: "/Assets/WhatsApp Image 2026-12-23 at 13.58.03.jpeg",
+    whatsapp: "233595590313",              // international format, digits only (no + or spaces)
+    email: "",    // optional fallback
+    message: "Hello Eli's Delish, I saw your ad on Getinfo Online and I'm interested.",
+      
   },
   {
     id: "ad-002",
