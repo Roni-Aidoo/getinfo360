@@ -9,6 +9,138 @@
 
 const TRENDING = [
   {
+  slug: "contractors-raise-alarm-over-illegal-mining-near-accra-kumasi-bypass-project",
+  title: "Contractors Raise Alarm Over Illegal Mining Near Accra-Kumasi Bypass Project",
+  category: "News",
+  author: "Info Desk",
+  date: "December 23, 2026",
+  readTime: "3 min read",
+  image: "/Assets/contractor.jfif",
+  imageCaption: "Cedit: JoyNews",
+  excerpt: "Contractors working on the Accra-Kumasi bypass project have raised concerns over illegal mining activities taking place close to construction sites, warning that the operations could threaten the stability and integrity of the roadworks.",
+  tags: [
+    "Accra-Kumasi Bypass",
+    "Galamsey",
+    "Illegal Mining",
+    "Road Construction",
+    "Bunso",
+    "Osino",
+    "Anyinam",
+    "Ghana Infrastructure",
+    "Road Safety"
+  ],
+  body: [
+    "<b>Contractors working on the Accra-Kumasi bypass project have raised concerns over illegal mining activities taking place close to construction sites, warning that the operations could undermine the integrity and stability of the road infrastructure.</b>",
+    "The contractors say mining activities around sections of the project are creating large pits and artificial water bodies close to areas where major road construction works are underway.",
+    "The concerns were highlighted in a report by JoyNews on Wednesday, December 23, 2026, which showed illegal mining activities taking place close to sections of the bypass project.",
+    "## Mining Activities Threaten Road Stability",
+    "According to engineers working on the project, water trapped in mining pits near road embankments could weaken the surrounding soil and affect the durability of the road.",
+    "An engineer representing the project consultants warned that water infiltration close to road embankments could create structural problems and contribute to the deterioration of the pavement.",
+    "Contractors also expressed concern that mining activities were removing soil from areas close to the construction alignment, forcing them to undertake additional ground-reinforcement work.",
+    "## Contractors Face Additional Construction Costs",
+    "The technical director of the consortium working on the Anyinam bypass explained that disturbed sections within the road corridor have to be refilled with boulders to strengthen the ground.",
+    "He noted that the mining activities were creating additional work because contractors had to replace soil removed by miners and reinforce affected sections to prevent settlement.",
+    "The additional work is increasing construction costs and creating further challenges for contractors already dealing with other project-related difficulties.",
+    "## Illegal Mining Continues Close To Construction Sites",
+    "The report indicated that illegal mining operations have been identified along sections stretching from Bunso towards Osino and Anyinam.",
+    "Although mining activity was reportedly limited during the daytime, contractors said most of the operations take place at night.",
+    "The activities are occurring close to residential communities and areas where major road construction works are underway.",
+    "Contractors have appealed to the government to intervene and address the mining activities before they cause further damage to the roadworks.",
+    "## Concerns Over Completion Of The Bypass Project",
+    "The Accra-Kumasi bypass project includes several sections intended to improve traffic movement and reduce congestion along one of Ghana's busiest road corridors.",
+    "The affected areas include the Osino, Anyinam, Enyiresi and Konongo bypasses.",
+    "The contractors warn that unless the illegal mining operations are addressed, the damage to surrounding soil and the additional reinforcement required could threaten the quality, cost and timely completion of the road infrastructure."
+  ]
+},
+  {
+  slug: "police-test-drones-at-makola-and-kantamanto-markets-to-combat-christmas-pickpocketing",
+  title: "Police Test Drones At Makola And Kantamanto Markets To Combat Christmas Pickpocketing",
+  category: "News",
+  author: "Info Desk",
+  date: "December 23, 2026",
+  readTime: "3 min read",
+  image: "/Assets/drone.jfif",
+  imageCaption: "Credit: Web",
+  excerpt: "Interior Minister Muntaka Mohammed-Mubarak says police have started testing surveillance drones over Makola and Kantamanto markets in Accra to help identify pickpockets and improve security during the Christmas shopping season.",
+  tags: [
+    "Muntaka Mohammed-Mubarak",
+    "Ghana Police Service",
+    "Makola Market",
+    "Kantamanto Market",
+    "Police Drones",
+    "Pickpocketing",
+    "Christmas Security",
+    "Accra",
+    "Ghana"
+  ],
+  body: [
+    "<b>The Ghana Police Service has started testing surveillance drones over crowded markets, including Makola and Kantamanto in Accra, as part of efforts to combat pickpocketing and other criminal activities during the Christmas shopping season.</b>",
+    "The Minister for the Interior, Muntaka Mohammed-Mubarak, disclosed this during an interview on Joy FM's Super Morning Show on Tuesday, December 22, 2026.",
+    "He explained that the drones would allow police officers to monitor activities in crowded areas remotely while communicating with personnel deployed on the ground.",
+    "## Drones To Improve Police Surveillance",
+    "According to the Minister, the trials are taking place in densely populated commercial areas where large crowds and busy trading activities create security challenges.",
+    "He said officers monitoring live footage from screens could have a wider view of activities than personnel relying solely on observation from the ground.",
+    "Mr Muntaka explained that several officers could watch the drone footage and communicate with officers on the ground to coordinate their response to suspicious activities and reported incidents.",
+    "The initiative is intended to improve the police's ability to identify pickpockets and other individuals taking advantage of crowded market environments.",
+    "## Plain-Clothes Officers Also Deployed",
+    "Beyond the drone trials, the Interior Minister disclosed that the police are deploying plain-clothes officers to identify and deal with pickpockets and other criminals operating in busy commercial centres.",
+    "The measures form part of wider security arrangements for the Christmas period, when increased shopping activities attract large numbers of traders, shoppers and visitors to markets.",
+    "The government is also working with the Ministry of Local Government and district assemblies to designate selected market areas where roads could be temporarily closed to motorists on agreed trading days.",
+    "Police officers would secure the designated areas and prevent vehicles from entering, creating more space for traders and shoppers.",
+    "## Minister Advises Shoppers To Remain Vigilant",
+    "Mr Muntaka urged the public to remain alert and take personal responsibility for their safety rather than depend entirely on police deployments.",
+    "He cautioned shoppers and traders against leaving their vehicles and valuables unattended, while warning the public not to disclose confidential banking information such as personal identification numbers (PINs) and security codes.",
+    "The Minister also appealed to organisers of public gatherings to inform their district police commanders three to four days before their events.",
+    "He explained that advance notification would allow the police to assess event venues and include them in their patrol schedules.",
+    "Although officers might not be stationed permanently at every gathering, patrol teams would monitor the locations and respond to emergencies.",
+    "He encouraged members of the public to report suspicious activities and contact the police whenever assistance is needed."
+  ]
+}
+, 
+
+{
+  slug: "us-customs-warns-ghanaians-against-bringing-bushmeat-into-america-after-christmas",
+  title: "US Customs Warns Ghanaians Against Bringing Bushmeat Into America After Christmas",
+  category: "World News",
+  author: "Info Desk",
+  date: "December 23, 2026",
+  readTime: "3 min read",
+  image: "/Assets/bushmeat.webp",
+  imageCaption: "Credit: Web",
+  excerpt: "Ghanaians returning to the United States after Christmas have been warned against carrying bushmeat, including smoked and dried meat, as offenders could face severe penalties.",
+  tags: [
+    "US Customs",
+    "Bushmeat",
+    "Ghanaian Travellers",
+    "United States",
+    "CDC",
+    "Christmas Travel",
+    "Customs Regulations",
+    "Travel Warning"
+  ],
+  body: [
+    "<b>Ghanaians travelling back to the United States after the Christmas holidays have been warned against carrying bushmeat from Africa, as US authorities maintain a strict prohibition on importing the product into the country.</b>",
+    "The warning comes as many members of the Ghanaian diaspora prepare to return to the United States after spending the festive season with family and friends in Ghana.",
+    "US Customs and Border Protection (CBP) has reminded international travellers that bushmeat is among prohibited items and advised passengers to check the agency's restricted items list before travelling.",
+    "## Smoked And Dried Bushmeat Also Prohibited",
+    "According to the US Centers for Disease Control and Prevention (CDC), bushmeat refers to meat obtained from wild animals, including monkeys, apes, bats and certain antelope species.",
+    "The prohibition covers meat that has been smoked, dried or salted. Processing the meat through these methods does not necessarily eliminate infectious organisms that may be present.",
+    "Bushmeat discovered at US ports of entry will be confiscated and destroyed. Personal belongings that may have come into contact with the meat could also be destroyed.",
+    "## Travellers Could Face Heavy Fines",
+    "The CDC states that individuals who illegally bring bushmeat into the United States could face fines of up to US$250,000.",
+    "Separately, failure to declare food and agricultural products to US Customs can attract civil penalties. Travellers are therefore advised to declare all food items they are carrying, even when they are unsure whether the products are permitted.",
+    "The penalties may depend on the circumstances of the violation and the applicable regulations.",
+    "## Other Food Items May Also Be Restricted",
+    "Beyond bushmeat, travellers are advised to be cautious when carrying fresh fruits, vegetables, seeds, plants, soil and other animal products.",
+    "Some meat products and foods containing meat ingredients may also be prohibited or restricted depending on their country of origin and applicable agricultural regulations.",
+    "CBP recommends that passengers consult its official travel guidance and declare all food, agricultural and wildlife products when entering the United States.",
+    "For Ghanaians returning to America after the festive season, the warning is clear: do not pack bushmeat in luggage, regardless of how it has been processed."
+  ]
+}
+,
+
+
+  {
   slug: "jema-gas-tanker-explosion-death-toll-rises-to-four-27-still-hospitalised",
   title: "Jema Gas Tanker Explosion Death Toll Rises To Four, 27 Still Hospitalised",
   category: "News",
