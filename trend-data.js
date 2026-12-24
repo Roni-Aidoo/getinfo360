@@ -9,6 +9,36 @@
 
 const TRENDING = [
   {
+  slug: "asiedu-nketiah-denies-authorising-campaign-posters-for-ndc-presidential-nomination",
+  title: "Asiedu Nketiah Denies Authorising Campaign Posters For NDC Presidential Nomination",
+  category: "Politics",
+  author: "Info Desk",
+  date: "December 24, 2026",
+  readTime: "3 min read",
+  image: "/Assets/janp.jfif",
+  imageCaption: "Credit: Web",
+  excerpt: "Former NDC National Chairman Johnson Asiedu Nketiah has distanced himself from campaign posters bearing his name and image, insisting he has not declared any intention to contest the party's presidential nomination.",
+  tags: ["Johnson Asiedu Nketiah", "NDC", "Presidential Primaries", "Ghana Politics", "Campaign Posters", "John Mahama"],
+  body: [
+    "<b>Former National Chairman of the National Democratic Congress (NDC), Johnson Asiedu Nketiah, has distanced himself from campaign posters bearing his name and image that have appeared in parts of the country, clarifying that he has neither authorised nor funded the materials.</b>",
+    "In a press statement dated December 23, 2026, Asiedu Nketiah said the posters had been widely interpreted as the beginning of a campaign for the party's presidential nomination.",
+    "He, however, stressed that no individual or group had been mandated to campaign on his behalf and formally dissociated himself from the posters.",
+    "## No Declaration To Contest",
+    "Asiedu Nketiah explained that the NDC had not opened nominations or announced a timetable for its presidential primaries. He also stated that he had made no declaration of an intention to contest for the party's presidential nomination.",
+    "He recalled that in May 2026, the party's Council of Elders directed that all premature presidential campaign activities should cease.",
+    "According to him, he had cautioned party members against engaging in early competition for the flagbearership while serving as National Chairman, and maintained that the same standard should apply to activities being carried out in his name.",
+    "## Calls For Posters To Be Removed",
+    "The former party chairman appealed to individuals printing, distributing or mounting the posters to stop the activities and remove those already displayed.",
+    "He acknowledged that some supporters might have acted out of genuine affection and appreciation for his years of service to the party, but urged them to express their goodwill in ways that strengthen the NDC and respect its internal processes.",
+    "He further cautioned supporters against speaking on his behalf on matters he had not addressed, adding that if he had anything to say about the subject, he would communicate it personally, at the appropriate time and through the proper channels.",
+    "## Appeals For Party Unity",
+    "Asiedu Nketiah also urged party members to give the newly elected national executives the necessary space and support to settle into their responsibilities.",
+    "He called for continued attention and support for the government of President John Dramani Mahama as it works to deliver on the mandate entrusted to it by the people of Ghana.",
+    "He described the success of the government's mandate as the strongest foundation on which the NDC could approach its future.",
+    "The statement reinforces his position that any campaign activity bearing his name should not be treated as an officially authorised bid for the party's presidential nomination."
+  ]
+},
+  {
   slug: "catherine-pollard-becomes-first-woman-to-lead-un-as-caretaker-secretary-general",
   title: "Catherine Pollard Becomes First Woman To Lead UN As Caretaker Secretary-General",
   category: "International",

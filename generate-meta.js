@@ -111,7 +111,7 @@ const CACHE_BUST = {
   // Existing hand-written pages that should ALSO get the version on every run.
   // These are edited IN PLACE (the file is rewritten with fresh ?v=... values).
   // Add more later, e.g. 'Treanding.html', '360.html', 'Stories.html'.
-  staticFiles: ['index.html'],
+  staticFiles: ['index.html','Treanding.html', 'Opinions.html', 'Stories.html'],
 };
 
 // ============================================================
