@@ -9,6 +9,36 @@
 
 const TRENDING = [
   {
+  slug: "us-citizenship-applicants-to-disclose-five-years-of-social-media-accounts-under-new-uscis-rule",
+  title: "US Citizenship Applicants To Disclose Five Years Of Social Media Accounts Under New USCIS Rule",
+  category: "International",
+  author: "Info Desk",
+  date: "December 24, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-24 at 07.52.51.jpeg",
+  imageCaption: "Credit: Web",
+  excerpt: "The US Citizenship and Immigration Services will require naturalisation applicants to disclose social media usernames and identifiers used over the past five years, including inactive and deleted accounts, from January 19, 2027.",
+  tags: ["USCIS", "US Citizenship", "Social Media", "Immigration", "United States", "Naturalisation", "Form N-400"],
+  body: [
+    "<b>Applicants seeking United States citizenship will be required to disclose their social media usernames, handles and other account identifiers used over the past five years under an updated immigration application requirement taking effect on January 19, 2027.</b>",
+    "The United States Citizenship and Immigration Services (USCIS) announced the change following the publication of a revised Form N-400, the Application for Naturalization, on December 17, 2026.",
+    "The updated form requires applicants to provide details of social media accounts they have used within the five-year period, including accounts that are inactive or have been deleted.",
+    "## 27 Social Media Platforms Listed",
+    "The revised application instructions identify 27 social media platforms on which applicants may be required to disclose their account details.",
+    "They include Discord, Douyin, Facebook, GroupMe, IMO, Instagram, Jodel, Kuaishou, LinkedIn, MySpace, Pinterest, QQ, Qzone, Reddit, Skype, Snapchat, Telegram, Threads, TikTok, Tumblr, Twitch, VK, Weibo, Weixin/WeChat, WhatsApp, X and YouTube.",
+    "Applicants must also provide details of accounts on platforms not included in the list. Where a platform does not use usernames or handles, the applicant may be required to provide another identifier used to access the account.",
+    "The form also asks applicants to indicate whether each account is personal, business-related or associated with an organisation.",
+    "## What USCIS Says About Social Media Checks",
+    "According to USCIS, the additional information is intended to strengthen identity verification and help detect potential fraud, national security risks and public safety concerns.",
+    "The agency says only publicly available social media content accessible to any user on the platforms may be viewed. Only officers who have completed the required social media training and certification are permitted to review applicants' social media information.",
+    "USCIS has also clarified that applicants will not be automatically rejected or denied solely because they fail to provide a social media identifier. However, missing information may delay the application, require further review or lead to other action by the agency.",
+    "## January 19 Deadline",
+    "Beginning January 19, 2027, USCIS will accept only the revised Form N-400, identified as the 01/30/26 edition.",
+    "Previous editions submitted electronically or postmarked on or after that date will be rejected. Applicants are therefore expected to use the updated form when submitting their naturalisation applications from the deadline.",
+    "The agency said the revised Form N-400 is the first of its immigration forms to receive the additional information requirements, with plans to update other forms in the future."
+  ]
+},
+  {
   slug: "gabriel-pwamang-assumes-role-of-acting-chief-justice-after-baffoe-bonnie-retires",
   title: "Justice Gabriel Pwamang Assumes Role Of Acting Chief Justice After Baffoe-Bonnie Retires",
   category: "News",
