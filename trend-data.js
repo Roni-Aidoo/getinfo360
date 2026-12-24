@@ -9,6 +9,31 @@
 
 const TRENDING = [
   {
+  slug: "gabriel-pwamang-assumes-role-of-acting-chief-justice-after-baffoe-bonnie-retires",
+  title: "Justice Gabriel Pwamang Assumes Role Of Acting Chief Justice After Baffoe-Bonnie Retires",
+  category: "News",
+  author: "Info Desk",
+  date: "December 24, 2026",
+  readTime: "2 min read",
+  image: "/Assets/IMG_271a773c-5982-424d-ac21-015209e06657.jpg",
+  imageCaption: "Justice Gabriel Pwamang",
+  excerpt: "Justice Gabriel Pwamang has assumed the position of Acting Chief Justice of Ghana following the retirement of Justice Paul Baffoe-Bonnie, pending the appointment of a substantive successor.",
+  tags: ["Gabriel Pwamang", "Paul Baffoe-Bonnie", "Chief Justice", "Judiciary", "Judicial Service", "Ghana"],
+  body: [
+    "<b>Justice Gabriel Pwamang has assumed the position of Acting Chief Justice of Ghana following the retirement of Justice Paul Baffoe-Bonnie, who officially left office on Thursday, December 24, 2026.</b>",
+    "A public notice issued by the Office of the Judicial Secretary on December 24 announced the transition, confirming that Justice Pwamang, being the most senior Justice of the Supreme Court, would take over the responsibilities of the Chief Justice.",
+    "The arrangement is in accordance with Article 144(6) of the 1992 Constitution, which provides for the most senior Supreme Court Justice to act as Chief Justice when the office becomes vacant, pending the appointment of a substantive Chief Justice.",
+    "## Official Notice To Judicial Institutions",
+    "The notice, signed by Judicial Secretary Musah Ahmed, formally informed staff of the Judicial Service, relevant institutions and the general public about Baffoe-Bonnie's retirement and the commencement of Justice Pwamang's acting role.",
+    "It further directed that all correspondence and official matters requiring the attention of the Office of the Chief Justice should be addressed to the Acting Chief Justice.",
+    "The Judicial Secretary also requested members of the public and judicial institutions to take note of the leadership transition.",
+    "## Who Is Justice Gabriel Pwamang?",
+    "Justice Gabriel Pwamang is a Justice of the Supreme Court of Ghana. His position as the most senior Justice of the court makes him constitutionally eligible to serve as Acting Chief Justice during the vacancy.",
+    "He will perform the duties of the office until a substantive Chief Justice is appointed in accordance with the constitutional process.",
+    "The transition follows the retirement of Justice Paul Baffoe-Bonnie upon reaching the mandatory retirement age of 70."
+  ]
+},
+  {
   slug: "asiedu-nketiah-denies-authorising-campaign-posters-for-ndc-presidential-nomination",
   title: "Asiedu Nketiah Denies Authorising Campaign Posters For NDC Presidential Nomination",
   category: "Politics",

@@ -20,10 +20,10 @@ const ADS = [
   },
   {
   id: "ad-004",
-  name: "Mensah Properties",
-  image: "/Assets/channels4_profile.jpg",
-  link: "https://youtube.com/@jessemabery?si=anlMKW-Gn5phvJmA" ,  // any website or page
-   active: false
+  name: "kemichnet",
+  image: "/Assets/MTN Fast Affordable Data Plans (1).png",
+  link: "https://kemichnet.com/" ,  // any website or page
+   
 },
   {
     id: "ad-002",
