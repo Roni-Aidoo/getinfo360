@@ -25,6 +25,13 @@ const ADS = [
   link: "https://kemichnet.com/" ,  // any website or page
    
 },
+{
+  id: "ad-005",
+  name: "xpresshub",
+  image: "/Assets/MTN Services and Support Banner.png",
+  link: "https://xpresshub.top/deam-data-hub" ,  // any website or page
+   
+},
   {
     id: "ad-002",
     name: "Asante Fashion",

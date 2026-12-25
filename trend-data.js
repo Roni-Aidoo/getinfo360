@@ -9,6 +9,37 @@
 
 const TRENDING = [
   {
+  slug: "nca-urges-event-organisers-to-request-temporary-mobile-network-sites-to-prevent-congestion",
+  title: "NCA Urges Event Organisers To Request Temporary Mobile Network Sites To Prevent Congestion",
+  category: "Technology",
+  author: "Info Desk",
+  date: "December 24, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-24 at 12.49.50.jpeg",
+  imageCaption: "Rev. Ing. Edmund Yirenkyi Fianko",
+  excerpt: "The National Communications Authority is encouraging organisers of major events to request temporary mobile network sites ahead of time to prevent poor internet connectivity and dropped calls when large crowds gather.",
+  tags: ["NCA", "Edmund Yirenkyi Fianko", "Network Congestion", "Telecommunications", "Mobile Networks", "Ghana Technology"],
+  body: [
+    "<b>The National Communications Authority (NCA) has urged organisers of major events in Ghana to request temporary mobile network facilities ahead of their programmes to prevent network congestion and connectivity challenges when large crowds gather.</b>",
+    "The Director-General of the NCA, Rev. Ing. Edmund Yirenkyi Fianko, said event organisers could approach the Authority or their respective telecommunications operators to arrange for temporary mobile network sites to be deployed at event venues.",
+    "According to him, the sudden concentration of thousands of mobile phone users in one location can overwhelm existing network infrastructure, resulting in slow internet speeds, dropped calls and poor connectivity.",
+    "## How Temporary Network Sites Work",
+    "Rev. Fianko explained that telecommunications operators have mobile network facilities that can be transported and temporarily installed at locations expecting large crowds.",
+    "The additional infrastructure helps increase network capacity and improve coverage during events before being removed or relocated after the gatherings.",
+    "He noted that the arrangements were already available but that some organisers failed to make requests early enough, often raising concerns only after attendees had begun experiencing network problems.",
+    "Speaking to journalists in Accra, he encouraged organisers to provide details of their planned events in advance to allow the necessary technical preparations.",
+    "\"Anytime there is an event, the service gets bad. Why? Because there is congestion and traffic in one area has gone up. So, you should make a request,\" he said.",
+    "## NCA Also Plans Ahead Of Major Events",
+    "The NCA Director-General said the Authority also works with telecommunications operators ahead of major festive celebrations to identify popular events and locations that may require additional network support.",
+    "However, he cautioned that not every event may be included in the Authority's deployment plans, particularly when organisers fail to notify the NCA or their network providers in advance.",
+    "The popularity of an event and its expected attendance are among the factors considered when determining where additional facilities should be deployed.",
+    "## Advice To Event Organisers",
+    "The NCA is therefore encouraging organisers of concerts, festivals, religious gatherings and other large public events to make network connectivity part of their planning.",
+    "Early communication with the Authority or telecommunications operators, it says, will give service providers sufficient time to assess venues and arrange the required temporary infrastructure.",
+    "The initiative is expected to help attendees maintain access to mobile internet, make calls and use digital services during major gatherings, particularly during the busy festive season."
+  ]
+},
+  {
   slug: "us-citizenship-applicants-to-disclose-five-years-of-social-media-accounts-under-new-uscis-rule",
   title: "US Citizenship Applicants To Disclose Five Years Of Social Media Accounts Under New USCIS Rule",
   category: "International",
