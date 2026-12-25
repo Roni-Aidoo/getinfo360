@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-24 at 12.49.50.jpeg" alt="NCA Urges Event Organisers To Request Temporary Mobile Network Sites To Prevent Congestion" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/lab.jfif" alt="Korle Bu Laboratory Strike Enters Fifth Day As Patients Seek Tests Elsewhere On Christmas" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NCA Urges Event Organisers To Request Temporary Mobile Network Sites To Prevent Congestion</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The National Communications Authority is encouraging organisers of major events to request temporary mobile network sites ahead of time to prevent poor interne…</p>
-        <a href="https://getinfoonline.com/news/nca-urges-event-organisers-to-request-temporary-mobile-network-sites-to-prevent-congestion.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Korle Bu Laboratory Strike Enters Fifth Day As Patients Seek Tests Elsewhere On Christmas</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Patients seeking laboratory tests at Korle Bu Teaching Hospital are being referred to private facilities as laboratory workers continue their industrial action…</p>
+        <a href="https://getinfoonline.com/news/korle-bu-laboratory-strike-enters-fifth-day-as-patients-seek-tests-elsewhere-on-christmas.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

@@ -2,12 +2,31 @@ const ADS = [
   {
     id: "ad-001",
     name: "Eli's Delish",
-    image: "/Assets/WhatsApp Image 2026-12-23 at 13.58.03.jpeg",
-    whatsapp: "233595590313",              // international format, digits only (no + or spaces)
+    image: "/Assets/MERRYC.gif",
+    whatsapp: "233539342178",              // international format, digits only (no + or spaces)
     email: "",    // optional fallback
-    message: "Hello Eli's Delish, I saw your ad on Getinfo Online and I'm interested.",
-      active: false
+    message: "Hello Getinfo Online, I want to display my Ad.",
+     
   },
+  {
+    id: "ad-001",
+    name: "Eli's Delish",
+    image: "/Assets/MERRYC.gif",
+    whatsapp: "233539342178",              // international format, digits only (no + or spaces)
+    email: "",    // optional fallback
+    message: "Hello Getinfo Online, I want to display my Ad.",
+     
+  },
+{
+    id: "ad-001",
+    name: "Eli's Delish",
+    image: "/Assets/MERRYC.gif",
+    whatsapp: "233539342178",              // international format, digits only (no + or spaces)
+    email: "",    // optional fallback
+    message: "Hello Getinfo Online, I want to display my Ad.",
+     
+  },
+
   {
     id: "ad-002",
     name: "Asante Fashion",

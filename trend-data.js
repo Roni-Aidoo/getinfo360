@@ -9,6 +9,59 @@
 
 const TRENDING = [
   {
+  slug: "korle-bu-laboratory-strike-enters-fifth-day-as-patients-seek-tests-elsewhere-on-christmas",
+  title: "Korle Bu Laboratory Strike Enters Fifth Day As Patients Seek Tests Elsewhere On Christmas",
+  category: "Health",
+  author: "Info Desk",
+  date: "December 25, 2026",
+  readTime: "3 min read",
+  image: "/Assets/lab.jfif",
+  imageCaption: "Image of a laboratoty, Credit:Web",
+  excerpt: "Patients seeking laboratory tests at Korle Bu Teaching Hospital are being referred to private facilities as laboratory workers continue their industrial action for a fifth day, disrupting diagnostic services during Christmas.",
+  tags: ["Korle Bu Teaching Hospital", "Laboratory Strike", "Health", "Medical Laboratory Professionals", "Ghana Health Sector", "Christmas"],
+  body: [
+    "<b>Patients who need laboratory investigations at the Korle Bu Teaching Hospital are being forced to seek services elsewhere on Christmas Day as laboratory workers continue their industrial action for a fifth consecutive day.</b>",
+    "The disruption, which began on Monday, December 21, has affected laboratory services at the country's major referral hospital, leaving some patients with no option but to use private laboratories for diagnostic tests.",
+    "The ongoing action is linked to unresolved concerns over the administration and professional leadership of allied health services at the hospital.",
+    "## What The Workers Are Demanding",
+    "The Ghana Federation of Allied Health Professionals at Korle Bu is demanding the establishment of a separate Allied Health Directorate, arguing that the current arrangement under the Medical Affairs Directorate does not provide adequate representation for its members in hospital decision-making.",
+    "The workers are also calling for the reinstatement of Dr Michael Amo-Omari as Head of the Laboratory Services Sub-BMC and the release of a technical review committee's report on the dispute.",
+    "They further want the Maternity Blood Bank and Korle Bu Blood Bank returned to the administrative, operational and budgetary structure of the Laboratory Services Sub-BMC.",
+    "## Reagent Shortages Worsen Situation",
+    "Acting Chairman of the Ghana Federation of Allied Health Professionals at Korle Bu, Edward Ayem, has disclosed that the laboratory is also experiencing shortages of reagents and basic consumables needed to conduct some routine tests.",
+    "He said the shortages had contributed to the referral of patients to private laboratories, where they may have to pay additional costs for diagnostic services.",
+    "Mr Ayem has maintained that the protest is not primarily about salaries or improved conditions of service but concerns the professional administration and independence of allied health workers.",
+    "## Other Allied Health Workers Join Dispute",
+    "The situation intensified after the federation warned that its 22 professional groups would join the industrial action from December 25 if the government failed to advertise the position of an Allied Health Director or appoint an interim director.",
+    "The warning was issued amid calls for the Ministry of Health and hospital management to resolve the outstanding concerns.",
+    "Meanwhile, the Chairman of the Korle Bu Teaching Hospital Board, Professor Titus Beyuo, had earlier said management, the board, the Ministry of Health and the National Labour Commission were engaging to resolve the dispute.",
+    "The continued disruption has raised concerns about patients' access to timely and affordable diagnostic services, particularly during the Christmas holiday period."
+  ]
+},
+{
+  slug: "at-least-10-dead-dozens-injured-in-kumasi-to-navrongo-bus-crash-on-christmas-day",
+  title: "At Least 10 Dead, Dozens Injured In Kumasi-To-Navrongo Bus Crash On Christmas Day",
+  category: "News",
+  author: "Info Desk",
+  date: "December 25, 2026",
+  readTime: "2 min read",
+  image: "/Assets/bus.jfif",
+  imageCaption: "Credit: Web",
+  excerpt: "At least 10 people are reported dead and more than 30 injured after a passenger bus travelling from Kumasi to Navrongo crashed at Arasebepo in the Kintampo area on Christmas morning.",
+  tags: ["Kintampo", "Road Accident", "Bono East Region", "Kumasi", "Navrongo", "Christmas Day", "Ghana"],
+  body: [
+    "<b>At least 10 people have reportedly died, with more than 30 others injured, after a passenger bus travelling from Kumasi to Navrongo crashed at Arasebepo in the Kintampo area of the Bono East Region on Christmas morning.</b>",
+    "The crash occurred in the early hours of Thursday, December 25, 2026, in the Kintampo South District, turning what should have been a festive journey into a tragedy.",
+    "JoyNews reported that emergency responders were attending to the incident, with more than 30 injured passengers reported following the crash.",
+    "## Emergency Response",
+    "The injured victims are reported to have sustained varying degrees of injuries, although further details about their conditions and the health facilities receiving them were not immediately available.",
+    "The circumstances that led to the crash, including the possible cause, had not been officially established in the available reports.",
+    "## Further Details Awaited",
+    "Authorities are expected to provide further information on the identities of the victims, the confirmed casualty figures and the circumstances surrounding the accident.",
+    "The incident has renewed concerns about road safety during the Christmas travel period, when increased passenger movement places additional demands on Ghana's highways."
+  ]
+},
+  {
   slug: "nca-urges-event-organisers-to-request-temporary-mobile-network-sites-to-prevent-congestion",
   title: "NCA Urges Event Organisers To Request Temporary Mobile Network Sites To Prevent Congestion",
   category: "Technology",
