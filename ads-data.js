@@ -32,10 +32,17 @@ const ADS = [
   link: "https://xpresshub.top/deam-data-hub" ,  // any website or page
    
 },
+{
+  id: "ad-006",
+  name: "Circuit1",
+  image: "/Assets/MTN Services and Support Banner copy.png",
+  link: "https://chat.whatsapp.com/EcqdX3S0O3s6F61ZBAvySe" ,  // any website or page
+   
+},
   {
     id: "ad-002",
-    name: "Asante Fashion",
-    image: "/Assets/cig.jfif",
+    name: "Circuit",
+    image: "/Assets/MTN Services and Support Banner copy.png",
     email: "hello@asantefashion.com",      // email only, so it opens the mail app
     subject: "Enquiry from Getinfo Online",
     message: "Hello, I saw your ad on Getinfo Online and would like to know more.",
