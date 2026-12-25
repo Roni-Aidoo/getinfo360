@@ -6,7 +6,7 @@ const ADS = [
     whatsapp: "233595590313",              // international format, digits only (no + or spaces)
     email: "",    // optional fallback
     message: "Hello Eli's Delish, I saw your ad on Getinfo Online and I'm interested.",
-      
+      active: false
   },
   {
     id: "ad-002",
@@ -23,21 +23,21 @@ const ADS = [
   name: "kemichnet",
   image: "/Assets/MTN Fast Affordable Data Plans (1).png",
   link: "https://kemichnet.com/" ,  // any website or page
-   
+   active: false
 },
 {
   id: "ad-005",
   name: "xpresshub",
   image: "/Assets/MTN Services and Support Banner.png",
   link: "https://xpresshub.top/deam-data-hub" ,  // any website or page
-   
+  active: false 
 },
 {
   id: "ad-006",
   name: "Circuit1",
   image: "/Assets/MTN Services and Support Banner copy.png",
   link: "https://chat.whatsapp.com/EcqdX3S0O3s6F61ZBAvySe" ,  // any website or page
-   
+   active: false
 },
   {
     id: "ad-002",
