@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/gift.jfif" alt="GRA Reminds Ghanaians Of Gift Tax Rules During Christmas Season" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-26 at 04.58.18.jpeg" alt="Police Arrest 300 Suspects In Christmas Special Operations Across Greater Accra" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">GRA Reminds Ghanaians Of Gift Tax Rules During Christmas Season</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Ghana Revenue Authority has reminded the public that certain gifts may attract tax, but its published guidelines provide exemptions for gifts from close fa…</p>
-        <a href="https://getinfoonline.com/news/gra-reminds-ghanaians-of-gift-tax-rules-during-christmas-season.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Police Arrest 300 Suspects In Christmas Special Operations Across Greater Accra</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Ghana Police Service has arrested 300 suspects during special Christmas security operations conducted across communities in the Greater Accra Region.</p>
+        <a href="https://getinfoonline.com/news/police-arrest-300-suspects-in-christmas-special-operations-across-greater-accra.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

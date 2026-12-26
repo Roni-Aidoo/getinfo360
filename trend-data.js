@@ -9,6 +9,36 @@
 
 const TRENDING = [
   {
+  slug: "police-arrest-300-suspects-in-christmas-special-operations-across-greater-accra",
+  title: "Police Arrest 300 Suspects In Christmas Special Operations Across Greater Accra",
+  category: "News",
+  author: "Info Desk",
+  date: "December 26, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-26 at 04.58.18.jpeg",
+  imageCaption: "Image of some susupects.",
+  excerpt: "The Ghana Police Service has arrested 300 suspects during special Christmas security operations conducted across communities in the Greater Accra Region.",
+  tags: [
+    "Ghana Police Service",
+    "Greater Accra Region",
+    "Christmas Operations",
+    "Police Arrests",
+    "Crime",
+    "Security",
+    "Ghana"
+  ],
+  body: [
+    "<b>The Ghana Police Service has arrested 300 suspects during special Christmas security operations conducted across various communities in the Greater Accra Region.</b>",
+    "The arrests form part of intensified policing activities aimed at tackling criminal activities and strengthening security during the Christmas festivities.",
+    "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-26 at 04.58.18 (1).jpeg\" alt=\"letter1\" ></div>",
+    "The operations are among measures being undertaken by the Police Service to maintain law and order, protect lives and property, and ensure public safety during the festive season.",
+    "The Police have been conducting special operations in different parts of the country as part of efforts to prevent crime and address security concerns during the Christmas and New Year celebrations.",
+    "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-26 at 04.58.17.jpeg\" alt=\"letter1\" ></div>",
+    "The Service has also urged the public to cooperate with security personnel and report suspicious activities to the appropriate authorities.",
+    "Further details on the specific communities covered, exhibits recovered and the status of the 300 suspects were not available in the information provided."
+  ]
+},
+  {
   slug: "gra-reminds-ghanaians-of-gift-tax-rules-during-christmas-season",
   title: "GRA Reminds Ghanaians Of Gift Tax Rules During Christmas Season",
   category: "Business",
@@ -2252,13 +2282,13 @@ const TRENDING = [
       "## Errors in New Cedi Notes",
       "Ghana's newly introduced Heritage Series banknotes attracted criticism over errors. The GH¢5 note misspelled Dr Kwegyir Aggrey's name, while concerns were raised about the portrait on the GH¢50 note. The Bank of Ghana has promised corrections in subsequent printings.",
       "## Death of Warren Buffett",
-      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.24 (1).jpeg\" alt=\"letter1\" ></div><br>",
+      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.24 (1).jpeg\" alt=\"letter1\" ></div>",
       "The world lost legendary American investor and philanthropist Warren Buffett, who died at age 96. He was famously known as the \"Oracle of Omaha\" and built Berkshire Hathaway into one of the world's largest investment companies.",
       "## Arrest of Nine Students at Adu Gyamfi SHS",
-      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.24.jpeg\" alt=\"letter1\" ></div><br>",
+      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.24.jpeg\" alt=\"letter1\" ></div>",
       "Nine students of Adu Gyamfi Senior High School in the Ashanti Region were arrested and suspended over the alleged assault of a teacher, Daniel Sefa. The Ghana Education Service has condemned the incident and investigations are ongoing",
       "## Spotify Ghana Wrapped 2026",
-      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.24 (2).jpeg\" alt=\"letter1\" ></div><br>",
+      "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.24 (2).jpeg\" alt=\"letter1\" ></div>",
       "Spotify released its 2026 Wrapped results, with Black Sherif emerging as Ghana's most-streamed artiste. His songs also dominated the top three positions on Ghana's most-streamed songs chart. Ghanaian music consumption reportedly increased by 79%.",
       "## 42nd National Farmers' Day",
       "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-05 at 11.23.25.jpeg\" alt=\"letter1\" ></div>",
