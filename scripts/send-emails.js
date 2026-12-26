@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-25 at 12.52.09.jpeg" alt="84 Coaches Apply For Black Stars Job As Three Make Final Shortlist" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/ecg1.jfif" alt="ECG Announces Emergency Power Outage In East Legon Hills, Adenta And Nearby Areas" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">84 Coaches Apply For Black Stars Job As Three Make Final Shortlist</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Fred Pappoe says 84 coaches applied for Ghana&apos;s vacant Black Stars head coach position, with three shortlisted for consideration by the GFA and Sports Ministry…</p>
-        <a href="https://getinfoonline.com/news/84-coaches-apply-for-black-stars-job-three-shortlisted-fred-pappoe.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">ECG Announces Emergency Power Outage In East Legon Hills, Adenta And Nearby Areas</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Electricity Company of Ghana has announced a scheduled emergency power interruption affecting East Legon Hills, New Legon, Lakeside Communities 8 and 9, Ad…</p>
+        <a href="https://getinfoonline.com/news/ecg-announces-emergency-power-outage-in-east-legon-hills-adenta-and-nearby-areas.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

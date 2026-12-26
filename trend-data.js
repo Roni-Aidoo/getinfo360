@@ -9,6 +9,31 @@
 
 const TRENDING = [
   {
+  slug: "ecg-announces-emergency-power-outage-in-east-legon-hills-adenta-and-nearby-areas",
+  title: "ECG Announces Emergency Power Outage In East Legon Hills, Adenta And Nearby Areas",
+  category: "News",
+  author: "Info Desk",
+  date: "December 25, 2026",
+  readTime: "2 min read",
+  image: "/Assets/ecg1.jfif",
+  imageCaption: ".",
+  excerpt: "The Electricity Company of Ghana has announced a scheduled emergency power interruption affecting East Legon Hills, New Legon, Lakeside Communities 8 and 9, Adenta Commandos and surrounding areas on December 26.",
+  tags: ["ECG", "Power Outage", "Dumsor", "East Legon Hills", "Adenta", "Lakeside", "New Legon", "Ghana"],
+  body: [
+    "<b>The Electricity Company of Ghana (ECG) has announced an emergency power interruption scheduled to affect East Legon Hills, New Legon, Lakeside Communities 8 and 9, Adenta Commandos and surrounding areas on Saturday, December 26, 2026.</b>",
+    "According to the company, the planned interruption will take place from 10:00 a.m. to 1:30 p.m. to allow engineers to carry out emergency maintenance works on its network.",
+    "The exercise is expected to temporarily disrupt electricity supply to customers in the affected communities and nearby locations.",
+    "## Areas To Be Affected",
+    "The communities specifically listed by ECG include:",
+    "East Legon Hills, New Legon, Lakeside Community 8, Lakeside Community 9, Adenta Commandos",
+    "Other surrounding communities may also experience the interruption depending on their connection to the affected electricity network.",
+    "## ECG Appeals For Public Cooperation",
+    "ECG has apologised to customers for the inconvenience the planned maintenance may cause and appealed for their understanding and cooperation.",
+    "Residents and businesses in the affected areas are advised to make the necessary arrangements ahead of the interruption, particularly those relying on electricity for business operations, household activities and essential equipment.",
+    "Power supply is expected to be restored after the maintenance exercise is completed."
+  ]
+},
+  {
   slug: "84-coaches-apply-for-black-stars-job-three-shortlisted-fred-pappoe",
   title: "84 Coaches Apply For Black Stars Job As Three Make Final Shortlist",
   category: "Sports",
