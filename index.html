@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6699341794407199"
      crossorigin="anonymous"></script>
-<link rel="Shortcut icon" type="x-icon" href="Assets\g.png?v=v75-20261225-150321">
+<link rel="Shortcut icon" type="x-icon" href="Assets\g.png?v=v76-20261225-192000">
 <title>Getinfo Online — Trending News, Articles & Analysis</title>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -28,7 +28,7 @@
 <meta name="twitter:description" content="Stay updated with the latest happenings through Written Articles from experts">
 <meta name="twitter:image" content="https://www.getinfoonline.com/Assets/GETORI.png">
 <meta name="theme-color" content="#0F3D2E">
-<link rel="icon" href="/favicon.ico?v=v75-20261225-150321">
+<link rel="icon" href="/favicon.ico?v=v76-20261225-192000">
 
 <style>
 /* ============================================================
@@ -48,8 +48,8 @@
   --ink2:#5B6472;
   --brand:#1f0c70;
   --brand-light:#E7F0EA;
-  --gold:#D6A339;
-  --ember:#f88b0f;
+  --gold:#c77110;
+  --ember:#fff;
   --line:#E1E1D6;
   --ash:#E9EAEC;
   --ash-line:#C8CAD0;
@@ -63,7 +63,7 @@
   --font-display:'Montserrat', poppins;
   --font-body:'Public Sans', poppins;
   --font-mono:'Public Sans', poppins;
-  --logo: url('GETORI.png?v=v75-20261225-150321');
+  --logo: url('GETORI.png?v=v76-20261225-192000');
 }
 
 [data-theme="dark"]{
@@ -75,15 +75,15 @@
   --paper1:#14171D;
   --brand:#1f0c70;
   --brand-light:#122019;
-  --gold:#E8BE5C;
-  --ember:#f88b0f;
+  --gold:#c77110;
+  --ember:#1D2027;
   --brando:#fff;
   --line:#23262E;
   --ash:#1D2027;
   --ash-line:#343945;
   --shadow: 0 10px 30px -12px rgba(0,0,0,0.5);
   --shadow-lg: 0 24px 60px -20px rgba(0,0,0,0.6);
-  --logo: url('GETORI1.png?v=v75-20261225-150321');
+ 
 }
 
 *{margin:0;padding:0;box-sizing:border-box;}
@@ -190,8 +190,9 @@ nav.desktop-nav a.top-link:hover, nav.desktop-nav a.top-link.active{
   padding:0 14px; background:var(--ember);
   font-family:var(--font-mono); font-size:0.7rem; letter-spacing:0.08em; text-transform:uppercase;
   font-weight:600; z-index:2;
+  border-top: solid 1px var(--brando);border-bottom: solid 1px var(--brando);
 }
-.ticker .tag .dot{ width:6px; height:6px; border-radius:50%; background:#fff; animation:blink 1.4s infinite; }
+.ticker .tag .dot{ width:6px; height:6px; border-radius:50%; background:var(--brando); animation:blink 1.4s infinite; }
 @keyframes blink{ 0%,100%{opacity:1;} 50%{opacity:0.25;} }
 .ticker-track-wrap{ overflow:hidden; flex:1; }
 .ticker-track{
@@ -352,7 +353,7 @@ main{ padding-top:26px; padding-bottom:60px; }
 }
 .trend-row1:last-child{ border-bottom:none; padding-bottom:0; }
 .trend-row1:first-child{ padding-top:0; }
-.trend-thumb1{ width:70px; height:70px;  overflow:hidden; flex-shrink:0; background:var(--brand-light); }
+.trend-thumb1{ width:90px; height:90px;  overflow:hidden; flex-shrink:0; background:var(--brand-light); }
 .trend-thumb1 img{ width:100%; height:100%; object-fit:cover; }
 .trend-info1 h4{ font-size:0.95rem; font-weight:600; line-height:1.35; }
 .trend-info1 .trend1-date{ font-size:0.75rem; color:var(--ink-soft); margin-top:4px; font-family:var(--font-mono); }
@@ -606,7 +607,7 @@ footer.footer{
 <header class="appbar" id="appbar">
   <div class="container appbar-inner">
     <a href="index.html" class="brand-mark">
-      <img id="site-logo" src="Assets/GETORI.png?v=v75-20261225-150321" alt="Getinfo Online">
+      <img id="site-logo" src="Assets/GETORI.png?v=v76-20261225-192000" alt="Getinfo Online">
     </a>
 
     <nav class="desktop-nav">
@@ -655,7 +656,7 @@ footer.footer{
 
 <!-- ================= LIVE TICKER ================= -->
 <div class="ticker">
-  <div class="tag"><span class="dot"></span> Trending</div>
+  <div class="tag" style="color:var(--brando);"><span class="dot"></span > Trending</div>
   <div class="ticker-track-wrap">
     <div class="ticker-track" id="ticker-track"></div>
   </div>
@@ -691,7 +692,7 @@ footer.footer{
       <!-- ================= TOP STORIES ================= -->
       <section>
         <div class="section-head reveal">
-          <div><span class="eyebrow">TOP STORIES</span></div>
+          <div><span class="eyebrow"></span></div>
         </div>
         <div class="feed-grid reveal" id="feed-grid"></div>
       </section>
@@ -717,12 +718,7 @@ footer.footer{
 
       <!-- ================= QUOTES + ART ================= -->
       <div class="some">
-        <section class="rail-section">
-          <div class="section-head reveal">
-            
-          </div>
-          <div class="hscroll reveal" id="quote-rail"></div>
-        </section>
+        
 
         <section class="rail-section">
           <div class="section-head reveal">
@@ -871,11 +867,11 @@ footer.footer{
 </div>
 
 <!-- Data sources for this page -->
-<script src="/articles-data.js?v=v75-20261225-150321"></script>
-<script src="/Stories-data.js?v=v75-20261225-150321"></script>
-<script src="/trend-data.js?v=v75-20261225-150321"></script>
-<script src="/team-data.js?v=v75-20261225-150321"></script>
-<script src="quote-art-data.js?v=v75-20261225-150321"></script>
+<script src="/articles-data.js?v=v76-20261225-192000"></script>
+<script src="/Stories-data.js?v=v76-20261225-192000"></script>
+<script src="/trend-data.js?v=v76-20261225-192000"></script>
+<script src="/team-data.js?v=v76-20261225-192000"></script>
+<script src="quote-art-data.js?v=v76-20261225-192000"></script>
 <script>
 
 function escapeHtml(str){

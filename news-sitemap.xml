@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/dvla-new-number-plates-to-cost-gh400-from-february-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:00:00.000Z</news:publication_date>
+      <news:title>DVLA New Number Plates To Cost GH¢400 From February 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/uhas-level-400-dietetics-student-linda-entsie-dies-in-akuse-junction-accra-road-crash.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-25T08:00:00.000Z</news:publication_date>
+      <news:title>UHAS Level 400 Dietetics Student Linda Entsie Dies In Akuse Junction–Accra Road Crash</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/korle-bu-laboratory-strike-enters-fifth-day-as-patients-seek-tests-elsewhere-on-christmas.html</loc>
     <news:news>
       <news:publication>
