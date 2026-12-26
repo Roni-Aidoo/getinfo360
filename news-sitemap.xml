@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/gra-reminds-ghanaians-of-gift-tax-rules-during-christmas-season.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:00:00.000Z</news:publication_date>
+      <news:title>GRA Reminds Ghanaians Of Gift Tax Rules During Christmas Season</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/ecg-announces-emergency-power-outage-in-east-legon-hills-adenta-and-nearby-areas.html</loc>
     <news:news>
       <news:publication>
@@ -68,72 +79,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://getinfoonline.com/news/nca-urges-event-organisers-to-request-temporary-mobile-network-sites-to-prevent-congestion.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:00:00.000Z</news:publication_date>
-      <news:title>NCA Urges Event Organisers To Request Temporary Mobile Network Sites To Prevent Congestion</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/us-citizenship-applicants-to-disclose-five-years-of-social-media-accounts-under-new-uscis-rule.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:00:00.000Z</news:publication_date>
-      <news:title>US Citizenship Applicants To Disclose Five Years Of Social Media Accounts Under New USCIS Rule</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/gabriel-pwamang-assumes-role-of-acting-chief-justice-after-baffoe-bonnie-retires.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:00:00.000Z</news:publication_date>
-      <news:title>Justice Gabriel Pwamang Assumes Role Of Acting Chief Justice After Baffoe-Bonnie Retires</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/asiedu-nketiah-denies-authorising-campaign-posters-for-ndc-presidential-nomination.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:00:00.000Z</news:publication_date>
-      <news:title>Asiedu Nketiah Denies Authorising Campaign Posters For NDC Presidential Nomination</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/catherine-pollard-becomes-first-woman-to-lead-un-as-caretaker-secretary-general.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:00:00.000Z</news:publication_date>
-      <news:title>Catherine Pollard Becomes First Woman To Lead UN As Caretaker Secretary-General</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/russian-strikes-kill-at-least-seven-in-kyiv-ahead-of-christmas-ceasefire.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:00:00.000Z</news:publication_date>
-      <news:title>Russian Strikes Kill At Least Seven In Kyiv Ahead Of Christmas Ceasefire</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://getinfoonline.com/news/uae-candidate-lana-nusseibeh-seeks-ghanas-support-for-un-secretary-general-position.html</loc>
     <news:news>
       <news:publication>
@@ -142,17 +87,6 @@
       </news:publication>
       <news:publication_date>2027-12-17T08:00:00.000Z</news:publication_date>
       <news:title>UAE&apos;s UN Secretary-General Candidate Lana Nusseibeh Seeks Ghana&apos;s Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/articles/ronis-folder-death-graduates.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-24T08:00:00.000Z</news:publication_date>
-      <news:title>Roni&apos;s Folder: Death Graduates</news:title>
     </news:news>
   </url>
 </urlset>

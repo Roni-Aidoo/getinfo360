@@ -9,6 +9,38 @@
 
 const TRENDING = [
   {
+  slug: "gra-reminds-ghanaians-of-gift-tax-rules-during-christmas-season",
+  title: "GRA Reminds Ghanaians Of Gift Tax Rules During Christmas Season",
+  category: "Business",
+  author: "Info Desk",
+  date: "December 26, 2026",
+  readTime: "3 min read",
+  image: "/Assets/gift.jfif",
+  imageCaption: "Credit: Web",
+  excerpt: "The Ghana Revenue Authority has reminded the public that certain gifts may attract tax, but its published guidelines provide exemptions for gifts from close family members and different rates depending on the recipient's residency status.",
+  tags: ["GRA", "Gift Tax", "Christmas Gifts", "Ghana Revenue Authority", "Taxation", "Ghana"],
+  body: [
+    "<b>The Ghana Revenue Authority (GRA) has reminded Ghanaians that some gifts received during the Christmas season may attract gift tax, depending on the nature of the gift, the relationship between the giver and recipient, and the recipient's residency status.</b>",
+    "The reminder has drawn attention to the tax implications of receiving valuable presents, including money, land, vehicles, shares and other assets from friends, relatives and other individuals.",
+    "However, the GRA's published gift tax guidelines clarify that the applicable rate is not a flat 25 per cent for every recipient.",
+    "## What Is The Gift Tax Rate?",
+    "According to the GRA's official gift tax information, gifts received in respect of employment or business are added to the recipient's employment or business income and taxed at the applicable graduated rates.",
+    "For gifts classified as investment income, the published guidelines specify a rate of 15 per cent for resident Ghanaians and 25 per cent for non-resident Ghanaians.",
+    "The value of a taxable gift is determined using its market value at the time it is received.",
+    "## Gifts Exempted From Tax",
+    "The GRA identifies several categories of gifts that are exempt from gift tax. These include gifts received under a will or through intestacy, as well as gifts from a person's spouse, child, parent, brother, sister, aunt, uncle, nephew or niece.",
+    "Gifts made to religious bodies for public or charitable purposes are also covered by the exemptions.",
+    "This means that the exemption is not limited to gifts from a husband, wife, child or parent, as other specified family relationships are included in the Authority's published guidance.",
+    "## What Recipients Must Do",
+    "For taxable gifts that are not received in respect of employment or business, the GRA requires recipients to submit a written return within 21 days of receiving the gift.",
+    "The return must include a description and location of the gift, its total value, the calculation of the tax payable and the full name and address of the person who gave it.",
+    "The tax payment is due when the return is submitted to the Authority.",
+    "## Advice To The Public",
+    "The GRA's reminder highlights the importance of understanding the tax rules before accepting or transferring valuable gifts.",
+    "Members of the public are encouraged to consult the Authority's official gift tax guidelines or seek clarification where the tax treatment of a particular gift is uncertain."
+  ]
+},
+  {
   slug: "ecg-announces-emergency-power-outage-in-east-legon-hills-adenta-and-nearby-areas",
   title: "ECG Announces Emergency Power Outage In East Legon Hills, Adenta And Nearby Areas",
   category: "News",
