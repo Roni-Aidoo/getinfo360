@@ -9,6 +9,36 @@
 
 const TRENDING = [
   {
+  slug: "84-coaches-apply-for-black-stars-job-three-shortlisted-fred-pappoe",
+  title: "84 Coaches Apply For Black Stars Job As Three Make Final Shortlist",
+  category: "Sports",
+  author: "Info Desk",
+  date: "December 25, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-25 at 12.52.09.jpeg",
+  imageCaption: ".",
+  excerpt: "Fred Pappoe says 84 coaches applied for Ghana's vacant Black Stars head coach position, with three shortlisted for consideration by the GFA and Sports Ministry. Eight applicants had Ghanaian heritage, but none of the final three has won AFCON.",
+  tags: ["Black Stars", "Fred Pappoe", "GFA", "Sports Ministry", "Ghana Football", "AFCON", "Coaching Appointment"],
+  body: [
+    "<b>A total of 84 coaches applied for the vacant Black Stars head coach position, but only three have made the final shortlist submitted to the Ghana Football Association (GFA) and the Ministry of Sports and Recreation, search committee chairman Fred Pappoe has disclosed.</b>",
+    "Pappoe made the revelation during an interview on Asempa FM on Friday, December 25, 2026, following the submission of the committee's final report and recommendations to the two institutions.",
+    "He confirmed that the committee had completed its assessment and forwarded three names for consideration as Ghana searches for a substantive replacement for former head coach Carlos Queiroz.",
+    "## Eight Applicants Had Ghanaian Heritage",
+    "According to Pappoe, eight of the 84 applicants had Ghanaian lineage, although he did not disclose their identities or confirm whether any of them made the final shortlist.",
+    "The committee chairman also revealed that none of the three shortlisted candidates has previously won the Africa Cup of Nations (AFCON).",
+    "The identities of the three recommended coaches have not yet been made public.",
+    "## GFA And Sports Ministry To Decide",
+    "The five-member search committee was established in October 2026 to identify and recommend a suitable candidate for the Black Stars coaching position following Queiroz's departure.",
+    "The GFA and the Sports Ministry will now review the committee's recommendations before deciding on the appointment of the next head coach.",
+    "Pappoe expressed confidence in the recruitment process but stressed that appointing a coach alone would not be enough to improve the team's performance.",
+    "He called for improvements in Ghana's football infrastructure and the general working environment to provide the new technical team with the necessary support.",
+    "## Black Stars Face Crucial 2027 AFCON Qualifiers",
+    "The incoming head coach will inherit the responsibility of guiding Ghana through the remaining 2027 AFCON qualifying matches against Côte d'Ivoire and The Gambia in March 2027.",
+    "The Black Stars revived their qualification campaign in November after recording consecutive victories over Somalia under an interim technical team led by Kim Lars Björkegren, alongside Ibrahim Tanko and Godwin Attram.",
+    "Ghana will be hoping to secure qualification for the tournament after missing the 2025 AFCON finals in Morocco."
+  ]
+},
+  {
   slug: "dvla-new-number-plates-to-cost-gh400-from-february-2027",
   title: "DVLA New Number Plates To Cost GH¢400 From February 2027",
   category: "News",

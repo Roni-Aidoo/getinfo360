@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-25 at 11.18.57.jpeg" alt="DVLA New Number Plates To Cost GH¢400 From February 2027" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-25 at 12.52.09.jpeg" alt="84 Coaches Apply For Black Stars Job As Three Make Final Shortlist" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">DVLA New Number Plates To Cost GH¢400 From February 2027</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The DVLA will introduce new vehicle number plates costing GH¢400 from February 1, 2027. Existing vehicle owners will also receive new registration numbers, exc…</p>
-        <a href="https://getinfoonline.com/news/dvla-new-number-plates-to-cost-gh400-from-february-2027.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">84 Coaches Apply For Black Stars Job As Three Make Final Shortlist</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Fred Pappoe says 84 coaches applied for Ghana&apos;s vacant Black Stars head coach position, with three shortlisted for consideration by the GFA and Sports Ministry…</p>
+        <a href="https://getinfoonline.com/news/84-coaches-apply-for-black-stars-job-three-shortlisted-fred-pappoe.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
