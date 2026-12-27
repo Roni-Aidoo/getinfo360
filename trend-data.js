@@ -9,6 +9,47 @@
 
 const TRENDING = [
   {
+  slug: "boko-haram-kills-56-chadian-soldiers-and-injures-145-others-near-niger-border",
+  title: "Boko Haram Kills 56 Chadian Soldiers, Injures 145 Others Near Niger Border",
+  category: "World News",
+  author: "Info Desk",
+  date: "December 26, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-26 at 11.12.31.jpeg",
+  imageCaption: "Chadian soldiers at a military base in the Lake Chad region.",
+  excerpt: "A deadly Boko Haram attack in Chad's Lake Chad region has left 56 soldiers dead and 145 others injured, according to the Chadian military.",
+  tags: [
+    "Boko Haram",
+    "Chad",
+    "Niger",
+    "Lake Chad",
+    "Terrorism",
+    "African Union",
+    "West Africa",
+    "Security"
+  ],
+  body: [
+    "<b>At least 56 Chadian soldiers have been killed and 145 others injured following an attack attributed to Boko Haram in the Lake Chad region, near Chad's border with Niger.</b>",
+    "The Chadian army announced the casualties in a statement read on national television on Friday, December 25, following the attack on a military patrol on Thursday, December 24.",
+    "Army spokesperson General Chanane Issakha Acheikh confirmed the casualties, describing the deceased soldiers as martyrs. He said three of the injured personnel were in serious condition.",
+    "The area commander, General Baradine Souleymane Ahmat, was also among those wounded in the attack.",
+    "## Military Reports Heavy Losses Among Insurgents",
+    "The Chadian military said its forces killed more than 200 Boko Haram fighters and injured another 79 during the confrontation. The army also reported that four senior figures within the armed group were among those killed.",
+    "These figures were provided by the Chadian military and have not been independently verified.",
+    "## Chad's President Vows To Pursue Attackers",
+    "President Mahamat Idriss Déby Itno vowed to pursue those responsible for the attack and said the situation was under control. He also expressed support for the armed forces following the heavy losses.",
+    "According to Reuters, the Chadian president said the militants had fled back into neighbouring Niger, while military operations to pursue them continued.",
+    "## Continuing Security Challenges Around Lake Chad",
+    "The Lake Chad region, shared by Chad, Niger, Nigeria and Cameroon, has experienced years of violence involving Boko Haram and its splinter group, Islamic State West Africa Province (ISWAP).",
+    "The countries established the Multinational Joint Task Force in 2015 to coordinate efforts against armed groups operating around the Lake Chad Basin. However, Niger announced its withdrawal from the force in March 2025.",
+    "The latest attack highlights the continuing security challenges facing countries around the basin despite years of military operations against insurgent groups.",
+    "## African Union Condemns Attack",
+    "The African Union Commission Chairperson, Mahmoud Ali Youssouf, condemned the attack and called for a strengthened and coordinated regional response to terrorism.",
+    "French President Emmanuel Macron also condemned the violence and expressed solidarity with Chad and the families of the victims.",
+    "The attack is among the deadliest recent assaults on Chad's military and has renewed concerns about the ability of armed groups to carry out cross-border operations in the Lake Chad region."
+  ]
+},
+  {
   slug: "moon-jupiter-and-mars-to-form-eye-catching-line-in-ghanaian-night-sky",
   title: "How To See The Moon, Jupiter And Mars In A Line Over Ghana Tonight",
   category: "Science",

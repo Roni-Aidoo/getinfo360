@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-26 at 10.10.46.jpeg" alt="How To See The Moon, Jupiter And Mars In A Line Over Ghana Tonight" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-26 at 11.12.31.jpeg" alt="Boko Haram Kills 56 Chadian Soldiers, Injures 145 Others Near Niger Border" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">How To See The Moon, Jupiter And Mars In A Line Over Ghana Tonight</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Skywatchers in Ghana can look towards the eastern sky late tonight to see the Moon, bright Jupiter and reddish Mars forming a striking celestial arrangement. N…</p>
-        <a href="https://getinfoonline.com/news/moon-jupiter-and-mars-to-form-eye-catching-line-in-ghanaian-night-sky.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Boko Haram Kills 56 Chadian Soldiers, Injures 145 Others Near Niger Border</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">A deadly Boko Haram attack in Chad&apos;s Lake Chad region has left 56 soldiers dead and 145 others injured, according to the Chadian military.</p>
+        <a href="https://getinfoonline.com/news/boko-haram-kills-56-chadian-soldiers-and-injures-145-others-near-niger-border.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
