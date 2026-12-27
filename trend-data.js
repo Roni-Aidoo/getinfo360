@@ -9,6 +9,80 @@
 
 const TRENDING = [
   {
+  slug: "legon-vice-chancellor-warns-news-cards-on-social-media-help-false-stories-spread",
+  title: "News Cards On Social Media Help False Stories Spread – Legon Vice-Chancellor Warns",
+  category: "News",
+  author: "Info Desk",
+  date: "December 26, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-26 at 07.59.55.jpeg",
+  imageCaption: "Professor Nana Aba Appiah Amfo, Vice-Chancellor of the University of Ghana.",
+  excerpt: "University of Ghana Vice-Chancellor Professor Nana Aba Appiah Amfo has warned that misleading news cards shared on social media can spread false information rapidly and make corrections difficult.",
+  tags: [
+    "Nana Aba Appiah Amfo",
+    "University of Ghana",
+    "Legon",
+    "Fake News",
+    "Misinformation",
+    "Social Media",
+    "Ghana Journalists Association",
+    "Journalism"
+  ],
+  body: [
+    "<b>University of Ghana Vice-Chancellor, Professor Nana Aba Appiah Amfo, has cautioned that news cards shared on social media can contribute to the rapid spread of false information, making it difficult to correct misleading stories once they gain widespread attention.</b>",
+    "She raised the concern during the Ghana Journalists Association (GJA) annual dinner held in Accra on Wednesday, December 23, 2026, where she addressed challenges facing journalism and the media industry.",
+    "Prof. Amfo expressed concern about sensational reporting, misleading headlines and allegations presented as established facts. She urged journalists to prioritise accuracy over the pressure to publish stories quickly.",
+    "## Corrections Must Receive Equal Attention",
+    "The Vice-Chancellor stressed that when false information is circulated through news cards and other social media content, subsequent corrections should receive prominence comparable to the original reports.",
+    "She noted that correcting misinformation becomes particularly challenging after misleading content has been widely shared across digital platforms.",
+    "## How The Public Can Identify False News Cards",
+    "Prof. Amfo encouraged social media users to take steps to verify news cards before sharing them. She advised readers to check whether the same story appears on the media organisation's official website or verified social media accounts.",
+    "She also urged the public to examine publication dates, logos and spelling, explaining that old news cards can be recirculated as though they contain new developments.",
+    "Her warning comes amid concerns about fabricated newspaper front pages and other misleading content generated using artificial intelligence, including examples circulating in Nigeria ahead of its elections.",
+    "## Call For Stronger Media-Academic Collaboration",
+    "Prof. Amfo also called for closer collaboration between universities and media organisations in areas such as digital literacy, artificial intelligence, research and journalism ethics.",
+    "Meanwhile, Chief of Staff Julius Debrah, who attended the event, emphasised the importance of accuracy and the protection of journalists in strengthening democracy.",
+    "GJA President Albert Kwabena Dwumfour also outlined the association's priorities for 2027, including monitoring campaign promises and public spending. He expressed the ambition of seeing Ghana rank among Africa's top three countries in the next World Press Freedom Index.",
+    "The discussions highlighted the growing responsibility of journalists, media organisations and social media users to verify information and prevent misleading content from undermining public trust."
+  ]
+},
+  {
+  slug: "ghana-card-to-be-accepted-for-ecowas-travel-without-passport-from-january-2027",
+  title: "Ghana Card To Be Accepted For ECOWAS Travel Without Passport From January 2027",
+  category: "News",
+  author: "Info Desk",
+  date: "December 26, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-26 at 07.44.22.jpeg",
+  imageCaption: "Ghana Border Credit: Web",
+  excerpt: "Ghanaians will be able to use the Ghana Card instead of an international passport when travelling across ECOWAS member states by road, air or sea from January 1, 2027.",
+  tags: [
+    "Ghana Card",
+    "ECOWAS",
+    "Regional Travel",
+    "Ghana Immigration Service",
+    "Passport",
+    "Yellow Fever Certificate",
+    "West Africa",
+    "January 2027"
+  ],
+  body: [
+    "<b>Ghanaians will be able to use their Ghana Cards to travel across the Economic Community of West African States (ECOWAS) without an international passport from January 1, 2027.</b>",
+    "The arrangement follows a decision by ECOWAS leaders to recognise the ECOWAS National Biometric Identity Card (ENBIC) as a valid travel document at official air, land and sea border crossings across the subregion.",
+    "The decision was reaffirmed at the 70th Ordinary Session of the ECOWAS Authority of Heads of State and Government in Abuja, Nigeria, in December 2026.",
+    "## What Travellers Need To Know",
+    "For Ghanaian citizens, the Ghana Card is the recognised biometric identity document under the arrangement. It will serve as proof of identity and ECOWAS citizenship when crossing official borders within the regional bloc.",
+    "The recognition applies to travel by road, air and sea. ECOWAS member states have also been directed to put the necessary administrative and technical arrangements in place to verify the cards at border checkpoints.",
+    "## Countries Not Covered By The Arrangement",
+    "The new travel arrangement applies to the 12 countries that remain members of ECOWAS. Mali, Burkina Faso and Niger are not covered because they withdrew from the regional bloc in January 2025 and subsequently formed the Alliance of Sahel States with one another.",
+    "Travellers heading to those three countries should therefore check the applicable entry requirements before departure.",
+    "## Yellow Fever Certificate Still Required",
+    "The Ghana Card arrangement does not automatically remove the requirement for a yellow fever vaccination certificate. Although Ghana has proposed that ECOWAS review the requirement, the regional authorities are still expected to consult health ministers and consider possible changes.",
+    "The yellow fever certificate requirement remains in force pending a formal decision. Travellers should continue to carry their vaccination certificates when travelling across the subregion.",
+    "The development is expected to make regional travel more convenient for citizens, traders and other travellers by reducing their dependence on international passports for journeys within ECOWAS."
+  ]
+},
+  {
   slug: "police-arrest-300-suspects-in-christmas-special-operations-across-greater-accra",
   title: "Police Arrest 300 Suspects In Christmas Special Operations Across Greater Accra",
   category: "News",

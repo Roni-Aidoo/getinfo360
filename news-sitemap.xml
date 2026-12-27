@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/legon-vice-chancellor-warns-news-cards-on-social-media-help-false-stories-spread.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:00:00.000Z</news:publication_date>
+      <news:title>News Cards On Social Media Help False Stories Spread – Legon Vice-Chancellor Warns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/ghana-card-to-be-accepted-for-ecowas-travel-without-passport-from-january-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-26T08:00:00.000Z</news:publication_date>
+      <news:title>Ghana Card To Be Accepted For ECOWAS Travel Without Passport From January 2027</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/police-arrest-300-suspects-in-christmas-special-operations-across-greater-accra.html</loc>
     <news:news>
       <news:publication>
