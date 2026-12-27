@@ -9,6 +9,46 @@
 
 const TRENDING = [
   {
+  slug: "moon-jupiter-and-mars-to-form-eye-catching-line-in-ghanaian-night-sky",
+  title: "How To See The Moon, Jupiter And Mars In A Line Over Ghana Tonight",
+  category: "Science",
+  author: "Info Desk",
+  date: "December 26, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-26 at 10.10.46.jpeg",
+  imageCaption: "An illustration of the Moon and planets appearing together in the night sky.",
+  excerpt: "Skywatchers in Ghana can look towards the eastern sky late tonight to see the Moon, bright Jupiter and reddish Mars forming a striking celestial arrangement. No telescope is needed.",
+  tags: [
+    "Moon",
+    "Jupiter",
+    "Mars",
+    "Astronomy",
+    "Night Sky",
+    "Stargazing",
+    "Ghana",
+    "December 2026"
+  ],
+  body: [
+    "<b>Skywatchers across Ghana will have an opportunity to witness a striking celestial arrangement late tonight, Saturday, December 26, as the Moon, Jupiter and Mars appear together in the night sky.</b>",
+    "The three celestial bodies will be visible to the naked eye, weather permitting, giving people an opportunity to enjoy an astronomical display without needing a telescope or specialised equipment.",
+    "According to astronomical forecasts for Accra, the Moon rises at approximately 8:42 p.m., followed by Jupiter at about 9:28 p.m. Mars rises around 10:20 p.m., placing all three above the horizon by approximately 11 p.m.",
+    "## Where And When To Look",
+    "People hoping to observe the arrangement should look towards the east and east-northeast from around 11 p.m. The Moon and Jupiter will be among the brightest objects in that part of the sky, while Mars will appear farther along the same broad celestial arrangement.",
+    "The objects will gradually rise higher as the night progresses. The arrangement is expected to be visible for several hours, with the objects moving across the sky towards the western horizon as the night continues.",
+    "## How To Identify The Three Objects",
+    "The Moon will be the easiest object to recognise because of its size and brightness. It will appear in a waning gibbous phase, meaning more than half of its visible surface will be illuminated.",
+    "Jupiter will appear as a very bright, steady point of light close to the Moon. It is expected to be the brightest planet in the arrangement, making it relatively easy to identify.",
+    "Mars, on the other hand, will appear as a smaller orange-red point of light. Its distinctive colour can help observers distinguish it from nearby stars.",
+    "A bright star, Regulus, will also appear in the same region of the sky, adding another point to the celestial pattern. The objects will form a broad arc rather than a perfectly straight line.",
+    "## A Good Opportunity For Stargazing",
+    "The arrangement is part of a sequence of movements involving the Moon and planets in the constellation Leo. The Moon changes its position against the background stars from night to night, which is why its apparent closeness to different planets changes.",
+    "The Moon is expected to appear particularly close to Jupiter on December 27, while it will move closer to Mars on December 28.",
+    "For the best viewing experience, observers should choose an open location with a clear view of the eastern horizon, away from tall buildings and bright artificial lights. Clear skies will also be important, as clouds can obstruct the view.",
+    "Although a telescope is not necessary, binoculars may offer a closer look at the surrounding stars. Anyone taking photographs can use a phone camera's night mode, although capturing all three objects clearly may require some adjustments.",
+    "The celestial display offers an opportunity for families, students and astronomy enthusiasts in Ghana to observe the movements of objects in our solar system and appreciate the night sky."
+  ]
+},
+  {
   slug: "legon-vice-chancellor-warns-news-cards-on-social-media-help-false-stories-spread",
   title: "News Cards On Social Media Help False Stories Spread – Legon Vice-Chancellor Warns",
   category: "News",
