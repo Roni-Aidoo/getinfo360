@@ -9,6 +9,49 @@
 
 const TRENDING = [
   {
+  slug: "30-units-of-electricity-to-cost-gh30-as-new-tariffs-take-effect-january-1",
+  title: "30 Units Of Electricity To Cost GH¢30 As New Tariffs Take Effect January 1",
+  category: "Business",
+  author: "Info Desk",
+  date: "December 28, 2026",
+  readTime: "3 min read",
+  image: "/Assets/ecgme.webp",
+  imageCaption: "An electricity prepaid meter used by households in Ghana.",
+  excerpt: "Electricity consumers in Ghana will face a sharp difference in monthly bills under the new tariff structure, with 30 units costing about GH¢30 while 31 units could cost approximately GH¢77.",
+  tags: [
+    "Electricity Tariffs",
+    "PURC",
+    "ECG",
+    "NEDCo",
+    "Prepaid Electricity",
+    "Ghana",
+    "Utility Bills",
+    "January 2027"
+  ],
+  body: [
+    "<b>Electricity consumers in Ghana will pay approximately GH¢30 for 30 units of electricity and about GH¢77 for 31 units under the new electricity tariffs taking effect on Friday, January 1, 2027.</b>",
+    "The Public Utilities Regulatory Commission (PURC) announced a 3.80 per cent increase in electricity tariffs for the first quarter of 2027, with the adjustment affecting residential and other customer categories.",
+    "The difference in the cost of consuming 30 and 31 units is drawing attention because households that exceed the lifeline consumption limit lose access to the lower tariff category.",
+    "## How Much Will 30 And 31 Units Cost?",
+    "Under the revised tariff structure, residential consumers who qualify for the lifeline category and use up to 30 kilowatt-hours (kWh) will pay 93.3506 pesewas per unit, compared with the previous rate of 89.9315 pesewas.",
+    "The monthly lifeline service charge remains GH¢2.13. Using the revised rates, a household consuming 30 units will pay approximately GH¢30.14 before any additional applicable levies and taxes.",
+    "However, households consuming 31 units move into the standard residential tariff category. The standard rate for residential consumption up to 300 units increases to 211.4972 pesewas per kWh, with a monthly service charge of approximately GH¢10.73.",
+    "Based on the applicable charges and levies, 31 units could cost approximately GH¢77, depending on the final billing calculation.",
+    "## Why One Extra Unit Makes Such A Difference",
+    "The significant difference comes from the way the lifeline tariff is structured. The discounted rate is available only to qualifying households whose monthly electricity consumption does not exceed 30 units.",
+    "Once consumption goes beyond that threshold, the household is moved to the standard residential tariff category rather than paying the lifeline rate for the first 30 units and the higher rate only for the additional unit.",
+    "This means that consuming just one additional unit can result in a substantial increase in the monthly electricity bill.",
+    "## New Electricity Tariffs From January 1",
+    "The PURC's first-quarter review increased electricity tariffs by 3.80 per cent and water tariffs by 2.35 per cent. The adjustments follow the Commission's quarterly review of utility charges, which considers factors including inflation, exchange rates, natural gas prices and the electricity generation mix.",
+    "The Commission said the adjustments were intended to maintain the financial viability of utility service providers while considering consumers' welfare.",
+    "The new rates will apply from Friday, January 1, 2027, through the first quarter of the year.",
+    "## What Consumers Should Do",
+    "Households that qualify for the lifeline category may want to monitor their monthly electricity consumption carefully to avoid unexpectedly exceeding the 30-unit limit.",
+    "Consumers are also encouraged to check their prepaid receipts and billing statements to understand the energy charges, service charges and applicable levies included in their purchases.",
+    "The new tariff structure is expected to affect household electricity budgets as consumers begin the first quarter of 2027."
+  ]
+},
+  {
   slug: "at-least-21-die-in-cameroon-stadium-crush-as-tiakola-cancels-remaining-tour-dates",
   title: "At Least 21 Die In Cameroon Stadium Crush As Tiakola Cancels Remaining Tour Dates",
   category: "World News",

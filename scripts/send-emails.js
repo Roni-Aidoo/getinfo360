@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/cama.jfif" alt="At Least 21 Die In Cameroon Stadium Crush As Tiakola Cancels Remaining Tour Dates" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/ecgme.webp" alt="30 Units Of Electricity To Cost GH¢30 As New Tariffs Take Effect January 1" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">At Least 21 Die In Cameroon Stadium Crush As Tiakola Cancels Remaining Tour Dates</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">A deadly crowd crush at a concert venue in Cameroon has claimed at least 21 lives and injured 31 others, prompting French-Congolese rapper Tiakola to cancel th…</p>
-        <a href="https://getinfoonline.com/news/at-least-21-die-in-cameroon-stadium-crush-as-tiakola-cancels-remaining-tour-dates.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">30 Units Of Electricity To Cost GH¢30 As New Tariffs Take Effect January 1</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Electricity consumers in Ghana will face a sharp difference in monthly bills under the new tariff structure, with 30 units costing about GH¢30 while 31 units c…</p>
+        <a href="https://getinfoonline.com/news/30-units-of-electricity-to-cost-gh30-as-new-tariffs-take-effect-january-1.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
