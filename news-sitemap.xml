@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/at-least-21-die-in-cameroon-stadium-crush-as-tiakola-cancels-remaining-tour-dates.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:00:00.000Z</news:publication_date>
+      <news:title>At Least 21 Die In Cameroon Stadium Crush As Tiakola Cancels Remaining Tour Dates</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/trump-threatens-to-ban-money-transfers-from-united-states-to-somalia.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:00:00.000Z</news:publication_date>
+      <news:title>Trump Says He Will Ban Money Transfers From The US To Somalia</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/nacoc-raids-accra-drug-dens-and-discovers-narcotics-hidden-under-fireworks.html</loc>
     <news:news>
       <news:publication>

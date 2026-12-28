@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-27 at 12.53.20 (1).jpeg" alt="NACOC Raids Accra Drug Dens And Finds Narcotics Hidden Under Fireworks" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/cama.jfif" alt="At Least 21 Die In Cameroon Stadium Crush As Tiakola Cancels Remaining Tour Dates" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NACOC Raids Accra Drug Dens And Finds Narcotics Hidden Under Fireworks</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Narcotics Control Commission has raided suspected drug dens around Madina and intercepted motorbikes in Haatso and Taifa as part of renewed efforts to tack…</p>
-        <a href="https://getinfoonline.com/news/nacoc-raids-accra-drug-dens-and-discovers-narcotics-hidden-under-fireworks.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">At Least 21 Die In Cameroon Stadium Crush As Tiakola Cancels Remaining Tour Dates</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">A deadly crowd crush at a concert venue in Cameroon has claimed at least 21 lives and injured 31 others, prompting French-Congolese rapper Tiakola to cancel th…</p>
+        <a href="https://getinfoonline.com/news/at-least-21-die-in-cameroon-stadium-crush-as-tiakola-cancels-remaining-tour-dates.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

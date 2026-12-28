@@ -9,6 +9,82 @@
 
 const TRENDING = [
   {
+  slug: "at-least-21-die-in-cameroon-stadium-crush-as-tiakola-cancels-remaining-tour-dates",
+  title: "At Least 21 Die In Cameroon Stadium Crush As Tiakola Cancels Remaining Tour Dates",
+  category: "World News",
+  author: "Info Desk",
+  date: "December 28, 2026",
+  readTime: "3 min read",
+  image: "/Assets/cama.jfif",
+  imageCaption: "Fans gathered outside a stadium in Yaoundé, Cameroon.",
+  excerpt: "A deadly crowd crush at a concert venue in Cameroon has claimed at least 21 lives and injured 31 others, prompting French-Congolese rapper Tiakola to cancel the remaining dates of his African tour.",
+  tags: [
+    "Cameroon",
+    "Tiakola",
+    "Stadium Crush",
+    "Yaounde",
+    "Concert Safety",
+    "Africa",
+    "World News"
+  ],
+  body: [
+    "<b>At least 21 people have died and 31 others have been injured following a crowd crush at a military stadium in Yaoundé, the capital of Cameroon, ahead of a concert by French-Congolese rapper Tiakola.</b>",
+    "The incident occurred on Saturday, December 26, 2026, as thousands of fans gathered at the stadium in the Ngoa-Ekellé area to attend the performance, which was part of the musician's African tour.",
+    "According to Cameroon's Prime Minister's Office, the reported death toll is provisional. The 31 injured people were receiving medical attention, with none reported to be in critical condition at the time of the announcement.",
+    "## What Happened At The Stadium?",
+    "Witness accounts indicate that large numbers of concertgoers attempted to enter through limited access points, leading to severe overcrowding and pushing among the waiting crowd.",
+    "The situation reportedly worsened as ticket checks slowed entry, leaving people caught in the congested area struggling to move.",
+    "Most of those affected were young people, according to the government statement.",
+    "## Tiakola Cancels Remaining Tour Dates",
+    "Following the tragedy, Tiakola's management announced the cancellation of the remaining dates of his African tour.",
+    "The artist's team expressed sorrow over the deaths and injuries, stressing that nobody should lose their life while attending a concert.",
+    "The cancellation comes as authorities work to establish the circumstances surrounding the incident and determine responsibility.",
+    "## Authorities Begin Response",
+    "Cameroon's government has expressed condolences to the families of those who died and called for calm while investigations continue.",
+    "The incident has renewed concerns about crowd management, venue capacity, ticketing arrangements and emergency access at major public events.",
+    "The tragedy also highlights the importance of proper crowd-control measures and adequate safety planning when large numbers of people gather for entertainment events."
+  ]
+},
+{
+  slug: "trump-threatens-to-ban-money-transfers-from-united-states-to-somalia",
+  title: "Trump Says He Will Ban Money Transfers From The US To Somalia",
+  category: "World News",
+  author: "Info Desk",
+  date: "December 28, 2026",
+  readTime: "3 min read",
+  image: "/Assets/trumpo.jfif",
+  imageCaption: "US President Donald Trump ",
+  excerpt: "US President Donald Trump says he plans to stop money transfers from the United States to Somalia, accusing some recipients of links to criminal and extremist groups without providing supporting evidence.",
+  tags: [
+    "Donald Trump",
+    "United States",
+    "Somalia",
+    "Remittances",
+    "Money Transfers",
+    "Somali Community",
+    "Immigration",
+    "World News"
+  ],
+  body: [
+    "<b>United States President Donald Trump has announced plans to ban money transfers from the United States to Somalia, a move that could affect thousands of Somali families who depend on financial support from relatives living abroad.</b>",
+    "Trump made the announcement in a social media post on Sunday, December 27, 2026, saying he had directed his administration to introduce a ban on remittances sent from the United States to the East African country.",
+    "The US president argued that money sent to Somalia was routinely finding its way into the hands of criminals, terrorists and extremist groups. However, he did not provide evidence to support the broad allegations.",
+    "## Why Trump Wants To Stop The Transfers",
+    "Trump linked his proposed restriction to allegations of welfare fraud involving members of the Somali community in the United States, particularly in Minnesota, which has one of the country's largest Somali populations.",
+    "He claimed that money obtained through fraudulent welfare activities was being transferred to Somalia and potentially reaching criminal organisations.",
+    "The proposed measure forms part of his administration's wider immigration and enforcement actions affecting Somali nationals and the Somali-American community.",
+    "## Why Remittances Matter To Somalia",
+    "Money transfers from Somalis living abroad play an important role in supporting households in Somalia.",
+    "Families commonly rely on remittances to pay for food, education, healthcare, housing and other essential needs. The World Bank and humanitarian organisations have repeatedly highlighted the importance of these financial flows to the country's economy.",
+    "A broad restriction on transfers from the United States could therefore affect households that depend on relatives abroad for their daily needs.",
+    "## Has The Ban Taken Effect?",
+    "As of December 28, 2026, Trump's announcement represents a proposed government action rather than confirmation that all transfers have already been stopped.",
+    "The administration has not publicly clarified the full implementation arrangements, including how the proposed restriction would affect US citizens, financial institutions and ordinary Somali families.",
+    "The announcement is expected to attract further scrutiny over its legal basis, national security justification and possible humanitarian consequences.",
+    "If implemented, the measure could have significant implications for Somalia's economy and the millions of people who rely on financial support from relatives living outside the country."
+  ]
+},
+  {
   slug: "nacoc-raids-accra-drug-dens-and-discovers-narcotics-hidden-under-fireworks",
   title: "NACOC Raids Accra Drug Dens And Finds Narcotics Hidden Under Fireworks",
   category: "News",
