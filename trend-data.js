@@ -9,6 +9,46 @@
 
 const TRENDING = [
   {
+  slug: "small-arms-commission-warns-parents-against-buying-bubble-guns-for-children",
+  title: "Don't Buy Bubble Guns For Children, Small Arms Commission Tells Parents",
+  category: "News",
+  author: "Info Desk",
+  date: "December 27, 2026",
+  readTime: "3 min read",
+  image: "/Assets/bg.jfif",
+  imageCaption: "Bubble guns have become popular among children during the Christmas season.",
+  excerpt: "The National Commission on Small Arms and Light Weapons has cautioned parents against buying bubble guns for children, warning that the toys could make firearms appear normal to young people.",
+  tags: [
+    "Small Arms Commission",
+    "Bubble Guns",
+    "Gyabi Asante",
+    "Child Safety",
+    "Gun Violence",
+    "Ghana",
+    "Christmas"
+  ],
+  body: [
+    "<b>The National Commission on Small Arms and Light Weapons has urged parents in Ghana not to buy bubble guns for their children, warning that the gun-shaped toys could influence how young people perceive firearms.</b>",
+    "The Commission's Director of Policy, Planning, Monitoring and Evaluation, Gyabi Asante, said allowing children to play with bubble guns could make real guns appear normal to them, raising concerns about efforts to promote responsible attitudes towards firearms.",
+    "Speaking on Rainbow Radio's Nyankonton Mu Nsem programme, Mr Asante argued that although bubble guns may appear harmless because they produce bubbles, they do not help children develop an appropriate understanding of firearm safety and responsible handling.",
+    "## Why The Commission Is Concerned",
+    "Mr Asante explained that children often imitate behaviours they observe in their surroundings. He therefore cautioned that exposing them to gun-shaped toys could send the wrong message about firearms during their formative years.",
+    "He suggested that adults, rather than children, should use the toys, stressing that parents must be careful about the activities and objects they introduce to their children.",
+    "The Commission also intends to intensify public education on the issue and is considering whether measures, potentially including legislation, should be introduced to monitor the use of bubble guns in Ghana.",
+    "## Debate Over Toy Guns And Children's Behaviour",
+    "The Commission's concerns have also drawn attention to research on whether playing with toy weapons influences children's behaviour later in life.",
+    "Mr Asante referred to research from the United States which he said linked some cases of child-related gun violence to early exposure to toy guns.",
+    "However, research findings on the relationship are not unanimous. A 2018 study involving more than 2,000 mothers in Britain found that the association between childhood toy-weapon play and later teenage criminal behaviour was very small after other factors were considered.",
+    "This distinction is important because playing with a toy gun does not, by itself, establish that a child will develop violent behaviour.",
+    "## Different Views On Bubble Guns During Christmas",
+    "The warning comes as bubble guns have become popular among families during the Christmas festivities. Their popularity has also increased partly because they are viewed as an alternative to firecrackers.",
+    "The Ghana National Fire Service has previously welcomed bubble guns as a safer alternative to firecrackers, which can cause fires when they land near fuel stations or combustible materials.",
+    "The two positions address different safety concerns: the Fire Service has focused on preventing fire outbreaks, while the Small Arms Commission is concerned about the possible influence of gun-shaped toys on children's attitudes towards firearms.",
+    "The National Commission on Small Arms and Light Weapons is mandated to educate the public about the dangers of small arms and promote measures to prevent gun violence and the misuse of firearms.",
+    "The Commission's message to parents is to think carefully about the toys they give children and the lessons those toys may communicate about guns and safety."
+  ]
+},
+  {
   slug: "boko-haram-kills-56-chadian-soldiers-and-injures-145-others-near-niger-border",
   title: "Boko Haram Kills 56 Chadian Soldiers, Injures 145 Others Near Niger Border",
   category: "World News",

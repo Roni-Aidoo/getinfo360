@@ -8,6 +8,27 @@
    ============================================================ */
 
 const STORIES = [
+  {
+    slug: "will-never-meet-again",
+    title: "WILL NEVER MEET AGAIN",
+    category: "Poetry",
+    author: "Jesse Mabery",
+    date: "December 24, 2026",
+    readTime: "2 min read",
+    image: "/Assets/nma.jfif",
+    imageCaption: ".",
+    excerpt: "He noticed that he liked her braided hair as well, and the color of it - white, heavy culturally braided, not too long, not too short.",
+    tags: ["Boy", "girl", "Love", "Goodbye"],
+    body: [
+      "A boy went out one night to find some food. He wanted some noodles. The noodles wasn't ready, so he sat there waiting.",
+      "A girl with a dress with somewhat a long skirt and younger sat beside him. \nHe thought to himself \"This one is quite different\".  She spoke to him \"is this your first time buying this noodles?\" - \"No\" he responded.",
+      "He noticed that he liked her braided hair as well, and the color of it - white, heavy culturally braided, not too long, not too short.",
+      "She looked to her fingernails, he noticed there were no artificial fingernails. He thought to himself \"Truly, this one is different\". She used her fingernails  scratching the tiny dark spots on her palm which every African child has. \"Was it tension?\" He asked himself. \nThe boy finally spoke too and said \"wouldn't you cut yourself?\"\n She immediately replied \"it's not sharp\". She persisted to mention her course and another girl walks in, upon seeing the boy was distracted she said \"Lady!!\" Pointing to a seat beside her.",
+      "\"My guy\" - the boy reads the moment as that's what this young girl wants. \nThe noodles was finally ready. Not saying too much, the boy knew to himself this young girl had passed everything he ever wanted his girl to be but upon leaving, the boy never asked for her name or her phone number and he could see upon leaving she wanted him to speak, but he did not and both left waving eachother.",
+      "What the girl didn't know was the boy left that place a little healed before he came there. He understood that if he made \"a move\" he would destroy the healing and the hope it was creating inside. And it would be a blaspheme to something pure and rare and lovely. So he let it be, he let the moment play out and he enjoyed it because it was real.",
+      "The boy's regret is not knowing what she thought, for instance - was she disturbing? At least she saw he was broken and that is why she spoke. And that was soothing to his soul and enough for the night."
+    ]
+  },
     {
     slug: "here-comes-the-rain",
     title: "HERE COMES THE RAIN",
