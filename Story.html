@@ -730,8 +730,13 @@ function formatViewCount(n){
 }
 
 function setupShareBar(){
-  const domain = window.location.hostname;
-  document.getElementById('google-pref-btn').href = `https://google.com/preferences/source?q=${encodeURIComponent(domain)}`;
+ const prefBtn = document.getElementById('google-pref-btn');
+
+if (prefBtn) {
+  const domain = 'www.mysite.com';
+
+  prefBtn.href = `https://google.com/preferences/source?q=${encodeURIComponent(domain)}`;
+}
 }
 function shareTo(network, e){
   e.preventDefault();

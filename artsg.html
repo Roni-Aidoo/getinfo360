@@ -1092,8 +1092,13 @@ function formatViewCount(n){
    ================================================================ */
 function setupShareBar(article){
   // Google's official preferred-source deeplink only needs the bare domain
-  const domain = window.location.hostname;
-  document.getElementById('google-pref-btn').href = `https://google.com/preferences/source?q=${encodeURIComponent(domain)}`;
+  const prefBtn = document.getElementById('google-pref-btn');
+
+if (prefBtn) {
+  const domain = 'www.mysite.com';
+
+  prefBtn.href = `https://google.com/preferences/source?q=${encodeURIComponent(domain)}`;
+}
 
   // Load any locally-saved comments for this article (demo storage only —
   // wire this to a real backend/API for persistence across devices)

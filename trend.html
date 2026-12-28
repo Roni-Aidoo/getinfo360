@@ -1052,11 +1052,13 @@ function formatViewCount(n){
 
 function setupShareBar(article){
   // Google's official preferred-source deeplink only needs the bare domain
-  const domain = window.location.hostname;
   const prefBtn = document.getElementById('google-pref-btn');
-  if(prefBtn){
-    prefBtn.href = `https://google.com/preferences/source?q=${encodeURIComponent(domain)}`;
-  }
+
+if (prefBtn) {
+  const domain = 'getinfoonline.com';
+
+  prefBtn.href = `https://google.com/preferences/source?q=${encodeURIComponent(domain)}`;
+}
 
   // This page has no comment panel in its HTML, so only render comments
   // if a #comment-list element actually exists — otherwise skip quietly
