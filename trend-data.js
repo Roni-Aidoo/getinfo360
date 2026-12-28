@@ -9,6 +9,43 @@
 
 const TRENDING = [
   {
+  slug: "nacoc-raids-accra-drug-dens-and-discovers-narcotics-hidden-under-fireworks",
+  title: "NACOC Raids Accra Drug Dens And Finds Narcotics Hidden Under Fireworks",
+  category: "News",
+  author: "Info Desk",
+  date: "December 27, 2026",
+  readTime: "2 min read",
+  image: "/Assets/WhatsApp Image 2026-12-27 at 12.53.20 (1).jpeg",
+  imageCaption: "Officer of the Narcotics Control Commission during an anti-drug operation.",
+  excerpt: "The Narcotics Control Commission has raided suspected drug dens around Madina and intercepted motorbikes in Haatso and Taifa as part of renewed efforts to tackle illegal drug activities in Accra.",
+  tags: [
+    "NACOC",
+    "Drug Trafficking",
+    "Madina",
+    "Zongo Junction",
+    "Redco",
+    "Haatso",
+    "Taifa",
+    "Accra",
+    "Ghana"
+  ],
+  body: [
+    "<b>The Narcotics Control Commission (NACOC) has conducted raids on suspected drug dens in parts of Accra, uncovering narcotics concealed beneath fireworks during its latest operation against illegal drug activities.</b>",
+    "The operation targeted suspected drug hotspots around Madina Zongo Junction and the Redco area, where officers reportedly discovered narcotic substances hidden underneath fireworks.",
+    "As part of the exercise, NACOC personnel also stopped motorbikes in Haatso and Taifa as they intensified efforts to monitor suspected drug-related activities in the capital.",
+    "## Crackdown On Drug Activities",
+    "The latest operation forms part of NACOC's broader efforts to disrupt drug distribution networks and prevent narcotic substances from circulating within communities.",
+    "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-27 at 12.53.20.jpeg\" alt=\"letter1\" ></div>",
+    "<i> - Some of what officers seized, lying beside Roman candle fireworks on the back of a pick-up Photo: 3News </i>",
+    "The use of fireworks to conceal the substances highlights the different methods that suspected drug dealers may employ to hide illicit products and avoid detection.",
+    "NACOC has indicated that the raids will continue as the Commission works to identify and disrupt suspected drug-trading activities in Accra.",
+    "## NACOC Intensifies Enforcement",
+    "The Commission has continued to carry out intelligence-led operations across the country, targeting locations suspected of being used for the storage, distribution and sale of illicit drugs.",
+    "The latest raids add to the Commission's ongoing enforcement activities as it seeks to strengthen public safety and address the effects of drug abuse and trafficking.",
+    "Further details regarding the quantity and types of narcotics recovered, arrests made and possible charges are yet to be established from the available report."
+  ]
+},
+  {
   slug: "small-arms-commission-warns-parents-against-buying-bubble-guns-for-children",
   title: "Don't Buy Bubble Guns For Children, Small Arms Commission Tells Parents",
   category: "News",

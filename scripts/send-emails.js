@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/bg.jfif" alt="Don&apos;t Buy Bubble Guns For Children, Small Arms Commission Tells Parents" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-27 at 12.53.20 (1).jpeg" alt="NACOC Raids Accra Drug Dens And Finds Narcotics Hidden Under Fireworks" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Don&apos;t Buy Bubble Guns For Children, Small Arms Commission Tells Parents</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The National Commission on Small Arms and Light Weapons has cautioned parents against buying bubble guns for children, warning that the toys could make firearm…</p>
-        <a href="https://getinfoonline.com/news/small-arms-commission-warns-parents-against-buying-bubble-guns-for-children.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">NACOC Raids Accra Drug Dens And Finds Narcotics Hidden Under Fireworks</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Narcotics Control Commission has raided suspected drug dens around Madina and intercepted motorbikes in Haatso and Taifa as part of renewed efforts to tack…</p>
+        <a href="https://getinfoonline.com/news/nacoc-raids-accra-drug-dens-and-discovers-narcotics-hidden-under-fireworks.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
