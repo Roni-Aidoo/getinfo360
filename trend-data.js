@@ -9,6 +9,40 @@
 
 const TRENDING = [
   {
+  slug: "bank-of-ghana-assures-flexibility-for-rural-banks-unable-to-meet-thursday-deadline",
+  title: "Bank Of Ghana Assures Flexibility For Rural Banks Unable To Meet Thursday's Deadline",
+  category: "Business",
+  author: "Info Desk",
+  date: "December 29, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-29 at 07.03.25.jpeg",
+  imageCaption: "Bank of Ghana Governor Dr Johnson Asiama.",
+  excerpt: "The Bank of Ghana says it is willing to consider individual circumstances of rural banks struggling to meet the December 31 deadline for their transition into community banks.",
+  tags: [
+    "Bank of Ghana",
+    "Rural Banks",
+    "Community Banks",
+    "Johnson Asiama",
+    "Ghana Banking Sector",
+    "Banking Regulations",
+    "December 31 Deadline"
+  ],
+  body: [
+    "<b>The Bank of Ghana (BoG) has assured rural banks that it will remain flexible with institutions unable to meet the Thursday, December 31, 2026 deadline for completing their transition into community banks.</b>",
+    "Governor of the Bank of Ghana, Dr Johnson Asiama, said the central bank was engaging institutions to ensure a smooth transition and would consider the circumstances of banks that require additional time.",
+    "Speaking at the 133rd Monetary Policy Committee press briefing in November, Dr Asiama maintained that the December deadline remained in place but indicated that banks facing difficulties would receive individual consideration.",
+    "\"We gave the end-of-December deadline. But even then, we are in conversation with the rural banks. Those that make it, yes. Those that are not able to make it, will require some consideration. Of course, we are flexible enough to work with them,\" he said.",
+    "He encouraged rural banks to take advantage of the transition, which forms part of efforts to strengthen their operations and improve their capacity to serve customers.",
+    "## Why The Banks Must Transition",
+    "The transition is part of the Bank of Ghana's revised microfinance sector framework, under which existing rural banks have become community banks. The central bank has directed them to complete statutory name changes, corporate rebranding and other regulatory requirements by the end of December 2026.",
+    "In a statement issued on December 23, the Bank of Ghana confirmed that the rural banking sector had been converted into the community banking sector, with the required regulatory and branding changes expected to be completed by the deadline.",
+    "## What Happens To Banks That Need More Time?",
+    "Dr Asiama indicated that any extension or additional consideration would depend on the circumstances of the individual institution and the progress it had made towards meeting the requirements.",
+    "The assurance suggests that banks unable to complete the process by Thursday may engage the central bank for consideration rather than assume that they will automatically receive an extension.",
+    "The Bank of Ghana says it will continue working with affected institutions as it seeks to strengthen the banking sector and ensure that community banks remain capable of serving their customers."
+  ]
+},
+  {
   slug: "national-service-allowance-to-increase-to-gh1200-monthly-from-january-2027",
   title: "National Service Allowance To Increase To GH¢1,200 Monthly From January 2027",
   category: "Education",

@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-29 at 04.55.01.jpeg" alt="National Service Allowance To Increase To GH¢1,200 Monthly From January 2027" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-29 at 07.03.25.jpeg" alt="Bank Of Ghana Assures Flexibility For Rural Banks Unable To Meet Thursday&apos;s Deadline" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">National Service Allowance To Increase To GH¢1,200 Monthly From January 2027</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">National Service personnel are expected to receive GH¢1,200 monthly from January 2027, up from GH¢715.57, representing an increase of GH¢484.43.</p>
-        <a href="https://getinfoonline.com/news/national-service-allowance-to-increase-to-gh1200-monthly-from-january-2027.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Bank Of Ghana Assures Flexibility For Rural Banks Unable To Meet Thursday&apos;s Deadline</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Bank of Ghana says it is willing to consider individual circumstances of rural banks struggling to meet the December 31 deadline for their transition into…</p>
+        <a href="https://getinfoonline.com/news/bank-of-ghana-assures-flexibility-for-rural-banks-unable-to-meet-thursday-deadline.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
