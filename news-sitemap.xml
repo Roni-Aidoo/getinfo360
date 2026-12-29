@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/national-service-allowance-to-increase-to-gh1200-monthly-from-january-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
+      <news:title>National Service Allowance To Increase To GH¢1,200 Monthly From January 2027</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/epa-confirms-no-grace-period-as-ghana-styrofoam-ban-takes-effect-january-1-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
+      <news:title>No Grace Period As Ghana&apos;s Styrofoam Ban Takes Effect January 1, EPA Warns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/ghc21-77-daily-minimum-wage-cannot-meet-workers-basic-needs-tuc-official.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
+      <news:title>GH₵21.77 Daily Minimum Wage Cannot Meet Workers’ Basic Needs – TUC Official</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/ghana-activates-contingency-monitoring-for-citizens-in-cuba-after-us-military-strikes.html</loc>
     <news:news>
       <news:publication>
