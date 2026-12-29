@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-28 at 08.50.53.jpeg" alt="CHRAJ Orders COCOBOD Deputy CEO to Declare Atlas Commodities Interest, Recuse Himself from Related Matters" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/okuzedoto.jfif" alt="Ghana Activates Contingency Monitoring for Citizens in Cuba After US Military Strikes" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">CHRAJ Orders COCOBOD Deputy CEO to Declare Atlas Commodities Interest, Recuse Himself from Related Matters</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Commission on Human Rights and Administrative Justice (CHRAJ) has ordered COCOBOD&apos;s Acting Deputy CEO, Ato Boateng, to formally declare his beneficial inte…</p>
-        <a href="https://getinfoonline.com/news/chraj-orders-cocobod-deputy-ceo-to-declare-atlas-commodities-interest.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Ghana Activates Contingency Monitoring for Citizens in Cuba After US Military Strikes</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Government of Ghana has activated contingency monitoring through its Embassy in Havana to safeguard Ghanaian nationals, including students and diplomatic o…</p>
+        <a href="https://getinfoonline.com/news/ghana-activates-contingency-monitoring-for-citizens-in-cuba-after-us-military-strikes.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -126,14 +126,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/airpolu.jfif" alt="Household Cooking And Heating Smoke: A Hidden Environmental Cause Of Cancer" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-29 at 04.00.13.jpeg" alt="Ten Wise Decisions To Make In 2027: Things You Must Never Ignore" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Household Cooking And Heating Smoke: A Hidden Environmental Cause Of Cancer</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Understanding the health risks of indoor air pollution from firewood, charcoal, coal, crop waste and kerosene</p>
-        <a href="https://getinfoonline.com/articles/household-cooking-and-heating-smoke-a-hidden-environmental-cause-of-cancer.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Ten Wise Decisions To Make In 2027: Things You Must Never Ignore</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Do not sacrifice your wellbeing in the pursuit of money, fame or success.</p>
+        <a href="https://getinfoonline.com/articles/ten-wise-decisions-to-make-in-2027-things-you-must-never-ignore.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
@@ -143,14 +143,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/deatgrad.jfif" alt="Roni&apos;s Folder: Death Graduates" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/airpolu.jfif" alt="Household Cooking And Heating Smoke: A Hidden Environmental Cause Of Cancer" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Roni&apos;s Folder: Death Graduates</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Choosing “Death Graduate” as the title for this article introduces some ambiguity, however I will make my words short, not long.</p>
-        <a href="https://getinfoonline.com/articles/ronis-folder-death-graduates.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Household Cooking And Heating Smoke: A Hidden Environmental Cause Of Cancer</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Understanding the health risks of indoor air pollution from firewood, charcoal, coal, crop waste and kerosene</p>
+        <a href="https://getinfoonline.com/articles/household-cooking-and-heating-smoke-a-hidden-environmental-cause-of-cancer.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/ghana-activates-contingency-monitoring-for-citizens-in-cuba-after-us-military-strikes.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
+      <news:title>Ghana Activates Contingency Monitoring for Citizens in Cuba After US Military Strikes</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/chraj-orders-cocobod-deputy-ceo-to-declare-atlas-commodities-interest.html</loc>
     <news:news>
       <news:publication>
@@ -68,28 +79,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://getinfoonline.com/news/nacoc-raids-accra-drug-dens-and-discovers-narcotics-hidden-under-fireworks.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:00:00.000Z</news:publication_date>
-      <news:title>NACOC Raids Accra Drug Dens And Finds Narcotics Hidden Under Fireworks</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/small-arms-commission-warns-parents-against-buying-bubble-guns-for-children.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-27T08:00:00.000Z</news:publication_date>
-      <news:title>Don&apos;t Buy Bubble Guns For Children, Small Arms Commission Tells Parents</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://getinfoonline.com/news/uae-candidate-lana-nusseibeh-seeks-ghanas-support-for-un-secretary-general-position.html</loc>
     <news:news>
       <news:publication>
@@ -98,6 +87,17 @@
       </news:publication>
       <news:publication_date>2027-12-17T08:00:00.000Z</news:publication_date>
       <news:title>UAE&apos;s UN Secretary-General Candidate Lana Nusseibeh Seeks Ghana&apos;s Support</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/articles/ten-wise-decisions-to-make-in-2027-things-you-must-never-ignore.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
+      <news:title>Ten Wise Decisions To Make In 2027: Things You Must Never Ignore</news:title>
     </news:news>
   </url>
   <url>

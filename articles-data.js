@@ -8,6 +8,40 @@
    ============================================================ */
 
 const ARTICLES = [
+    {
+    slug: "ten-wise-decisions-to-make-in-2027-things-you-must-never-ignore",
+    title: "Ten Wise Decisions To Make In 2027: Things You Must Never Ignore",
+    category: "Lifestlye",
+    author: "Rev. Dr. Patrick Owusu",
+    date: "December 29, 2026",
+    readTime: "2 min read",
+    image: "/Assets/WhatsApp Image 2026-12-29 at 04.00.13.jpeg",
+    imageCaption: "Rev. Dr. Patrick Owusu",
+    excerpt: "Do not sacrifice your wellbeing in the pursuit of money, fame or success.",
+    tags: ["2027", "Pastor Patrick Owusu", "Wise Decisions", "Important", "God First", "Plan"],
+    body: [
+      "## Put God First in Every Area of Your Life",
+      "Let God be the foundation of your decisions, relationships, plans and pursuits. Never allow success to take you away from the One who gave you life and purpose.",
+      "## Be Wise About the People You Allow into Your Inner Circle.",
+      "Love everyone, but do not give everyone access to your life. Not everyone deserves a place in your inner circle. Learn to love people without compromising your wisdom.",
+      "## Learn to Keep Some Plans to Yourself.",
+      "Not everyone needs to know your next move. Some people will encourage you, while others may discourage you or destroy your confidence before you even begin. Learn to plan quietly and execute wisely.",
+      "## Distance Yourself from Envious People.",
+      "Some people pretend to care about your progress but secretly resent your success. Be discerning enough to recognise those whose smiles hide envy and whose encouragement carries a hidden agenda.",
+      "## Be Careful of Those Who Value Your Gift but Ignore Your Wellbeing.",
+      "Some people love what you can do for them but have little concern for how you are doing. Never allow people to value your usefulness more than your humanity.",
+      "## Learn to Work in Silence and Let Your Results Speak.",
+      "You do not have to announce every move, explain every decision or publicise every ambition. Sometimes, the greatest progress happens quietly, away from the noise and attention of others.",
+      "## Not Every Conversation Deserves Your Input.",
+      "Wisdom is knowing when to speak and when to remain silent. Do not waste your energy arguing over everything or responding to every provocation. Silence can sometimes be your greatest strength.",
+      "## Prioritise the Needs and Wellbeing of Your Family.",
+      "Never become so busy pursuing success that you neglect the people who matter most. Your family deserves your time, love, attention and responsibility, not merely the benefits of your achievements.",
+      "## Be Careful of Bad Friends and Selfish Classmates.",
+      "Not everyone who walks with you has your best interests at heart. Choose friends who inspire you to grow, respect your values, support your dreams and celebrate your progress without jealousy.",
+      "## Take Your Health Seriously. Your Health Is Your Wealth.",
+      "Do not sacrifice your wellbeing in the pursuit of money, fame or success. Eat wisely, exercise regularly, rest adequately and pay attention to your body. A healthy life is one of your greatest assets."
+    ]
+  },
 
 {
   slug: "household-cooking-and-heating-smoke-a-hidden-environmental-cause-of-cancer",

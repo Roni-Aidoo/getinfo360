@@ -9,6 +9,36 @@
 
 const TRENDING = [
   {
+  slug: "ghana-activates-contingency-monitoring-for-citizens-in-cuba-after-us-military-strikes",
+  title: "Ghana Activates Contingency Monitoring for Citizens in Cuba After US Military Strikes",
+  category: "Politics",
+  author: "Info Desk",
+  date: "December 29, 2026",
+  readTime: "3 min read",
+  image: "/Assets/okuzedoto.jfif",
+  imageCaption: "Ministry of Foreign Affairs, Hon Okudzeto Ablakwa",
+  excerpt: "The Government of Ghana has activated contingency monitoring through its Embassy in Havana to safeguard Ghanaian nationals, including students and diplomatic officials, following US military strikes on facilities at Havana Harbour in Cuba.",
+  tags: ["Ghana", "Cuba", "United States", "US Military Strikes", "Ministry of Foreign Affairs", "Ghanaian Students", "International Relations", "Samuel Okudzeto Ablakwa"],
+  body: [
+    "<b>The Government of Ghana has activated contingency monitoring measures to safeguard the safety and welfare of its nationals in Cuba following military strikes carried out by the United States on facilities at Havana Harbour.</b>",
+    "The Ministry of Foreign Affairs announced on Monday, December 28, 2026, that the monitoring arrangements were being coordinated through Ghana's Embassy in Havana to protect Ghanaian nationals living in the country, including students and diplomatic officials.",
+    "In its official statement, the Ministry expressed deep concern over the military strikes, warning that further escalation could threaten international peace and security and create wider instability in the Western Hemisphere.",
+    "The government has advised Ghanaians in Cuba to remain calm, follow official local safety advisories and maintain close contact with the Ghanaian Embassy for consular assistance.",
+    "The activation of the contingency monitoring system comes amid growing concerns about the safety of foreign nationals following the military confrontation between Washington and Havana.",
+    "Meanwhile, the National Union of Ghana Students (NUGS) in Cuba has raised concerns about the welfare of Ghanaian students studying in the country. The students have called for clear communication and practical assistance from the government as tensions continue to develop.",
+    "The General Secretary of NUGS in Cuba, Samuel Bekoe-Ansah, reportedly appealed for government intervention, highlighting concerns about student safety, communication and outstanding stipends.",
+    "However, the Ghana Scholarships Authority has separately assured the public that Ghanaian students benefiting from government scholarship programmes in Cuba are safe. Its Director-General, Alex Kwaku Asafo-Agyei, said the government was engaging relevant stakeholders to monitor developments and protect the students.",
+    "The Authority also disclosed that Foreign Affairs Minister Samuel Okudzeto Ablakwa had engaged Ghana's diplomatic mission in Cuba, representatives of the Ghanaian students' body and the Cuban Ambassador to Ghana to obtain updates and assess the situation.",
+    "Beyond protecting its citizens, Ghana has called on both the United States and Cuba to exercise maximum restraint, avoid further military escalation or retaliatory measures and pursue diplomatic dialogue to resolve their differences peacefully.",
+    "The Ministry maintained that unilateral military action outside established multilateral frameworks undermines international peace and security and threatens the rules-based international order.",
+    "Ghana further reaffirmed its commitment to the sovereignty and territorial integrity of states, respect for international law and the principles of the United Nations Charter, particularly the prohibition of the use of force in international relations.",
+    "The government has also called on the international community, particularly the United Nations Security Council, to convene an urgent meeting to facilitate de-escalation and address the humanitarian difficulties facing the Cuban people.",
+    "Ghana recalled its longstanding relationship with Cuba and acknowledged the country's historical contribution to African liberation struggles against colonialism and apartheid, particularly during the historic Battle of Cuito Cuanavale.",
+    "The Ministry also emphasised that Ghana maintains cordial and mutually beneficial diplomatic relations with both the United States and Cuba, with decades of cooperation with Cuba, particularly in the areas of healthcare and education.",
+    "The latest development highlights Ghana's diplomatic efforts to protect its citizens abroad while calling for peaceful solutions to international conflicts. The government says it will continue monitoring the situation and working through its diplomatic mission to safeguard the welfare of Ghanaians in Cuba."
+  ]
+},
+  {
   slug: "chraj-orders-cocobod-deputy-ceo-to-declare-atlas-commodities-interest",
   title: "CHRAJ Orders COCOBOD Deputy CEO to Declare Atlas Commodities Interest, Recuse Himself from Related Matters",
   category: "Politics",
