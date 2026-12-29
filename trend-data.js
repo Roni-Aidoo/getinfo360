@@ -9,6 +9,42 @@
 
 const TRENDING = [
   {
+  slug: "chraj-orders-cocobod-deputy-ceo-to-declare-atlas-commodities-interest",
+  title: "CHRAJ Orders COCOBOD Deputy CEO to Declare Atlas Commodities Interest, Recuse Himself from Related Matters",
+  category: "Politics",
+  author: "Ibrahim Umar",
+  date: "December 28, 2026",
+  readTime: "4 min read",
+  image: "/Assets/WhatsApp Image 2026-12-28 at 08.50.53.jpeg",
+  imageCaption: "COCOBOD Acting Deputy Chief Executive Officer in charge of Finance and Administration, Ato Boateng.",
+  excerpt: "The Commission on Human Rights and Administrative Justice (CHRAJ) has ordered COCOBOD's Acting Deputy CEO, Ato Boateng, to formally declare his beneficial interest in Atlas Commodities Limited and recuse himself from all matters involving the company following an investigation into allegations of conflict of interest.",
+  tags: ["CHRAJ", "COCOBOD", "Ato Boateng", "Atlas Commodities", "Conflict of Interest", "Ghana Cocoa Sector", "Public Accountability"],
+  body: [
+    "<b>The Commission on Human Rights and Administrative Justice (CHRAJ) has directed the Acting Deputy Chief Executive Officer of the Ghana Cocoa Board (COCOBOD) in charge of Finance and Administration, Ato Boateng, to formally declare his interest in Atlas Commodities Limited and recuse himself from all matters involving the company.</b>",
+    "The directive follows an investigation into allegations of conflict of interest, abuse of office and administrative malpractice arising from Mr Boateng's previous association with the cocoa-buying company and his subsequent appointment to COCOBOD.",
+    "In its decision dated December 22, 2026, CHRAJ established that Mr Boateng remained the beneficial owner of 80 per cent of Atlas Commodities' shares, despite transferring the shares to trustees before assuming public office.",
+    "The Commission found that the transfer did not amount to an outright relinquishment of his financial interest in the company because he remained the sole beneficiary of the trust arrangement.",
+    "Consequently, CHRAJ has ordered Mr Boateng to formally disclose his interest in Atlas Commodities in writing to COCOBOD's Governing Board within seven days of the decision.",
+    "He has also been directed to refrain from participating in any matter relating directly or indirectly to Atlas Commodities that comes before COCOBOD. The Chief Executive Officer of the Board has been tasked with ensuring strict compliance with the directives.",
+    "The investigation followed a petition filed on February 19, 2026, by the Member of Parliament for Old Tafo, Vincent Ekow Assafuah, who raised concerns about Mr Boateng's previous position as Chief Executive Officer of Atlas Commodities and his subsequent appointment as Acting Deputy CEO of COCOBOD in February 2025.",
+    "The petition questioned whether his continued financial interest in the private cocoa-buying company could compromise his responsibilities at the state institution responsible for overseeing Ghana's cocoa industry.",
+    "During the investigation, Mr Boateng maintained that he had resigned as a director of Atlas Commodities on January 20, 2025, and transferred his 1,600 shares to trustees the following day.",
+    "He also argued that he had disclosed his previous association with the company in his declaration of assets and liabilities submitted to the Auditor-General.",
+    "However, CHRAJ's examination of company records, trust documents and his asset declaration established that he retained beneficial ownership of 80 per cent of the company, raising concerns about a potential conflict of interest.",
+    "The Commission also investigated the use of warehouses belonging to the Produce Buying Company (PBC) in the Volta Region by Atlas Commodities for its cocoa-buying operations.",
+    "CHRAJ established that Atlas Commodities had used facilities registered under PBC, contrary to applicable COCOBOD regulations governing the use of licensed buying companies' warehouses. However, the Commission found that the arrangement predated Mr Boateng's appointment to COCOBOD.",
+    "The investigation further found no evidence that Mr Boateng had used his official position to establish, approve or facilitate the warehouse arrangement.",
+    "Despite identifying concerns surrounding his beneficial ownership, CHRAJ concluded that the evidence did not establish abuse of office or an actual conflict of interest.",
+    "The Commission explained that Mr Boateng's responsibilities as Acting Deputy CEO in charge of Finance and Administration did not directly overlap with the regulatory and operational functions involving licensed cocoa-buying companies.",
+    "It also found no evidence that Atlas Commodities had received preferential treatment, regulatory accommodation or operational advantages from COCOBOD as a result of his appointment.",
+    "However, CHRAJ expressed concern about Mr Boateng's participation in a COCOBOD Board discussion concerning Atlas Commodities' availability to purchase cocoa beans from the Volta and Oti regions. The Commission considered his involvement inappropriate given his beneficial ownership interest in the company.",
+    "In its final determination, CHRAJ directed Mr Boateng to disclose his interest in writing within seven days and completely withdraw from all COCOBOD matters involving Atlas Commodities.",
+    "The Commission also instructed COCOBOD's Chief Executive Officer to ensure that the directives are implemented, stressing the importance of transparency and accountability in the management of public institutions.",
+    "The decision, signed by CHRAJ Commissioner Dr Joseph Whittal, distinguishes between the existence of a potential conflict of interest and evidence of actual abuse of public office.",
+    "The directives are intended to safeguard institutional integrity, prevent potential conflicts between private financial interests and public responsibilities, and strengthen public confidence in the administration of Ghana's cocoa sector."
+  ]
+},
+  {
   slug: "customs-seizes-6000-gallons-of-smuggled-cooking-oil-as-farmers-threaten-protests",
   title: "Customs Seizes 6,000 Gallons Of Smuggled Cooking Oil As Farmers Threaten Protests",
   category: "Crime",

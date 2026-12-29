@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-28 at 08.12.06 (1).jpeg" alt="Customs Seizes 6,000 Gallons Of Smuggled Cooking Oil As Farmers Threaten Protests" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-28 at 08.50.53.jpeg" alt="CHRAJ Orders COCOBOD Deputy CEO to Declare Atlas Commodities Interest, Recuse Himself from Related Matters" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Customs Seizes 6,000 Gallons Of Smuggled Cooking Oil As Farmers Threaten Protests</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Ghana Revenue Authority has intercepted 6,000 gallons of cooking oil smuggled into Ghana through an unapproved route, amid concerns over illegal imports an…</p>
-        <a href="https://getinfoonline.com/news/customs-seizes-6000-gallons-of-smuggled-cooking-oil-as-farmers-threaten-protests.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">CHRAJ Orders COCOBOD Deputy CEO to Declare Atlas Commodities Interest, Recuse Himself from Related Matters</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Commission on Human Rights and Administrative Justice (CHRAJ) has ordered COCOBOD&apos;s Acting Deputy CEO, Ato Boateng, to formally declare his beneficial inte…</p>
+        <a href="https://getinfoonline.com/news/chraj-orders-cocobod-deputy-ceo-to-declare-atlas-commodities-interest.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
