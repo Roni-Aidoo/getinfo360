@@ -9,6 +9,81 @@
 
 const TRENDING = [
   {
+  slug: "customs-seizes-6000-gallons-of-smuggled-cooking-oil-as-farmers-threaten-protests",
+  title: "Customs Seizes 6,000 Gallons Of Smuggled Cooking Oil As Farmers Threaten Protests",
+  category: "Crime",
+  author: "Info Desk",
+  date: "December 28, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-28 at 08.12.06 (1).jpeg",
+  imageCaption: "Gallons Of Smuggled Cooking Oil",
+  excerpt: "The Ghana Revenue Authority has intercepted 6,000 gallons of cooking oil smuggled into Ghana through an unapproved route, amid concerns over illegal imports and pressure from local industry stakeholders.",
+  tags: [
+    "Ghana Revenue Authority",
+    "Customs Division",
+    "Cooking Oil",
+    "Smuggling",
+    "Farmers",
+    "Import Restrictions",
+    "Ghana"
+  ],
+  body: [
+    "<b>The Customs Division of the Ghana Revenue Authority (GRA) has seized 6,000 gallons of cooking oil smuggled into Ghana through an unapproved entry route, as concerns over illegal imports continue to affect the country's local industry.</b>",
+    "The seizure was carried out by officers of the Preventive Wing following intelligence gathering and routine surveillance. The consignment was intercepted before the products could enter the local market.",
+    "According to the GRA, the cooking oil was brought into the country in violation of a directive prohibiting the importation of the commodity by land.",
+    "## Customs Warns Importers",
+    "Commissioner of Customs Aaron Kanor said the operation should serve as a warning to importers and clearing agents who continue to use unauthorised routes to bring goods into the country.",
+    "He explained that smuggling deprives the state of revenue, undermines businesses operating within the law and creates potential health and safety concerns because such products may bypass mandatory quality inspections.",
+    "The Commissioner urged importers to transport their goods through approved seaports and airports, where the necessary documentation, duties and safety checks can be completed.",
+    "The GRA said investigations were ongoing to identify those behind the consignment and facilitate possible prosecution.",
+    "## Concerns Over Local Cooking Oil Industry",
+    "The seizure comes amid concerns from local industry stakeholders, including farmers, over the impact of imported cooking oil on domestic production and businesses.",
+    "Local producers have repeatedly raised concerns about competition from imported products, arguing that illegal imports can undermine the market for locally produced cooking oil and affect the livelihoods of farmers.",
+    "Reports of threatened protests by farmers have also brought renewed attention to demands for stronger enforcement of import regulations and measures to protect local producers.",
+    "The latest seizure has therefore renewed discussions about border monitoring, import controls and the need to support Ghana's domestic agricultural and processing industries."
+  ]
+},
+  {
+  slug: "asiedu-nketiah-orders-removal-of-unauthorised-billboards-bearing-his-image-in-sunyani",
+  title: "Asiedu Nketiah Orders Removal Of Unauthorised Billboards Bearing His Image In Sunyani",
+  category: "Politics",
+  author: "Info Desk",
+  date: "December 28, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-28 at 08.12.06.jpeg",
+  imageCaption: "Johnson Asiedu Nketiah, former National Chairman of the National Democratic Congress.",
+  excerpt: "Unauthorised billboards featuring Johnson Asiedu Nketiah have been removed in Sunyani after he disowned campaign materials suggesting he was preparing to contest the NDC's 2028 presidential primaries.",
+  tags: [
+    "Johnson Asiedu Nketiah",
+    "NDC",
+    "Sunyani",
+    "Bono Region",
+    "2028 Elections",
+    "Political Campaign",
+    "Ghana Politics"
+  ],
+  body: [
+    "<b>Unauthorised billboards bearing the image of former National Democratic Congress (NDC) National Chairman Johnson Asiedu Nketiah have been removed in Sunyani following his earlier rejection of campaign materials promoting his possible presidential ambitions.</b>",
+    "The billboards appeared at the SSNIT and Penkwase roundabouts in Sunyani, Bono Region, on Christmas Eve, December 24, 2026.",
+    "The displays featured Mr Asiedu Nketiah's image and were interpreted as promotional materials suggesting support for a possible presidential bid ahead of the 2028 general elections.",
+    "However, the NDC's Bono Regional leadership intervened and arranged for the billboards to be removed, describing their installation as unauthorised.",
+    "## NDC Explains Removal",
+    "The Bono Regional Communications Director of the party, Charles Akowuah Tuffour, said the regional leadership acted in line with Mr Asiedu Nketiah's public position that he had not authorised any campaign on his behalf.",
+    "He explained that the party contacted the relevant authorities responsible for billboard operations in Sunyani after receiving information about the displays.",
+    "According to him, the person who installed the billboard was identified as Isaac, who reportedly indicated that another individual had supplied the banner and paid for its installation. However, the identity of the person who commissioned the work had not been established.",
+    "Mr Tuffour said the matter had been reported to the police as the party sought to identify the individual behind the installation.",
+    "The regional leadership also indicated that it intended to remove other unauthorised promotional materials bearing Mr Asiedu Nketiah's image across the region.",
+    "## Asiedu Nketiah Disowns Campaign Materials",
+    "The development follows a statement issued by Mr Asiedu Nketiah in Accra on December 23, 2026, in which he distanced himself from posters and other promotional materials carrying his name and image.",
+    "He said he had neither commissioned nor authorised any individual or group to organise campaign activities on his behalf.",
+    "He also clarified that he had not declared an intention to contest the NDC's presidential primaries and that the party had not opened nominations or announced a timetable for the process.",
+    "Mr Asiedu Nketiah urged supporters to respect the party's internal arrangements and recalled an earlier directive from the NDC Council of Elders against premature presidential campaign activities.",
+    "## Party Cautions Against Premature Campaigning",
+    "The NDC's Bono Regional leadership has cautioned party members and other individuals against engaging in unauthorised campaign activities before the party officially begins its presidential nomination process.",
+    "The appearance and removal of the billboards have added to discussions about possible contenders for the NDC's 2028 presidential flagbearership. However, Mr Asiedu Nketiah has not publicly declared any intention to contest."
+  ]
+},
+  {
   slug: "30-units-of-electricity-to-cost-gh30-as-new-tariffs-take-effect-january-1",
   title: "30 Units Of Electricity To Cost GH¢30 As New Tariffs Take Effect January 1",
   category: "Business",

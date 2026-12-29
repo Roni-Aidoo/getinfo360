@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/customs-seizes-6000-gallons-of-smuggled-cooking-oil-as-farmers-threaten-protests.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:00:00.000Z</news:publication_date>
+      <news:title>Customs Seizes 6,000 Gallons Of Smuggled Cooking Oil As Farmers Threaten Protests</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/asiedu-nketiah-orders-removal-of-unauthorised-billboards-bearing-his-image-in-sunyani.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-28T08:00:00.000Z</news:publication_date>
+      <news:title>Asiedu Nketiah Orders Removal Of Unauthorised Billboards Bearing His Image In Sunyani</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/30-units-of-electricity-to-cost-gh30-as-new-tariffs-take-effect-january-1.html</loc>
     <news:news>
       <news:publication>

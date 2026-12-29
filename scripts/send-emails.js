@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/ecgme.webp" alt="30 Units Of Electricity To Cost GH¢30 As New Tariffs Take Effect January 1" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-28 at 08.12.06 (1).jpeg" alt="Customs Seizes 6,000 Gallons Of Smuggled Cooking Oil As Farmers Threaten Protests" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">30 Units Of Electricity To Cost GH¢30 As New Tariffs Take Effect January 1</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Electricity consumers in Ghana will face a sharp difference in monthly bills under the new tariff structure, with 30 units costing about GH¢30 while 31 units c…</p>
-        <a href="https://getinfoonline.com/news/30-units-of-electricity-to-cost-gh30-as-new-tariffs-take-effect-january-1.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Customs Seizes 6,000 Gallons Of Smuggled Cooking Oil As Farmers Threaten Protests</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Ghana Revenue Authority has intercepted 6,000 gallons of cooking oil smuggled into Ghana through an unapproved route, amid concerns over illegal imports an…</p>
+        <a href="https://getinfoonline.com/news/customs-seizes-6000-gallons-of-smuggled-cooking-oil-as-farmers-threaten-protests.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
