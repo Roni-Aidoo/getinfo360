@@ -9,6 +9,83 @@
 
 const TRENDING = [
   {
+  slug: "mahama-asks-council-of-state-to-assess-demand-for-proposed-kusaug-region",
+  title: "Mahama Asks Council Of State To Assess Demand For Proposed Kusaug Region",
+  category: "News",
+  author: "Info Desk",
+  date: "December 30, 2026",
+  readTime: "3 min read",
+  image: "/Assets/jmandb.jfif",
+  imageCaption: "President John Dramani Mahama has referred the Kusaug Region petition to the Council of State.",
+  excerpt: "Ghana could be heading towards the creation of its 17th region as President Mahama asks the Council of State to assess public demand for a proposed Kusaug Region.",
+  tags: [
+    "Kusaug Region",
+    "John Dramani Mahama",
+    "Council of State",
+    "Upper East Region",
+    "Bawku",
+    "Ghana Regions",
+    "1992 Constitution"
+  ],
+  body: [
+    "<b>President John Dramani Mahama has referred a petition seeking the creation of a new Kusaug Region out of the Upper East Region to the Council of State, asking it to determine whether there is sufficient public demand for the proposal.</b>",
+    "The referral, contained in a letter dated December 23, 2026, moves the long-standing request for a separate Kusaug administrative region into the constitutional consideration process.",
+    "The petition was submitted by the Kusaug Traditional Council on March 25, 2025, and seeks to establish a new region that would become Ghana's 17th administrative region if approved.",
+    "The Council of State has been asked to examine the petition and advise the President on whether the demand is substantial enough to warrant the appointment of a Commission of Inquiry.",
+    "## Why Is Kusaug Seeking A Separate Region?",
+    "The Kusaug Traditional Council, led by the Bawku Naba, Zug-Raan Asigri Abugrago Azoka II, argues that a separate region would bring government administration closer to residents and improve access to essential public services.",
+    "The petitioners believe the proposed region could support targeted development in education, healthcare, infrastructure, agriculture, trade and employment. They also argue that regional status would strengthen the area's representation in national development planning.",
+    "The proposed Kusaug Region is expected to be carved out of the existing Upper East Region.",
+    "## What Does The Constitution Say?",
+    "Article 5 of Ghana's 1992 Constitution provides the legal procedure for creating new regions. The President must first receive a petition and obtain advice from the Council of State on whether there is substantial demand for the proposed change.",
+    "If the constitutional conditions are met, a Commission of Inquiry may be appointed to investigate the request and make recommendations.",
+    "Where the Commission finds sufficient need and substantial demand, it can recommend a referendum in the affected areas. For the referendum to approve the creation of a new region, at least 50 per cent of eligible voters must participate, and at least 80 per cent of votes cast must support the proposal.",
+    "## Has The Kusaug Region Been Approved?",
+    "No. The referral to the Council of State does not mean that the proposed region has been approved or that Ghana will automatically have a 17th region.",
+    "The proposal must still pass through the constitutional processes, including consideration by the Council of State, a possible Commission of Inquiry and a referendum if recommended.",
+    "The Council's advice will therefore be an important step in determining whether the request proceeds to the next stage."
+  ]
+},
+  {
+  slug: "perijove-becomes-worlds-leading-covid-variant-as-who-assesses-additional-risk-as-low",
+  title: "Perijove Becomes World's Leading COVID Variant As WHO Assesses Additional Risk As Low",
+  category: "Health",
+  author: "Info Desk",
+  date: "December 30, 2026",
+  readTime: "3 min read",
+  image: "/Assets/sarscov.jfif",
+  imageCaption: "An illustration of the SARS-CoV-2 virus responsible for COVID-19.",
+  excerpt: "A COVID-19 variant nicknamed Perijove has become the most prevalent globally, accounting for 46% of shared samples in the latest reporting week, but the WHO says its additional public-health risk remains low.",
+  tags: [
+    "Perijove",
+    "PJ.2.1",
+    "COVID-19",
+    "World Health Organization",
+    "WHO",
+    "Coronavirus",
+    "Global Health",
+    "COVID Variant"
+  ],
+  body: [
+    "<b>The world has a new leading COVID-19 variant, identified as PJ.2.1 and nicknamed Perijove, but the World Health Organization (WHO) says the additional public-health risk it poses remains low.</b>",
+    "According to the latest figures reported by the WHO, Perijove accounted for 46 per cent of COVID-19 virus samples submitted for genetic sequencing in the week ending November 29, 2026. This represented an increase from 27 per cent four weeks earlier.",
+    "The variant has overtaken XFG, which accounted for 34 per cent of submitted samples during the same reporting week, down from 43 per cent four weeks earlier.",
+    "The figures reflect the proportion of sequenced samples shared with international surveillance systems, rather than the percentage of all COVID-19 infections worldwide.",
+    "## What Is Perijove?",
+    "Perijove, scientifically designated PJ.2.1, is a descendant of the Omicron JN.1 lineage. It was first detected in Ontario, Canada, in May 2026, although its first detection there does not necessarily mean it originated in Canada.",
+    "The WHO designated PJ.2.1 a Variant Under Monitoring on November 19, 2026, because of its increasing prevalence, particularly in the Americas.",
+    "Laboratory findings indicate that the variant can bind more strongly to the human ACE2 receptor, which the virus uses to enter cells. Researchers are examining whether this characteristic is contributing to its growing share of infections.",
+    "## Does Perijove Cause More Severe Illness?",
+    "The WHO's initial risk assessment classified the additional global public-health risk posed by PJ.2.1 as low, although it noted that confidence in the assessment was low because available evidence remains limited.",
+    "There is currently insufficient clinical evidence to determine whether the variant causes more severe illness than other circulating strains. Available laboratory findings have also not demonstrated substantially greater antibody escape compared with the variants examined.",
+    "The WHO reported that laboratory tests found antibodies from recipients of vaccines adapted to LP.8.1 and XFG could neutralise PJ.2.1. However, further evidence is needed to establish how this translates into real-world vaccine effectiveness.",
+    "## What Does This Mean For The Public?",
+    "Health experts continue to encourage vaccination, particularly among people at higher risk of severe COVID-19, including older adults and those with underlying health conditions.",
+    "People are also advised to maintain good hygiene, improve ventilation in indoor spaces and seek medical attention if they experience severe symptoms such as difficulty breathing or persistent chest pain.",
+    "Although Perijove is now the most prevalent variant in the latest reported sequencing data, health authorities say its growing presence should be monitored without assuming that it is more dangerous than previous variants."
+  ]
+},
+  {
   slug: "friday-january-8-declared-public-holiday-for-constitution-day",
   title: "Friday, January 8 Declared Public Holiday For Constitution Day",
   category: "News",
