@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-29 at 08.37.45 (2).jpeg" alt="First Cohort Of 1,100 National Service Personnel Graduates From Military Training" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/constiday.jfif" alt="Friday, January 8 Declared Public Holiday For Constitution Day" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">First Cohort Of 1,100 National Service Personnel Graduates From Military Training</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">More than 1,000 National Service personnel have completed Ghana&apos;s first Basic Military Orientation and Emergency Response Training programme at Bundase.</p>
-        <a href="https://getinfoonline.com/news/first-cohort-of-1100-national-service-personnel-completes-military-training.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Friday, January 8 Declared Public Holiday For Constitution Day</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Ghanaians will enjoy another long weekend in January after the government declared Friday, January 8, 2027, a public holiday to mark Constitution Day.</p>
+        <a href="https://getinfoonline.com/news/friday-january-8-declared-public-holiday-for-constitution-day.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

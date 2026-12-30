@@ -9,6 +9,36 @@
 
 const TRENDING = [
   {
+  slug: "friday-january-8-declared-public-holiday-for-constitution-day",
+  title: "Friday, January 8 Declared Public Holiday For Constitution Day",
+  category: "News",
+  author: "Info Desk",
+  date: "December 29, 2026",
+  readTime: "2 min read",
+  image: "/Assets/constiday.jfif",
+  imageCaption: "Ghana's Constitution",
+  excerpt: "Ghanaians will enjoy another long weekend in January after the government declared Friday, January 8, 2027, a public holiday to mark Constitution Day.",
+  tags: [
+    "Constitution Day",
+    "Public Holiday",
+    "Ministry of the Interior",
+    "Ghana Public Holidays",
+    "January 2027",
+    "President John Mahama"
+  ],
+  body: [
+    "<b>The Ministry of the Interior has announced Friday, January 8, 2027, as a public holiday across Ghana to mark this year's Constitution Day celebration.</b>",
+    "In a notice issued on Tuesday, December 29, the Ministry said President John Dramani Mahama had directed that the holiday be observed on Friday instead of its statutory date of Thursday, January 7.",
+    "Constitution Day is observed annually on January 7 to commemorate the coming into force of Ghana's 1992 Constitution, which established the country's Fourth Republic.",
+    "## Why The Holiday Was Moved",
+    "The adjustment follows an amendment to Ghana's Public Holidays and Commemorative Days Act, which allows the President to move a public holiday falling on a Tuesday, Wednesday or Thursday to the Friday immediately following it through an Executive Instrument.",
+    "The Ministry has therefore urged the general public to take note of the change and observe Friday, January 8, as a public holiday throughout the country.",
+    "## Two Long Weekends In A Row",
+    "The declaration means workers who observe weekends will enjoy two consecutive long weekends at the beginning of 2027.",
+    "New Year's Day falls on Friday, January 1, giving workers a break from January 1 to 3. The Constitution Day holiday will then provide another break from January 8 to 10."
+  ]
+},
+  {
   slug: "first-cohort-of-1100-national-service-personnel-completes-military-training",
   title: "First Cohort Of 1,100 National Service Personnel Graduates From Military Training",
   category: "News",
