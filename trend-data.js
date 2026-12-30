@@ -9,6 +9,46 @@
 
 const TRENDING = [
   {
+  slug: "muntaka-urges-pastors-and-imams-to-check-sources-of-donations-to-churches-and-mosques",
+  title: "Muntaka Urges Pastors And Imams To Check Sources Of Donations To Churches And Mosques",
+  category: "News",
+  author: "Info Desk",
+  date: "December 30, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-30 at 02.25.48.jpeg",
+  imageCaption: "Interior Minister Muntaka Mohammed-Mubarak addressing religious leaders.",
+  excerpt: "Interior Minister Muntaka Mohammed-Mubarak has urged pastors and imams to investigate the sources of donors' wealth to prevent churches and mosques from becoming channels for money laundering.",
+  tags: [
+    "Muntaka Mohammed-Mubarak",
+    "Interior Minister",
+    "Churches",
+    "Mosques",
+    "Money Laundering",
+    "Drug Trafficking",
+    "Ghana Muslim Mission",
+    "Anti-Money Laundering Act"
+  ],
+  body: [
+    "<b>Minister for the Interior, Muntaka Mohammed-Mubarak, has urged pastors and imams across the country to establish the sources of their members' wealth before accepting large donations for churches and mosques.</b>",
+    "The minister warned that religious institutions must be careful not to accept money suspected to have been obtained through criminal activities, particularly drug trafficking and other forms of organised crime.",
+    "He made the appeal on Monday, December 28, 2026, during the 66th Annual National Conference of the Ghana Muslim Mission, where he called on religious leaders to use their influence to discourage the acceptance and celebration of unexplained wealth.",
+    "\"We must be careful not to accept money without considering how it was acquired,\" he cautioned.",
+    "## Why Religious Leaders Must Be Careful",
+    "Mr Muntaka's warning comes amid growing concerns about the use of religious organisations to disguise proceeds of crime through donations, offerings, tithes and other financial contributions.",
+    "According to the minister, churches and mosques should not become places where individuals use questionable wealth to gain recognition, influence or social acceptance.",
+    "He therefore encouraged religious leaders to question unusually large or suspicious donations and ensure that their institutions do not become channels through which proceeds of crime enter the legitimate financial system.",
+    "## Money Laundering Concerns In Ghana",
+    "The concerns are not new. In October 2025, representatives of Ghana's Financial Intelligence Centre and the Office of the Attorney-General warned that religious organisations could be exploited for money laundering and terrorist financing.",
+    "At a national sensitisation seminar organised with the Inter-Governmental Action Group Against Money Laundering in West Africa (GIABA), officials urged religious institutions to verify donors' identities, maintain proper financial records and strengthen internal auditing systems.",
+    "The Director of Public Prosecutions, Yvonne Atakora Obuobisa, also highlighted the risks associated with large cash donations and inadequate financial oversight within some religious organisations.",
+    "## What Does Ghana's Law Say?",
+    "Under Ghana's Anti-Money Laundering Act, 2020 (Act 1044), acquiring, using or possessing property while knowing or suspecting that it represents proceeds of crime can constitute an offence.",
+    "The law provides for significant penalties, including fines and imprisonment, for persons convicted of money laundering offences.",
+    "Mr Muntaka's appeal is therefore a call for religious institutions to exercise greater financial responsibility and protect their places of worship from exploitation by individuals seeking to legitimise illegally acquired wealth.",
+    "The minister also reiterated the government's commitment to fighting drug trafficking and dismantling criminal networks operating in and through Ghana."
+  ]
+},
+  {
   slug: "mahama-asks-council-of-state-to-assess-demand-for-proposed-kusaug-region",
   title: "Mahama Asks Council Of State To Assess Demand For Proposed Kusaug Region",
   category: "News",
