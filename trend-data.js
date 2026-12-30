@@ -9,6 +9,45 @@
 
 const TRENDING = [
   {
+  slug: "first-cohort-of-1100-national-service-personnel-completes-military-training",
+  title: "First Cohort Of 1,100 National Service Personnel Graduates From Military Training",
+  category: "News",
+  author: "Info Desk",
+  date: "December 29, 2026",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2026-12-29 at 08.37.45 (2).jpeg",
+  imageCaption: "The first cohort of National Service personnel during their military training Graduate.",
+  excerpt: "More than 1,000 National Service personnel have completed Ghana's first Basic Military Orientation and Emergency Response Training programme at Bundase.",
+  tags: [
+    "National Service Authority",
+    "National Service Personnel",
+    "Ghana Armed Forces",
+    "Military Training",
+    "Bundase Training Camp",
+    "Ruth Dela Seddoh",
+    "John Mahama"
+  ],
+  body: [
+    "<b>A total of 1,100 National Service personnel have successfully completed the first Basic Military Orientation and Emergency Response Training programme at the Battle Training Camp in Bundase.</b>",
+    "The first cohort completed the four-week programme on Tuesday, December 29, 2026, marking the first rollout of the military training component introduced into Ghana's National Service programme.",
+    "The exercise was organised by the National Service Authority (NSA) in collaboration with the Ghana Armed Forces (GAF), with the aim of developing discipline, patriotism, physical fitness, teamwork, leadership and a stronger sense of national responsibility among young graduates.",
+    "The personnel began the training on November 30, 2026, after being selected and undergoing medical screening to determine their fitness for the exercise.",
+    "## Building Discipline And National Responsibility",
+    "Speaking at the passing-out ceremony, Director-General of the National Service Authority, Ruth Dela Seddoh, said the initiative was intended to broaden the purpose of national service beyond professional placement and workplace experience.",
+     "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-29 at 08.37.45 (1).jpeg\" alt=\"letter1\" ></div>",
+    "She explained that the programme was designed to prepare young people for the responsibilities of citizenship, leadership and national development while strengthening national cohesion.",
+    "Ms Seddoh described the successful completion of the first cohort's training as the fulfilment of a commitment made by President John Dramani Mahama, who announced the introduction of military training into the National Service programme during his maiden State of the Nation Address in February 2025.",
+    "## President Mahama Announces Increase In Allowance",
+    "Addressing the graduating personnel, President Mahama announced that the monthly National Service allowance would increase from GH¢715.57 to GH¢1,200, effective January 2027.",
+    "He also directed the National Service Authority to provide personnel with branded polo shirts bearing the National Service symbol from next year. The shirts are expected to make it easier to identify personnel while they carry out their duties.",
+    "## Second Cohort To Begin Training In January",
+    "President Mahama further announced that the second cohort of National Service personnel would begin its military training in January 2027.",
+     "\<div class=\"EV\"><img src=\"/Assets/WhatsApp Image 2026-12-29 at 08.37.45.jpeg\" alt=\"letter1\" ></div>",
+    "He said the next group would have the opportunity to participate in Ghana's 70th Independence Day celebrations at Black Star Square.",
+    "The military orientation programme forms part of broader efforts to reform the National Service system and equip young graduates with values and skills considered important for their contribution to national development."
+  ]
+},
+  {
   slug: "bank-of-ghana-assures-flexibility-for-rural-banks-unable-to-meet-thursday-deadline",
   title: "Bank Of Ghana Assures Flexibility For Rural Banks Unable To Meet Thursday's Deadline",
   category: "Business",
