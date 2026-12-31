@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/know-the-public-holidays-and-commemorative-days-in-ghana-for-2027.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:00:00.000Z</news:publication_date>
+      <news:title>Know Next Year&apos;s Holidays: Ghana&apos;s 2027 Public Holiday Calendar</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/tom-saintfiet-set-to-be-appointed-new-black-stars-head-coach.html</loc>
     <news:news>
       <news:publication>
@@ -57,83 +68,6 @@
     </news:news>
   </url>
   <url>
-    <loc>https://getinfoonline.com/news/friday-january-8-declared-public-holiday-for-constitution-day.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
-      <news:title>Friday, January 8 Declared Public Holiday For Constitution Day</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/first-cohort-of-1100-national-service-personnel-completes-military-training.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
-      <news:title>First Cohort Of 1,100 National Service Personnel Graduates From Military Training</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/bank-of-ghana-assures-flexibility-for-rural-banks-unable-to-meet-thursday-deadline.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
-      <news:title>Bank Of Ghana Assures Flexibility For Rural Banks Unable To Meet Thursday&apos;s Deadline</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/national-service-allowance-to-increase-to-gh1200-monthly-from-january-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
-      <news:title>National Service Allowance To Increase To GH¢1,200 Monthly From January 2027</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/epa-confirms-no-grace-period-as-ghana-styrofoam-ban-takes-effect-january-1-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
-      <news:title>No Grace Period As Ghana&apos;s Styrofoam Ban Takes Effect January 1, EPA Warns</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/ghc21-77-daily-minimum-wage-cannot-meet-workers-basic-needs-tuc-official.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
-      <news:title>GH₵21.77 Daily Minimum Wage Cannot Meet Workers’ Basic Needs – TUC Official</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/ghana-activates-contingency-monitoring-for-citizens-in-cuba-after-us-military-strikes.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
-      <news:title>Ghana Activates Contingency Monitoring for Citizens in Cuba After US Military Strikes</news:title>
-    </news:news>
-  </url>
-  <url>
     <loc>https://getinfoonline.com/news/uae-candidate-lana-nusseibeh-seeks-ghanas-support-for-un-secretary-general-position.html</loc>
     <news:news>
       <news:publication>
@@ -142,17 +76,6 @@
       </news:publication>
       <news:publication_date>2027-12-17T08:00:00.000Z</news:publication_date>
       <news:title>UAE&apos;s UN Secretary-General Candidate Lana Nusseibeh Seeks Ghana&apos;s Support</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/articles/ten-wise-decisions-to-make-in-2027-things-you-must-never-ignore.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-29T08:00:00.000Z</news:publication_date>
-      <news:title>Ten Wise Decisions To Make In 2027: Things You Must Never Ignore</news:title>
     </news:news>
   </url>
 </urlset>

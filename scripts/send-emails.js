@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/tom.webp" alt="Tom Saintfiet Set To Be Appointed New Black Stars Head Coach" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/pubh.webp" alt="Know Next Year&apos;s Holidays: Ghana&apos;s 2027 Public Holiday Calendar" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Tom Saintfiet Set To Be Appointed New Black Stars Head Coach</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Belgian coach Tom Saintfiet has emerged as the preferred candidate to lead the Black Stars, with reports indicating that he is set to take charge of Ghana&apos;s se…</p>
-        <a href="https://getinfoonline.com/news/tom-saintfiet-set-to-be-appointed-new-black-stars-head-coach.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Know Next Year&apos;s Holidays: Ghana&apos;s 2027 Public Holiday Calendar</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Planning ahead for 2027? Here are all the public holidays Ghanaians can look forward to, including the dates for Easter, Independence Day, Christmas and other…</p>
+        <a href="https://getinfoonline.com/news/know-the-public-holidays-and-commemorative-days-in-ghana-for-2027.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
