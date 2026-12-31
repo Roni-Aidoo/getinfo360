@@ -6,7 +6,7 @@ const ADS = [
     whatsapp: "233539342178",              // international format, digits only (no + or spaces)
     email: "",    // optional fallback
     message: "Hello Getinfo Online, I want to display my Ad.",
-     
+     active: false
   },
   {
     id: "ad-001",
@@ -15,7 +15,7 @@ const ADS = [
     whatsapp: "233539342178",              // international format, digits only (no + or spaces)
     email: "",    // optional fallback
     message: "Hello Getinfo Online, I want to display my Ad.",
-     
+     active: false
   },
 {
     id: "ad-001",
@@ -24,7 +24,7 @@ const ADS = [
     whatsapp: "233539342178",              // international format, digits only (no + or spaces)
     email: "",    // optional fallback
     message: "Hello Getinfo Online, I want to display my Ad.",
-     
+     active: false
   },
 
   {

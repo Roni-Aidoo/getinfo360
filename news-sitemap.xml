@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/liberia-ex-vice-president-jewel-howard-taylor-ordered-back-to-prison-in-cocaine-case.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:00:00.000Z</news:publication_date>
+      <news:title>Liberia&apos;s Ex-Vice-President Jewel Howard-Taylor Ordered Back To Prison In Cocaine Case</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/bawumia-urges-government-to-consider-solar-power-over-1450mw-gas-plant.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-31T08:00:00.000Z</news:publication_date>
+      <news:title>Bawumia Urges Government To Consider Solar Power Over 1,450MW Gas Plant</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/know-the-public-holidays-and-commemorative-days-in-ghana-for-2027.html</loc>
     <news:news>
       <news:publication>

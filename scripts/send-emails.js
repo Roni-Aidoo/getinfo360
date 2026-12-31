@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/pubh.webp" alt="Know Next Year&apos;s Holidays: Ghana&apos;s 2027 Public Holiday Calendar" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2026-12-31 at 03.12.03.jpeg" alt="Liberia&apos;s Ex-Vice-President Jewel Howard-Taylor Ordered Back To Prison In Cocaine Case" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Know Next Year&apos;s Holidays: Ghana&apos;s 2027 Public Holiday Calendar</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Planning ahead for 2027? Here are all the public holidays Ghanaians can look forward to, including the dates for Easter, Independence Day, Christmas and other…</p>
-        <a href="https://getinfoonline.com/news/know-the-public-holidays-and-commemorative-days-in-ghana-for-2027.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Liberia&apos;s Ex-Vice-President Jewel Howard-Taylor Ordered Back To Prison In Cocaine Case</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">A Liberian court has ordered former Vice-President Jewel Howard-Taylor back to prison after prosecutors argued that her health had improved. She is facing alle…</p>
+        <a href="https://getinfoonline.com/news/liberia-ex-vice-president-jewel-howard-taylor-ordered-back-to-prison-in-cocaine-case.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
