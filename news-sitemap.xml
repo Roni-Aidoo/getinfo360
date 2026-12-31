@@ -2,6 +2,28 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/tom-saintfiet-set-to-be-appointed-new-black-stars-head-coach.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:00:00.000Z</news:publication_date>
+      <news:title>Tom Saintfiet Set To Be Appointed New Black Stars Head Coach</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/government-urges-shs-heads-to-reopen-january-5-promises-getfund-support-for-food.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2026-12-30T08:00:00.000Z</news:publication_date>
+      <news:title>Government Urges SHS Heads To Reopen January 5, Promises GETFund Support For Food</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/muntaka-urges-pastors-and-imams-to-check-sources-of-donations-to-churches-and-mosques.html</loc>
     <news:news>
       <news:publication>

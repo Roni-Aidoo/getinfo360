@@ -9,6 +9,83 @@
 
 const TRENDING = [
   {
+  slug: "tom-saintfiet-set-to-be-appointed-new-black-stars-head-coach",
+  title: "Tom Saintfiet Set To Be Appointed New Black Stars Head Coach",
+  category: "Sports",
+  author: "Info Desk",
+  date: "December 30, 2026",
+  readTime: "3 min read",
+  image: "/Assets/tom.webp",
+  imageCaption: "Belgian football coach Tom Saintfiet.",
+  excerpt: "Belgian coach Tom Saintfiet has emerged as the preferred candidate to lead the Black Stars, with reports indicating that he is set to take charge of Ghana's senior national team.",
+  tags: [
+    "Tom Saintfiet",
+    "Black Stars",
+    "Ghana Football Association",
+    "GFA",
+    "Carlos Queiroz",
+    "Mali",
+    "Ghana Football",
+    "AFCON 2027"
+  ],
+  body: [
+    "<b>Belgian football coach Tom Saintfiet is reportedly set to be appointed as the new head coach of Ghana's senior national team, the Black Stars, following the completion of the coaching search process.</b>",
+    "According to 3Sports, Saintfiet has emerged as the preferred candidate to replace Portuguese coach Carlos Queiroz, whose contract with the Ghana Football Association (GFA) was mutually terminated in October 2026.",
+    "The development comes after the committee established by the GFA and the Ministry of Sports and Recreation completed its search for a permanent replacement and submitted its recommendations to the relevant authorities.",
+    "The committee, chaired by former GFA Vice-President Fred Pappoe, reportedly received 84 applications before narrowing the selection to three candidates. Saintfiet, former Côte d'Ivoire coach Emerse Fae and interim Black Stars coach Kim Lars Björkegren were among the names reportedly considered.",
+    "## Who Is Tom Saintfiet?",
+    "Tom Saintfiet is a Belgian coach with extensive international managerial experience, having worked with national teams across Africa, Europe, Asia and the Caribbean.",
+    "His previous coaching assignments include Namibia, Zimbabwe, Ethiopia, Malawi, Togo, Yemen, Bangladesh, Trinidad and Tobago, Malta and The Gambia.",
+    "One of his most notable achievements came with The Gambia, whom he guided to their first-ever Africa Cup of Nations appearance at the 2021 tournament in Cameroon. The team reached the quarter-finals in its debut appearance.",
+    "He later managed the Philippines before taking charge of Mali in August 2024.",
+    "## The Challenge Ahead For The Black Stars",
+    "If confirmed, Saintfiet will inherit a Black Stars team preparing for crucial 2027 Africa Cup of Nations qualifying matches against Côte d'Ivoire and The Gambia in March 2027.",
+    "Ghana's next head coach will be expected to strengthen the team's performances, establish a clear playing identity and guide the country through the remaining qualification fixtures.",
+    "The Black Stars were temporarily led by Kim Lars Björkegren during the November international window, when the team recorded two victories against Somalia.",
+    "## Has The Appointment Been Confirmed?",
+    "Although reports indicate that Saintfiet is the preferred candidate and is set to receive the job, an official appointment announcement from the Ghana Football Association is still required.",
+    "Until the GFA formally confirms the decision, Saintfiet should be regarded as the reported choice rather than the officially appointed head coach."
+  ]
+},
+  {
+  slug: "government-urges-shs-heads-to-reopen-january-5-promises-getfund-support-for-food",
+  title: "Government Urges SHS Heads To Reopen January 5, Promises GETFund Support For Food",
+  category: "Education",
+  author: "Info Desk",
+  date: "December 30, 2026",
+  readTime: "3 min read",
+  image: "/Assets/fodsh.webp",
+  imageCaption: "Students at Dinning",
+  excerpt: "The Ministry of Education has urged senior high school heads to reopen schools on January 5, assuring them of GETFund support to purchase food and meet other running costs.",
+  tags: [
+    "Ghana Education Service",
+    "Ministry of Education",
+    "Senior High Schools",
+    "CHASS",
+    "GETFund",
+    "Haruna Iddrisu",
+    "School Reopening",
+    "January 2027"
+  ],
+  body: [
+    "<b>The government has urged heads of senior high schools across Ghana to ensure that schools reopen on Tuesday, January 5, 2027, assuring them that funds will be released through the Ghana Education Trust Fund (GETFund) to support food procurement and other essential expenses.</b>",
+    "The Ministry of Education, in collaboration with the Ghana Education Service (GES), made the appeal in a statement issued on Wednesday, December 30, asking the Conference of Heads of Assisted Secondary Schools (CHASS) to comply with the approved academic calendar.",
+    "The assurance comes amid concerns over outstanding financial obligations facing some schools, particularly the resources needed to purchase food and meet other recurrent expenses before students return to campus.",
+    "## GETFund To Support Food Procurement",
+    "According to the Ministry, the government is committed to releasing funds through GETFund to help CHASS meet its financial obligations ahead of the reopening.",
+    "The money is expected to support the purchase of perishable food items and cover other recurrent expenditure required to prepare schools for the new academic term.",
+    "However, the Ministry's statement did not specify the exact amount to be released or the date on which the funds would reach the schools.",
+    "## Government Appeals To Utility Companies",
+    "The government has also appealed to the Electricity Company of Ghana (ECG), the Northern Electricity Distribution Company (NEDCo) and the Ghana Water Company Limited to consider suspending disconnections of electricity and water supply to schools.",
+    "The request is intended to ensure that schools have access to essential utilities and can resume academic activities without disruption when students report.",
+    "The appeal, however, does not mean the utility companies have formally agreed to suspend disconnections.",
+    "## Students Expected Back On January 5",
+    "The Ministry has encouraged parents, guardians and students to make the necessary preparations for the reopening and ensure that students report to their respective schools on Tuesday, January 5, 2027.",
+    "The government says its commitment to releasing the necessary funds and its engagement with utility providers are aimed at supporting a smooth start to the new academic term.",
+    "Attention will now turn to the release of the promised funding and the readiness of schools to receive students on the scheduled date."
+  ]
+},
+  {
   slug: "muntaka-urges-pastors-and-imams-to-check-sources-of-donations-to-churches-and-mosques",
   title: "Muntaka Urges Pastors And Imams To Check Sources Of Donations To Churches And Mosques",
   category: "News",
