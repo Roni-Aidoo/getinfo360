@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/ghana-fire-service-warns-public-against-fake-2027-recruitment-notice.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
+      <news:title>2027 Fire Service Recruitment Notice Online Is Fake, Service Warns</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/journalist-assaulted-after-questioning-madina-assembly-over-disability-common-fund.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
+      <news:title>Journalist Asking About Madina&apos;s Disability Fund Says Two Men On Motorcycle Beat Him</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/ghana-brings-6936-citizens-home-from-danger-abroad-in-2026.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
+      <news:title>Ghana Brings 6,936 Citizens Home From Danger Abroad In 2026</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/going-for-31st-watchnight-security-tips-to-keep-in-mind.html</loc>
     <news:news>
       <news:publication>
@@ -43,61 +76,6 @@
       </news:publication>
       <news:publication_date>2026-12-31T08:00:00.000Z</news:publication_date>
       <news:title>Know Next Year&apos;s Holidays: Ghana&apos;s 2027 Public Holiday Calendar</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/tom-saintfiet-set-to-be-appointed-new-black-stars-head-coach.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:00:00.000Z</news:publication_date>
-      <news:title>Tom Saintfiet Set To Be Appointed New Black Stars Head Coach</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/government-urges-shs-heads-to-reopen-january-5-promises-getfund-support-for-food.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:00:00.000Z</news:publication_date>
-      <news:title>Government Urges SHS Heads To Reopen January 5, Promises GETFund Support For Food</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/muntaka-urges-pastors-and-imams-to-check-sources-of-donations-to-churches-and-mosques.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:00:00.000Z</news:publication_date>
-      <news:title>Muntaka Urges Pastors And Imams To Check Sources Of Donations To Churches And Mosques</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/mahama-asks-council-of-state-to-assess-demand-for-proposed-kusaug-region.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:00:00.000Z</news:publication_date>
-      <news:title>Mahama Asks Council Of State To Assess Demand For Proposed Kusaug Region</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/perijove-becomes-worlds-leading-covid-variant-as-who-assesses-additional-risk-as-low.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-30T08:00:00.000Z</news:publication_date>
-      <news:title>Perijove Becomes World&apos;s Leading COVID Variant As WHO Assesses Additional Risk As Low</news:title>
     </news:news>
   </url>
   <url>
