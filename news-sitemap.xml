@@ -2,6 +2,17 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/full-text-president-mahama-2027-new-year-message.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
+      <news:title>Full Text: President Mahama 2027 New Year Message</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/works-housing-minister-calls-for-urgent-action-on-housing-and-water-access.html</loc>
     <news:news>
       <news:publication>
