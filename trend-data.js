@@ -9,6 +9,37 @@
 
 const TRENDING = [
   {
+slug: "ghana-targets-new-sim-registration-before-end-of-first-quarter-2027",
+title: "New SIM Registration to Begin Before End of First Quarter of 2027 – Sam George",
+category: "Technology",
+author: "Ibrahim Umar",
+date: "January 2, 2027",
+readTime: "3 min read",
+image: "/Assets/sameg.webp",
+imageCaption: "Communications Minister Samuel Nartey George",
+excerpt: "Communications Minister Samuel Nartey George says Ghana's new SIM registration exercise is expected to commence before the end of the first quarter of 2027, following the completion of technical testing.",
+tags: [
+"Samuel Nartey George",
+"SIM Registration",
+"Ghana",
+"Communications Ministry",
+"National Communications Authority",
+"Ghana Card",
+"Telecommunications"
+],
+body: [
+"<b>Communications Minister Samuel Nartey George has announced that Ghana's new SIM registration exercise is expected to begin before the end of the first quarter of 2027.</b> The announcement signals a revised timeline for the nationwide exercise, which is aimed at strengthening the verification of mobile phone subscribers.",
+"Speaking on TV3's midday news programme on Friday, January 1, 2027, the Minister expressed optimism that the exercise would commence before the end of March. He indicated that technical testing of the registration platform had been completed.",
+"According to the Minister, the new registration system is expected to introduce improved identity verification measures, linking subscribers' mobile numbers to their verified national identification records.",
+"The renewed exercise is designed to address weaknesses identified in Ghana's previous SIM registration process, particularly concerns surrounding inaccurate registration details, identity misuse and SIM-related fraud.",
+"The new system is also expected to make registration more convenient for subscribers by introducing self-registration options through mobile applications and shortcodes, alongside support at designated registration centres.",
+"Mr George has previously assured Ghanaians that subscribers will not be charged for the exercise, as telecommunications operators are expected to bear the relevant registration costs.",
+"The Minister's latest announcement follows earlier delays in the rollout. The exercise was initially expected to begin in 2026 but was postponed as authorities worked on testing the platform and addressing implementation concerns.",
+"Although the first-quarter target has been announced, an exact commencement date and final registration instructions are yet to be officially confirmed.",
+"Subscribers are therefore encouraged to follow announcements from the Ministry of Communication, Digital Technology and Innovations and the National Communications Authority (NCA) for further details ahead of the rollout."
+]
+},
+  {
   slug: "accra-cape-coast-and-takoradi-to-witness-ring-of-fire-solar-eclipse-on-february-6",
   title: "Accra, Cape Coast And Takoradi To Witness 'Ring Of Fire' Solar Eclipse On February 6",
   category: "News",

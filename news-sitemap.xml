@@ -2,13 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
-    <loc>https://getinfoonline.com/news/accra-cape-coast-and-takoradi-to-witness-ring-of-fire-solar-eclipse-on-february-6.html</loc>
+    <loc>https://getinfoonline.com/news/ghana-targets-new-sim-registration-before-end-of-first-quarter-2027.html</loc>
     <news:news>
       <news:publication>
         <news:name>Getinfo Online</news:name>
         <news:language>en</news:language>
       </news:publication>
       <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
+      <news:title>New SIM Registration to Begin Before End of First Quarter of 2027 – Sam George</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/accra-cape-coast-and-takoradi-to-witness-ring-of-fire-solar-eclipse-on-february-6.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:00:00.000Z</news:publication_date>
       <news:title>Accra, Cape Coast And Takoradi To Witness &apos;Ring Of Fire&apos; Solar Eclipse On February 6</news:title>
     </news:news>
   </url>
@@ -120,50 +131,6 @@
       </news:publication>
       <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
       <news:title>Ghana Brings 6,936 Citizens Home From Danger Abroad In 2026</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/going-for-31st-watchnight-security-tips-to-keep-in-mind.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:00:00.000Z</news:publication_date>
-      <news:title>Going For 31st Watchnight? Security Tips To Keep In Mind</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/liberia-ex-vice-president-jewel-howard-taylor-ordered-back-to-prison-in-cocaine-case.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:00:00.000Z</news:publication_date>
-      <news:title>Liberia&apos;s Ex-Vice-President Jewel Howard-Taylor Ordered Back To Prison In Cocaine Case</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/bawumia-urges-government-to-consider-solar-power-over-1450mw-gas-plant.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:00:00.000Z</news:publication_date>
-      <news:title>Bawumia Urges Government To Consider Solar Power Over 1,450MW Gas Plant</news:title>
-    </news:news>
-  </url>
-  <url>
-    <loc>https://getinfoonline.com/news/know-the-public-holidays-and-commemorative-days-in-ghana-for-2027.html</loc>
-    <news:news>
-      <news:publication>
-        <news:name>Getinfo Online</news:name>
-        <news:language>en</news:language>
-      </news:publication>
-      <news:publication_date>2026-12-31T08:00:00.000Z</news:publication_date>
-      <news:title>Know Next Year&apos;s Holidays: Ghana&apos;s 2027 Public Holiday Calendar</news:title>
     </news:news>
   </url>
   <url>
