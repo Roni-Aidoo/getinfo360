@@ -9,6 +9,44 @@
 
 const TRENDING = [
   {
+  slug: "emirates-cancels-dubai-accra-flights-amid-middle-east-disruptions",
+  title: "Emirates Cancels Dubai-Accra Flights As Middle East Disruptions Affect Ghana",
+  category: "News",
+  author: "Info Desk",
+  date: "January 2, 2027",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2027-01-02 at 05.13.05.jpeg",
+  imageCaption: "Emirates flights Image",
+  excerpt: "Emirates has cancelled two flights between Dubai and Accra following renewed military tensions in the Middle East and temporary airspace restrictions in the United Arab Emirates.",
+  tags: [
+    "Emirates",
+    "Dubai-Accra Flights",
+    "Ghana",
+    "United Arab Emirates",
+    "Middle East Crisis",
+    "Flight Cancellations",
+    "Accra International Airport",
+    "Dubai International Airport"
+  ],
+  body: [
+    "<b>Emirates has cancelled two scheduled flights between Dubai and Accra as escalating tensions in the Middle East disrupt air travel across the region.</b>",
+    "The affected services are EK789, scheduled to travel from Dubai to Accra, and EK790, which was expected to operate from Accra to Dubai on Saturday, January 2, 2027.",
+    "The cancellations follow renewed military strikes involving the United States, Israel and Iran, which have heightened security concerns and triggered airspace restrictions across parts of the Middle East.",
+    "## Temporary Airspace Restrictions Disrupt Flights",
+    "Dubai Airports confirmed that some flights at Dubai International Airport and Al Maktoum International Airport had been delayed or cancelled following a temporary partial closure of United Arab Emirates airspace as a precautionary measure.",
+    "Emirates also temporarily suspended check-in for passengers departing from Dubai and advised travellers not to proceed to the airport until further notice. The airline said it was working with relevant authorities to gradually resume departures.",
+    "The disruption has affected several international routes, with airlines cancelling, delaying or diverting services as they respond to the evolving security situation.",
+    "## What Affected Passengers Should Do",
+    "Passengers booked on the affected Emirates services have been advised to monitor their flight status through the airline's official website and check their emails for updates.",
+    "Travellers whose flights have been cancelled should contact Emirates or their travel agents for information about rebooking and refund arrangements.",
+    "Passengers scheduled to travel on other Dubai-Accra services should also confirm their individual flight status before leaving for the airport, as further changes may occur.",
+    "## More Flights Could Be Affected",
+    "Emirates has cautioned that additional flights could be affected as it continues to assess the situation and coordinate with aviation authorities.",
+    "The Dubai-Accra route is an important connection for Ghanaians travelling to the United Arab Emirates and passengers connecting through Dubai to destinations in Europe, Asia and other parts of the world.",
+    "The latest cancellations highlight how developments in the Middle East can affect international travel well beyond the immediate conflict zone."
+  ]
+},
+  {
 slug: "ghana-targets-new-sim-registration-before-end-of-first-quarter-2027",
 title: "New SIM Registration to Begin Before End of First Quarter of 2027 – Sam George",
 category: "Technology",

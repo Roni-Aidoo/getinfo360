@@ -2,13 +2,24 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/emirates-cancels-dubai-accra-flights-amid-middle-east-disruptions.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-02T08:00:00.000Z</news:publication_date>
+      <news:title>Emirates Cancels Dubai-Accra Flights As Middle East Disruptions Affect Ghana</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/ghana-targets-new-sim-registration-before-end-of-first-quarter-2027.html</loc>
     <news:news>
       <news:publication>
         <news:name>Getinfo Online</news:name>
         <news:language>en</news:language>
       </news:publication>
-      <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
+      <news:publication_date>2027-01-02T08:00:00.000Z</news:publication_date>
       <news:title>New SIM Registration to Begin Before End of First Quarter of 2027 – Sam George</news:title>
     </news:news>
   </url>
