@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2027-01-01 at 13.08.46.jpeg" alt="EPA Warns Communities: Boiling Galamsey-Polluted Water Does Not Make It Safe To Drink" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2027-01-01 at 13.44.15.jpeg" alt="Accra, Cape Coast And Takoradi To Witness &apos;Ring Of Fire&apos; Solar Eclipse On February 6" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">EPA Warns Communities: Boiling Galamsey-Polluted Water Does Not Make It Safe To Drink</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The EPA has cautioned residents in galamsey-affected communities that boiling contaminated river water does not remove toxic chemicals such as mercury, cyanide…</p>
-        <a href="https://getinfoonline.com/news/epa-warns-boiling-galamsey-polluted-water-does-not-make-it-safe-to-drink.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">Accra, Cape Coast And Takoradi To Witness &apos;Ring Of Fire&apos; Solar Eclipse On February 6</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">Parts of Ghana, including Accra, Cape Coast and Takoradi, will experience a rare annular solar eclipse on February 6, 2027, when the Sun will appear as a brigh…</p>
+        <a href="https://getinfoonline.com/news/accra-cape-coast-and-takoradi-to-witness-ring-of-fire-solar-eclipse-on-february-6.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>

@@ -9,6 +9,49 @@
 
 const TRENDING = [
   {
+  slug: "accra-cape-coast-and-takoradi-to-witness-ring-of-fire-solar-eclipse-on-february-6",
+  title: "Accra, Cape Coast And Takoradi To Witness 'Ring Of Fire' Solar Eclipse On February 6",
+  category: "News",
+  author: "Info Desk",
+  date: "January 2, 2027",
+  readTime: "4 min read",
+  image: "/Assets/WhatsApp Image 2027-01-01 at 13.44.15.jpeg",
+  imageCaption: "Photo: Masaru Kamikura / Wikimedia Commons, CC BY 2.0",
+  excerpt: "Parts of Ghana, including Accra, Cape Coast and Takoradi, will experience a rare annular solar eclipse on February 6, 2027, when the Sun will appear as a bright ring around the Moon.",
+  tags: [
+    "Solar Eclipse 2027",
+    "Ring of Fire",
+    "Accra",
+    "Cape Coast",
+    "Takoradi",
+    "Ghana",
+    "Annular Solar Eclipse",
+    "National STEM Day",
+    "Astronomy"
+  ],
+  body: [
+    "<b>Residents in Accra, Cape Coast, Takoradi and other parts of southern Ghana will have the opportunity to witness a rare 'ring of fire' solar eclipse on Saturday, February 6, 2027, when the Moon will pass in front of the Sun without completely covering it.</b>",
+    "The astronomical event, known as an annular solar eclipse, will create a bright ring of sunlight around the Moon as it moves across the face of the Sun.",
+    "According to astronomical projections, the eclipse will be visible as an annular eclipse in several parts of Ghana, including Accra, Cape Coast, Takoradi, Tema, Kasoa and Keta. Other parts of the country, including Kumasi, will experience a partial solar eclipse.",
+    "## What Time Will The Eclipse Occur?",
+    "In Accra, the partial eclipse is expected to begin at approximately 4:41 p.m., with the maximum eclipse occurring at about 5:52 p.m. The annular phase, when the ring of fire becomes visible, is expected to last for approximately five minutes and 31 seconds.",
+    "In Cape Coast, the ring phase is expected to last about five minutes and 38 seconds, while observers around Takoradi could experience approximately five minutes and 41 seconds of annularity.",
+    "The event will occur close to sunset, meaning the Sun will be very low on the western horizon when the ring of fire appears. Observers will therefore need a clear, unobstructed view towards the west-southwest.",
+    "## Why Is It Called A Ring Of Fire?",
+    "An annular solar eclipse occurs when the Moon passes directly between the Earth and the Sun but is too far away from Earth to completely cover the Sun's visible disc.",
+    "Because the Moon appears slightly smaller than the Sun, the outer edge of sunlight remains visible, forming a bright circular ring around the Moon. This distinctive appearance gives the event its popular name, 'ring of fire'.",
+    "Unlike a total solar eclipse, the Sun is never completely covered during an annular eclipse, and daylight does not disappear entirely.",
+    "## Important Safety Precautions",
+    "The public has been advised to take proper precautions when observing the eclipse. Looking directly at the Sun without appropriate eye protection can cause serious and permanent damage to eyesight, even when most of the Sun is covered.",
+    "Observers should use certified solar-viewing glasses that meet the ISO 12312-2 standard. Ordinary sunglasses, smoked glass, camera film and other improvised materials are not safe substitutes.",
+    "People using cameras, binoculars or telescopes must also use appropriate solar filters fitted over the front of the equipment.",
+    "## A Major Opportunity For Science Education",
+    "The event is expected to provide an important opportunity to promote astronomy and science education among students and the general public.",
+    "The Ministry of Education has also linked February 6, 2027, to the introduction of National STEM Day, which is expected to become a permanent feature on Ghana's national and educational calendar.",
+    "The rare eclipse is expected to attract attention from students, science enthusiasts and members of the public interested in observing one of nature's remarkable astronomical events."
+  ]
+},
+  {
   slug: "epa-warns-boiling-galamsey-polluted-water-does-not-make-it-safe-to-drink",
   title: "EPA Warns Communities: Boiling Galamsey-Polluted Water Does Not Make It Safe To Drink",
   category: "News",
