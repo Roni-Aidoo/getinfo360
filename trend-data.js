@@ -9,6 +9,45 @@
 
 const TRENDING = [
   {
+  slug: "epa-to-seize-styrofoam-packs-found-in-markets-and-at-ports",
+  title: "EPA To Seize Styrofoam Packs Found In Markets And At Ports",
+  category: "News",
+  author: "Info Desk",
+  date: "January 1, 2027",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2027-01-01 at 07.47.59.jpeg",
+  imageCaption: "The Environmental Protection Authority has begun enforcing Ghana's ban on Styrofoam products.",
+  excerpt: "The EPA has deployed enforcement teams to markets, ports and commercial centres nationwide, warning that prohibited Styrofoam products found in circulation or at entry points will be confiscated.",
+  tags: [
+    "Environmental Protection Authority",
+    "EPA Ghana",
+    "Styrofoam Ban",
+    "Polystyrene Foam",
+    "Ghana",
+    "Environmental Protection",
+    "Plastic Pollution",
+    "January 2027"
+  ],
+  body: [
+    "<b>The Environmental Protection Authority (EPA) has warned that it will seize Styrofoam packs and other prohibited polystyrene foam products found in markets, at ports and in commercial centres as enforcement of Ghana's nationwide ban takes effect on January 1, 2027.</b>",
+    "The Authority has deployed enforcement teams across the country to monitor compliance with the directive, which prohibits the production, importation, distribution, sale and use of specified polystyrene foam products, popularly known as Styrofoam or takeaway packs.",
+    "According to the EPA, the teams will conduct compliance visits to markets, ports of entry, distribution centres and other commercial outlets. Products detected at entry points or in commercial circulation will be confiscated.",
+    "## No New Imports Allowed",
+    "The EPA's Acting Director in charge of Human Settlements, Hope Smith Lomotey, said officers would be stationed at seaports, airports and land borders to prevent prohibited products from entering the local market.",
+    "He explained that the three-to-six-month period discussed for businesses to clear existing stocks does not permit fresh imports or the continued use of the banned products.",
+    "Importers whose consignments arrive after the ban takes effect will not be allowed to clear the prohibited products, even if the goods were ordered or shipped before the deadline.",
+    "## Enforcement Teams Deployed Nationwide",
+    "EPA Chief Executive Officer, Professor Nana Ama Browne Klutse, also confirmed that enforcement teams had been constituted across the Authority's national, regional, area and district offices.",
+    "She said the teams would work with security agencies and other relevant institutions, including Customs, the Ghana Police Service and the Ghana Immigration Service, to strengthen surveillance at the country's borders.",
+    "The Authority has cautioned individuals and businesses against disregarding the directive, warning that those who fail to comply risk sanctions.",
+    "## Why Ghana Is Banning Styrofoam",
+    "The ban forms part of government efforts to reduce plastic pollution, improve environmental sanitation and promote more sustainable packaging alternatives.",
+    "Styrofoam products are widely used for food packaging, takeaway containers, disposable cups and plates. However, concerns have been raised about their contribution to plastic waste, blocked drains and pollution of water bodies.",
+    "The EPA is urging manufacturers, importers, traders, food vendors and consumers to adopt reusable, recyclable and environmentally friendly alternatives.",
+    "The Authority first announced the nationwide ban in May 2026, giving affected businesses and individuals time to prepare before the January 1, 2027 implementation date."
+  ]
+},
+  {
   slug: "ghana-fire-service-warns-public-against-fake-2027-recruitment-notice",
   title: "2027 Fire Service Recruitment Notice Online Is Fake, Service Warns",
   category: "News",

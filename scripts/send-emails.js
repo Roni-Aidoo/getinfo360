@@ -84,14 +84,14 @@ async function main() {
   <table role="presentation" width="100%" cellpadding="0" cellspacing="0" style="margin-bottom:22px;border:1px solid #eee;border-radius:8px;overflow:hidden;">
     <tr>
       <td>
-        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2027-01-01 at 04.37.46.jpeg" alt="2027 Fire Service Recruitment Notice Online Is Fake, Service Warns" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
+        <img src="https://getinfoonline.com/Assets/WhatsApp Image 2027-01-01 at 07.47.59.jpeg" alt="EPA To Seize Styrofoam Packs Found In Markets And At Ports" width="100%" style="display:block;width:100%;max-height:220px;object-fit:cover;" />
       </td>
     </tr>
     <tr>
       <td style="padding:16px 18px;">
-        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">2027 Fire Service Recruitment Notice Online Is Fake, Service Warns</p>
-        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The Ghana National Fire Service has dismissed a recruitment notice circulating on social media as fake and unauthorised, warning jobseekers not to share person…</p>
-        <a href="https://getinfoonline.com/news/ghana-fire-service-warns-public-against-fake-2027-recruitment-notice.html"
+        <p style="margin:0 0 8px 0;font-size:17px;font-weight:700;color:#111111;line-height:1.35;">EPA To Seize Styrofoam Packs Found In Markets And At Ports</p>
+        <p style="margin:0 0 12px 0;font-size:14px;color:#444444;line-height:1.55;">The EPA has deployed enforcement teams to markets, ports and commercial centres nationwide, warning that prohibited Styrofoam products found in circulation or…</p>
+        <a href="https://getinfoonline.com/news/epa-to-seize-styrofoam-packs-found-in-markets-and-at-ports.html"
            style="display:inline-block;font-size:13px;font-weight:600;color:#ffffff;background:#111111;padding:9px 16px;border-radius:5px;text-decoration:none;">
           Continue Reading &#8594;
         </a>
