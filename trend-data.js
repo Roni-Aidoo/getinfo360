@@ -9,6 +9,48 @@
 
 const TRENDING = [
   {
+  slug: "epa-warns-boiling-galamsey-polluted-water-does-not-make-it-safe-to-drink",
+  title: "EPA Warns Communities: Boiling Galamsey-Polluted Water Does Not Make It Safe To Drink",
+  category: "News",
+  author: "Info Desk",
+  date: "January 1, 2027",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2027-01-01 at 13.08.46.jpeg",
+  imageCaption: "An illegal mining site (file photo) Photo: Citi Newsroom",
+  excerpt: "The EPA has cautioned residents in galamsey-affected communities that boiling contaminated river water does not remove toxic chemicals such as mercury, cyanide and arsenic.",
+  tags: [
+    "Environmental Protection Authority",
+    "EPA Ghana",
+    "Galamsey",
+    "Water Pollution",
+    "Mercury",
+    "Cyanide",
+    "Arsenic",
+    "Public Health",
+    "Ghana"
+  ],
+  body: [
+    "<b>The Environmental Protection Authority (EPA) has warned residents in communities affected by illegal mining against drinking water from polluted rivers and streams, stressing that boiling such water does not make it safe for consumption.</b>",
+    "The Authority explained that water contaminated by illegal mining, popularly known as galamsey, may contain poisonous sediments and hazardous substances, including mercury, cyanide and arsenic, which cannot be eliminated through ordinary boiling.",
+    "David Agyekum Baidoo, an official at the EPA's Twifo Praso office in the Central Region, gave the warning in an interview with the Ghana News Agency on November 10, 2026.",
+    "According to the Authority, boiling water can kill harmful bacteria, but it does not remove toxic chemicals and heavy metals that may have entered water bodies through illegal mining activities.",
+    "\"The notion that boiled galamsey-contaminated water is safe for drinking and other domestic activities is false. While boiling kills bacteria, it does not remove harmful chemicals such as mercury and cyanide,\" the EPA stated.",
+    "## Health Risks Of Using Polluted Water",
+    "Mr Baidoo said several rural communities and hamlets without access to pipe-borne water continued to depend on polluted streams and rivers for their daily household needs.",
+    "He warned that prolonged exposure to contaminants associated with illegal mining could lead to serious health problems, including kidney damage, neurological harm and birth defects.",
+    "The danger, he explained, is not limited to drinking the contaminated water. Using it for bathing, irrigating crops and providing water for livestock could also expose people to harmful substances.",
+    "## EPA Advises Residents To Use Safe Water",
+    "The Authority urged residents in affected communities to seek treated water and other safe alternative sources instead of relying on boiling as a method of making polluted river water suitable for consumption.",
+    "Mr Baidoo also called on community members to support efforts to combat illegal mining by reporting suspected illegal mining activities to the appropriate security agencies.",
+    "He stressed that prompt reporting was necessary to prevent further pollution and protect water sources used for drinking, agriculture and fishing.",
+    "## Galamsey's Wider Environmental Impact",
+    "Beyond the immediate threat to human health, the EPA official said illegal mining was contributing to the destruction of farmlands and forests, polluting rivers and degrading soil.",
+    "These environmental effects, he warned, threaten agricultural production, rural livelihoods and Ghana's food security.",
+    "He clarified that the EPA was not opposed to mining but supported lawful and environmentally responsible mining through environmental permitting, monitoring and enforcement of applicable standards.",
+    "The warning serves as a reminder to communities that boiling water is not a solution to chemical contamination and that using properly treated water remains essential for protecting public health."
+  ]
+},
+  {
   slug: "full-text-president-mahama-2027-new-year-message",
   title: "Full Text: President Mahama 2027 New Year Message",
   category: "Politics",
