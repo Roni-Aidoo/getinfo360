@@ -9,6 +9,46 @@
 
 const TRENDING = [
   {
+  slug: "asantemans-golden-stool-to-be-brought-out-on-january-3-for-akwasidae",
+  title: "Asanteman's Golden Stool To Be Brought Out On January 3 For Akwasidae",
+  category: "News",
+  author: "Info Desk",
+  date: "January 1, 2027",
+  readTime: "3 min read",
+  image: "/Assets/WhatsApp Image 2027-01-01 at 09.14.10.jpeg",
+  imageCaption: "The sacred Golden Stool of Asanteman, known as Sika Dwa Kofi",
+  excerpt: "Asanteman's sacred Golden Stool will be brought out for public viewing on January 3, 2027, as Otumfuo Osei Tutu II celebrates the first Akwasidae of the year at Manhyia Palace.",
+  tags: [
+    "Asanteman",
+    "Golden Stool",
+    "Sika Dwa Kofi",
+    "Akwasidae",
+    "Otumfuo Osei Tutu II",
+    "Manhyia Palace",
+    "Kumasi",
+    "Asante Kingdom",
+    "Okomfo Anokye"
+  ],
+  body: [
+    "<b>The sacred Golden Stool of Asanteman, known in Twi as Sika Dwa Kofi, will be brought out for a rare public appearance on Sunday, January 3, 2027, during the first Akwasidae celebration of the year at Manhyia Palace in Kumasi.</b>",
+    "The announcement was made at the final Asanteman Council meeting of 2026, held at Manhyia Palace on November 30, where Otumfuo Osei Tutu II's linguist, Baffour Kantankrankyi, disclosed plans for the historic occasion.",
+    "Describing the significance of the event, he said, “The soul of Asante will be paraded on that day.”",
+    "Paramount chiefs, divisional chiefs and other traditional leaders have been directed to make adequate preparations and attend the celebration with their subjects.",
+    "## Why The Golden Stool Is Special",
+    "The Golden Stool is regarded as the spiritual embodiment of the Asante nation and a symbol of the unity, identity and collective soul of the Asante people.",
+    "According to Asante tradition, the sacred stool descended from the heavens through the spiritual intervention of Okomfo Anokye and landed on the lap of Osei Tutu I, the founder of the Asante Kingdom.",
+    "Unlike ordinary stools that represent the authority of chiefs, Sika Dwa Kofi holds a unique spiritual and historical position in Asanteman. It is not meant to be sat on and must never touch the ground.",
+    "Because of its sacred status, the Golden Stool is rarely brought into public view. Its appearance is reserved for important traditional occasions, including Akwasidae and Odwira celebrations.",
+    "## How The Golden Stool Is Presented",
+    "Whenever the Golden Stool is brought out in state, it is handled by specially designated traditional attendants, who carry it with great care under traditional ceremonial protocols.",
+    "It is placed on a specially designated seat beside the Asantehene, rather than being used as an ordinary seat. The presentation is accompanied by traditional honours befitting its status.",
+    "## Last Public Appearance",
+    "The last reported public appearance of the Golden Stool was on May 12, 2024, during the climax of celebrations marking the 25th anniversary of Otumfuo Osei Tutu II's enstoolment.",
+    "The planned January 3 appearance will therefore be another significant moment for Asanteman, offering chiefs, traditional leaders and members of the public an opportunity to witness one of the kingdom's most treasured symbols.",
+    "The event is expected to attract a large gathering at Manhyia Palace as the Asante Kingdom begins the new year with its first grand Akwasidae celebration."
+  ]
+},
+  {
   slug: "epa-to-seize-styrofoam-packs-found-in-markets-and-at-ports",
   title: "EPA To Seize Styrofoam Packs Found In Markets And At Ports",
   category: "News",
