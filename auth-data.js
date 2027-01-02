@@ -15,5 +15,5 @@
 const USERS = [
   { username: "admin", password: "rankaidoo" },
   // Add more accounts if needed, e.g.:
- { username: "editor1", password: "editor1" }
+ { username: "editor1", password: "" }
 ];

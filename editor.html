@@ -497,7 +497,7 @@ loginForm.addEventListener('submit', (e)=>{
   const enteredPass = loginPassword.value;
 
   if(typeof USERS === 'undefined' || !Array.isArray(USERS)){
-    loginError.querySelector('span').textContent = 'Login data failed to load (auth-data.js missing).';
+    loginError.querySelector('span').textContent = 'Login data failed to load .';
     loginError.classList.add('show');
     return;
   }
