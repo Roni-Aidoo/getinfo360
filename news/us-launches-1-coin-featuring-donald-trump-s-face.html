@@ -4,13 +4,13 @@
 <script async="" src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-6699341794407199" crossorigin="anonymous"></script>
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="Shortcut icon" type="x-icon" href="../Assets\g.png?v=v124-20270101-171640">
+<link rel="Shortcut icon" type="x-icon" href="../Assets\g.png?v=v129-20270101-194044">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&amp;family=Poppins:wght@400;500;600;700;800&amp;display=swap" rel="stylesheet">
 
 
 <meta name="theme-color" content="#0F3D2E">
-<link rel="icon" href="/favicon.ico?v=v124-20270101-171640">
+<link rel="icon" href="/favicon.ico?v=v129-20270101-194044">
 
 <title id="meta-title">US Launches $1 Coin Featuring Donald Trump’s Face | Getinfo Online</title>
 <meta name="description" id="meta-description" content="The United States has officially released a new $1 coin featuring the image of President Donald Trump, marking a">
@@ -206,6 +206,17 @@ main{ padding-top:26px; padding-bottom:60px; }
     font-size: 10px;
     box-sizing: border-box;
  }
+
+/* ---------- FEATURED VIDEO (same spot as the image) ---------- */
+/* one 16:9 box, the same on phone and PC; the player fills all of it */
+.article-featured-img .media-box{ position:relative; width:100%; height:0; padding-top:56.25%; background:#000; }
+.article-featured-img .media-box iframe,
+.article-featured-img .media-box video{ position:absolute; top:0; left:0; width:100%; height:100%; border:0; }
+.article-featured-img .media-box video{ object-fit:cover; }
+/* stop wide content stretching the column on small screens */
+.listing-layout > *{ min-width:0; }
+/* caption goes under a video so it never covers the play controls */
+.article-featured-img.has-video .img-caption{ position:static; background:none; color:var(--ink-soft); padding:6px 0 0; }
 
 .article-body{ font-size:1.05rem; line-height:1.85; color:var(--ink); max-width:74ch; }
 .article-body p{ margin-bottom:1.4rem; }
@@ -519,14 +530,14 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
 }
 
 </style>
-<meta name="build-version" content="v124-20270101-171640"></head>
+<meta name="build-version" content="v129-20270101-194044"></head>
 <body>
 
 <!-- ================= APP BAR ================= -->
 <header class="appbar" id="appbar">
   <div class="container appbar-inner">
     <a href="../index.html" class="brand-mark">
-      <img id="site-logo" src="../Assets/GETORI.png?v=v124-20270101-171640" alt="Getinfo Online">
+      <img id="site-logo" src="../Assets/GETORI.png?v=v129-20270101-194044" alt="Getinfo Online">
     </a>
 
     <nav class="desktop-nav">
@@ -574,7 +585,7 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
         <span><span id="art-des">—</span></span>
         <br>
         <div class="article-meta">
-          <span class="author" style="margin-top: 13px;">By: <div class="pro"><img id="" src="../Assets/p1.png?v=v124-20270101-171640" alt=""></div><b><span id="art-author">—</span></b></span>
+          <span class="author" style="margin-top: 13px;">By: <div class="pro"><img id="" src="../Assets/p1.png?v=v129-20270101-194044" alt=""></div><b><span id="art-author">—</span></b></span>
           <div class="metas">
           <span>Published: <span id="art-date">—</span></span>
           <span>|<span id="art-readtime">—</span></span>
@@ -720,11 +731,11 @@ footer.footer{ background:var(--ink); color:#EEF3FC; padding:52px 0 26px; margin
 <!-- Article data (shared across pages) -->
 
 
-<script src="/articles-data.js?v=v124-20270101-171640"></script>
-<script src="/Stories-data.js?v=v124-20270101-171640"></script>
-<script src="/trend-data.js?v=v124-20270101-171640"></script>
-<script src="/team-data.js?v=v124-20270101-171640"></script>
- <script src="/ads-data.js?v=v124-20270101-171640"></script>
+<script src="/articles-data.js?v=v129-20270101-194044"></script>
+<script src="/Stories-data.js?v=v129-20270101-194044"></script>
+<script src="/trend-data.js?v=v129-20270101-194044"></script>
+<script src="/team-data.js?v=v129-20270101-194044"></script>
+ <script src="/ads-data.js?v=v129-20270101-194044"></script>
 <script>
   /* Worker URL for the view counter — declared up top so it's available
    before renderArticle() (called below) triggers initViewCounter(). */
@@ -771,6 +782,122 @@ function renderBody(bodyArray) {
     return `<p>${item}</p>`;
 
   }).join('');
+}
+
+
+/* ================================================================
+   FEATURED MEDIA: video if the article has one, otherwise image
+   video: a YouTube, Facebook, TikTok, Vimeo, Dailymotion or Google Drive link,
+          or a file: "/Videos/my-clip.mp4"
+   ================================================================ */
+function getVideoEmbed(link){
+  let url;
+  try{
+    url = new URL(/^https?:\/\//i.test(link) ? link : 'https://' + link);
+  }catch(e){ return null; }
+
+  const host = url.hostname.replace(/^(www\.|m\.|web\.|music\.)/, '');
+  const path = url.pathname;
+  let match;
+
+  // YouTube (videos, Shorts, live)
+  if(host === 'youtu.be' || host === 'youtube.com' || host === 'youtube-nocookie.com'){
+    let id = null;
+    if(host === 'youtu.be') id = path.split('/')[1];
+    else if(path === '/watch') id = url.searchParams.get('v');
+    else if((match = path.match(/^\/(?:embed|shorts|live)\/([^\/]+)/))) id = match[1];
+    if(!id || !/^[\w-]{11}$/.test(id)) return null;
+
+    // keep a start time such as ?t=90 or ?t=1m30s
+    const t = url.searchParams.get('t') || url.searchParams.get('start') || '';
+    const m = t.match(/^(?:(\d+)h)?(?:(\d+)m)?(?:(\d+)s?)?$/);
+    const start = m ? (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0) : 0;
+
+    return {
+      src: 'https://www.youtube.com/embed/' + id + '?rel=0' + (start ? '&start=' + start : '')
+    };
+  }
+
+  // Facebook (public videos and reels)
+  if(host === 'facebook.com' || host === 'fb.watch'){
+    return {
+      src: 'https://www.facebook.com/plugins/video.php?show_text=false&href=' + encodeURIComponent(url.href)
+    };
+  }
+
+  // TikTok (needs the full link containing /video/123...)
+  if(host === 'tiktok.com' && (match = path.match(/\/video\/(\d+)/))){
+    return { src: 'https://www.tiktok.com/player/v1/' + match[1] };
+  }
+
+  // Vimeo (including unlisted links with a code after the number)
+  if((host === 'vimeo.com' || host === 'player.vimeo.com') &&
+     (match = path.match(/^\/(?:video\/)?(\d+)(?:\/(\w+))?/))){
+    const key = match[2] || url.searchParams.get('h');
+    return { src: 'https://player.vimeo.com/video/' + match[1] + (key ? '?h=' + key : '') };
+  }
+
+  // Dailymotion
+  if((host === 'dailymotion.com' && (match = path.match(/^\/video\/([a-z0-9]+)/i))) ||
+     (host === 'dai.ly' && (match = path.match(/^\/([a-z0-9]+)/i)))){
+    return { src: 'https://geo.dailymotion.com/player.html?video=' + match[1] };
+  }
+
+  // Google Drive (file must be shared with "Anyone with the link")
+  if(host === 'drive.google.com' && (match = path.match(/^\/file\/d\/([\w-]+)/))){
+    return { src: 'https://drive.google.com/file/d/' + match[1] + '/preview' };
+  }
+
+  return null;
+}
+
+function setupFeaturedMedia(article){
+  const img = document.getElementById('art-image');
+  const box = img.parentNode;
+
+  function showImage(){
+    img.style.display = '';
+    img.src = article.image || '';
+    img.alt = article.title;
+    box.classList.remove('has-video');
+  }
+
+  let source = String(article.video || '').trim();
+  if(!source){ showImage(); return; }
+
+  let player;
+  const frame = document.createElement('div');
+  frame.className = 'media-box';
+  const embed = getVideoEmbed(source);
+
+  if(embed){
+    player = document.createElement('iframe');
+    player.src = embed.src;
+    player.title = article.title;
+    player.allow = 'accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share';
+    player.allowFullscreen = true;
+    player.referrerPolicy = 'strict-origin-when-cross-origin';
+  } else if(/\.(mp4|webm|ogg|ogv|m4v|mov)(\?.*)?$/i.test(source)){
+    source = source.replace(/\\/g, '/');                       // Windows-style slashes
+    if(!/^(https?:\/\/|\/)/i.test(source)) source = '/' + source; // always start from site root
+    player = document.createElement('video');
+    player.controls = true;
+    player.playsInline = true;
+    player.preload = 'metadata';
+    if(article.image) player.poster = new URL(article.image, document.baseURI).href;
+    // missing or unplayable file: go back to the image
+    player.onerror = () => { frame.remove(); showImage(); };
+    player.src = source;
+  } else {
+    console.warn('Video link not recognised:', source);
+    showImage();
+    return;
+  }
+
+  img.style.display = 'none';
+  box.classList.add('has-video');
+  frame.appendChild(player);
+  box.insertBefore(frame, img);
 }
 
 
@@ -918,8 +1045,7 @@ const slug = getSlugFromURL();
  
   document.getElementById('art-date').textContent = article.date;
   document.getElementById('art-readtime').textContent = article.readTime;
-  document.getElementById('art-image').src = article.image;
-  document.getElementById('art-image').alt = article.title;
+  setupFeaturedMedia(article);
   document.getElementById('art-caption').textContent = article.imageCaption || 'Getinfo Online';
   document.getElementById('art-body').innerHTML = renderBody(article.body);
   injectAds(document.getElementById('art-body')); 

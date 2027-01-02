@@ -9,6 +9,107 @@
 
 const TRENDING = [
   {
+slug: "works-housing-minister-calls-for-urgent-action-on-housing-and-water-access",
+title: "Housing and Water Challenges: Works and Housing Minister Calls for Urgent Action",
+category: "News",
+author: "Ibrahim Umar",
+date: "January 1, 2027",
+readTime: "3 min read",
+image: "/Assets/mna.webp",
+imageCaption: "Minister for Works, Housing and Water Resources, Ahmed Ibrahim, speaking during a New Year Watch Night service at Banda Ahenkro.",
+excerpt: "Works, Housing and Water Resources Minister Ahmed Ibrahim has called for urgent collective action to address Ghana's housing shortages, improve access to potable water and create employment opportunities for the country's growing youth population in 2027.",
+tags: [
+"Ahmed Ibrahim",
+"Ghana Housing",
+"Water Access",
+"Affordable Housing",
+"Youth Employment",
+"Ghana Politics",
+"Banda Ahenkro",
+"Works and Housing Ministry"
+],
+body: [
+"<b>Minister for Works, Housing and Water Resources, Ahmed Ibrahim, has called for renewed national commitment to addressing Ghana's housing challenges, expanding access to potable water and creating employment opportunities for young people in 2027.</b>",
+"The Minister made the call during an interview after the 31st December Watch Night service at Banda Ahenkro, where he outlined key development priorities he believes should receive urgent attention in the New Year.",
+"According to Mr Ibrahim, improving living conditions across the country will require collective efforts from government officials, traditional authorities, stakeholders and the general public to accelerate housing construction and ensure that more Ghanaians have access to safe drinking water.",
+"He urged leaders and young people to work together towards increasing the supply of decent accommodation and expanding water infrastructure to meet the needs of the growing population.",
+"My wish and resolution to all leaders in Ghana and all the youth is that let all of us resolve to come together to make sure we do rigorous and expeditious construction of houses to house the Ghanaian youth, provide drinking water for the people of Ghana and create jobs for the massive youth to fight youth unemployment, - he stated.",
+"<b>Housing and Water Access Remain Key Concerns</b>",
+"Ghana continues to face significant challenges in providing affordable accommodation, particularly for young people and low- and middle-income earners. High construction costs, land prices and limited access to affordable housing finance have made homeownership difficult for many citizens.",
+"The country's water sector also faces the task of expanding reliable potable water services to communities, particularly underserved areas where access to safe drinking water remains a concern",
+"Mr Ibrahim's call highlights the need for sustained investment, effective planning and cooperation among relevant institutions to improve housing delivery and water supply.",
+"<b>Youth Employment Also a Priority</b>",
+"Beyond housing and water, the Minister emphasised that job creation must go hand in hand with educational development, arguing that providing young people with education without corresponding employment opportunities would leave an important development gap.",
+"When you educate the youth, you have to employ them - he noted.",
+"He identified youth unemployment as a continuing concern and called for deliberate efforts to create opportunities that would enable young people to contribute meaningfully to national development.",
+"The Minister's remarks set out housing, potable water and youth employment as important priorities for Ghana in 2027, with attention now turning to how these commitments can be translated into practical improvements for citizens."
+]
+},
+  {
+slug: "ronaldo-records-most-shots-as-al-nassr-lose-to-al-hilal",
+title: "Ronaldo Records Most Shots as Al Nassr Lose to Al Hilal in Riyadh Derby",
+category: "Sports",
+author: "Ibrahim Umar",
+date: "January 1, 2027",
+readTime: "3 min read",
+image: "/Assets/WhatsApp Image 2027-01-01 at 11.28.48.jpg",
+imageCaption: "Cristiano Ronaldo during Al Nassr's Saudi Pro League clash against Al Hilal.",
+excerpt: "Cristiano Ronaldo registered more shots than any other player but could not prevent Al Nassr from suffering a 1-0 defeat against rivals Al Hilal.",
+tags: ["Cristiano Ronaldo", "Al Nassr", "Al Hilal", "Saudi Pro League", "Sultan Mandash", "Football"],
+body: [
+"<b>Cristiano Ronaldo produced an active attacking display but ended the night on the losing side as Al Nassr suffered a 1-0 defeat against Al Hilal in the Riyadh derby on January 1, 2027.</b>",
+"Despite Al Nassr's defeat, the Portuguese forward was one of the most active players on the pitch, registering six shots, more than any other player during the encounter. Two of his attempts were on target, but he could not find the back of the net.",
+"Al Hilal secured the victory through Sultan Mandash, who scored the only goal of the match in the 29th minute. The goal proved decisive as the visitors maintained their advantage to claim all three points.",
+"Ronaldo came close to scoring, with one of his efforts striking the crossbar. However, Al Hilal's defensive organisation and goalkeeping prevented the five-time Ballon d'Or winner from changing the outcome.",
+"The 41-year-old was substituted in the 83rd minute, with Abdulrahman Ghareeb coming on to replace him as Al Nassr searched for an equaliser.",
+"The defeat represents a significant setback for Al Nassr in the Saudi Pro League title race. Al Hilal extended their advantage at the top of the standings to six points, increasing the pressure on their Riyadh rivals.",
+"Ronaldo remains on 992 career goals, leaving him eight goals away from reaching the remarkable milestone of 1,000 career goals."
+]
+},
+  {
+slug: "bawumia-accuses-mahama-administration-of-worsening-living-conditions-in-new-year-message",
+title: "New Year Message: Bawumia Accuses Mahama Administration of Worsening Living Conditions",
+category: "Politics",
+author: "Ibrahim Umar",
+date: "January 1, 2027",
+readTime: "3 min read",
+image: "/Assets/bny.webp",
+ video: "https://youtu.be/rj8ZUAqvP7Q?si=AjxdEFsy3omje7fB",
+imageCaption: "Watch full message",
+excerpt: "Former Vice President Dr Mahamudu Bawumia has criticised the Mahama administration, accusing it of worsening living conditions, failing to fulfil employment promises and leaving ordinary Ghanaians struggling with rising living costs.",
+tags: [
+"Mahamudu Bawumia",
+"John Mahama",
+"NPP",
+"NDC",
+"Ghana Politics",
+"Cost of Living",
+"Economic Hardship",
+"Youth Unemployment",
+"New Year Message",
+"Ghana Economy"
+],
+body: [
+"<b>New Patriotic Party (NPP) flagbearer Dr Mahamudu Bawumia has accused the John Dramani Mahama-led administration of worsening living conditions in Ghana, arguing that claims of economic stability have not translated into meaningful relief for ordinary citizens.</b>",
+"In his New Year message delivered on Thursday, January 1, 2027, Dr Bawumia described the past year as a difficult period for many Ghanaians, citing rising living costs, declining living standards and growing economic pressures facing households and businesses.",
+"According to the former Vice President, the cost of living has become so challenging that even individuals earning relatively good incomes are struggling to maintain their standard of living.",
+"He pointed to rising utility tariffs, fuel prices and what he described as hidden charges, arguing that these developments have placed additional pressure on households and businesses across the country.",
+"Dr Bawumia further questioned the government's claims of economic progress, insisting that improved economic indicators must result in tangible improvements in the everyday lives of citizens.",
+"<b>Bawumia raises concerns over youth unemployment</b>",
+"The NPP flagbearer also expressed concern about youth unemployment, accusing the Mahama administration of failing to fulfil its campaign promises of creating employment opportunities for young Ghanaians.",
+"He said many young people who had expected better job opportunities and improved prospects had become disappointed with the government's performance.",
+"Dr Bawumia further alleged that the administration had failed to take advantage of economic opportunities inherited from the previous government, which he believed could have supported growth and employment creation.",
+"<b>Concerns over galamsey and cocaine menace</b>",
+"Beyond the economic challenges, Dr Bawumia raised concerns about illegal small-scale mining, popularly known as galamsey, accusing the government of failing to sustain the strong position the NDC adopted against the practice while in opposition.",
+"He called on the Mahama administration to intensify efforts to combat illegal mining in 2027, stressing that the law must be applied fairly regardless of political affiliation.",
+"He also described reports of large-scale cocaine seizures involving Ghana as a serious national concern, urging stronger action to address the issue and protect the country's international reputation.",
+"<b>Bawumia calls for renewed national commitment</b>",
+"Despite his criticisms, Dr Bawumia expressed optimism about Ghana's future, describing 2027 as an opportunity for renewed commitment, national unity and improved living conditions.",
+"He also commended Ghanaian workers, farmers, traders, families and young people for their resilience and determination to overcome the challenges confronting them.",
+"The New Year message sets out the NPP flagbearer's criticisms of the government's economic and governance record as the Mahama administration begins another year in office."
+]
+},
+  {
   slug: "asantemans-golden-stool-to-be-brought-out-on-january-3-for-akwasidae",
   title: "Asanteman's Golden Stool To Be Brought Out On January 3 For Akwasidae",
   category: "News",
@@ -16,6 +117,7 @@ const TRENDING = [
   date: "January 1, 2027",
   readTime: "3 min read",
   image: "/Assets/WhatsApp Image 2027-01-01 at 09.14.10.jpeg",
+ 
   imageCaption: "The sacred Golden Stool of Asanteman, known as Sika Dwa Kofi",
   excerpt: "Asanteman's sacred Golden Stool will be brought out for public viewing on January 3, 2027, as Otumfuo Osei Tutu II celebrates the first Akwasidae of the year at Manhyia Palace.",
   tags: [

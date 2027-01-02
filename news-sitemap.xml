@@ -2,6 +2,39 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
         xmlns:news="http://www.google.com/schemas/sitemap-news/0.9">
   <url>
+    <loc>https://getinfoonline.com/news/works-housing-minister-calls-for-urgent-action-on-housing-and-water-access.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
+      <news:title>Housing and Water Challenges: Works and Housing Minister Calls for Urgent Action</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/ronaldo-records-most-shots-as-al-nassr-lose-to-al-hilal.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
+      <news:title>Ronaldo Records Most Shots as Al Nassr Lose to Al Hilal in Riyadh Derby</news:title>
+    </news:news>
+  </url>
+  <url>
+    <loc>https://getinfoonline.com/news/bawumia-accuses-mahama-administration-of-worsening-living-conditions-in-new-year-message.html</loc>
+    <news:news>
+      <news:publication>
+        <news:name>Getinfo Online</news:name>
+        <news:language>en</news:language>
+      </news:publication>
+      <news:publication_date>2027-01-01T08:00:00.000Z</news:publication_date>
+      <news:title>New Year Message: Bawumia Accuses Mahama Administration of Worsening Living Conditions</news:title>
+    </news:news>
+  </url>
+  <url>
     <loc>https://getinfoonline.com/news/asantemans-golden-stool-to-be-brought-out-on-january-3-for-akwasidae.html</loc>
     <news:news>
       <news:publication>
